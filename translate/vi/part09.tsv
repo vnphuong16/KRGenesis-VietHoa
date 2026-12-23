@@ -1,0 +1,300 @@
+TOWER_KNIGHTS_1_DESCRIPTION	Những hiệp sĩ dũng mãnh cống hiến cả đời để bảo vệ vương quốc và thần dân.
+TOWER_KNIGHTS_1_NAME	HỘI HIỆP SĨ I
+TOWER_KNIGHTS_2_DESCRIPTION	Những hiệp sĩ dũng mãnh cống hiến cả đời để bảo vệ vương quốc và thần dân.
+TOWER_KNIGHTS_2_NAME	HỘI HIỆP SĨ II
+TOWER_KNIGHTS_3_DESCRIPTION	Những hiệp sĩ dũng mãnh cống hiến cả đời để bảo vệ vương quốc và thần dân.
+TOWER_KNIGHTS_3_NAME	HỘI HIỆP SĨ III
+TOWER_KNIGHTS_4_DESCRIPTION	Những hiệp sĩ dũng mãnh cống hiến cả đời để bảo vệ vương quốc và thần dân.
+TOWER_KNIGHTS_4_NAME	HỘI HIỆP SĨ IV
+TOWER_KNIGHTS_4_SKILL_A_1_DESCRIPTION	Khi đang giao chiến, mỗi hiệp sĩ hồi {b.towers.knights.skill_b.hp_ptg[1]}% tổng máu.
+TOWER_KNIGHTS_4_SKILL_A_2_DESCRIPTION	Khi đang giao chiến, mỗi hiệp sĩ hồi {b.towers.knights.skill_b.hp_ptg[2]}% tổng máu.
+TOWER_KNIGHTS_4_SKILL_A_3_DESCRIPTION	Khi đang giao chiến, mỗi hiệp sĩ hồi {b.towers.knights.skill_b.hp_ptg[3]}% tổng máu.
+TOWER_KNIGHTS_4_SKILL_A_NAME	KIÊN TRÌ
+TOWER_KNIGHTS_4_SKILL_A_NOTE	Chiến trận là nơi ta phát triển.
+TOWER_KNIGHTS_4_SKILL_B_1_DESCRIPTION	Hiệp sĩ được thêm {b.towers.knights.skill_a.hero_armor_inc[1]}% giáp cơ bản và thêm {b.towers.knights.skill_a.armor_inc_per_hero[1]}% giáp cho mỗi anh hùng ở gần.
+TOWER_KNIGHTS_4_SKILL_B_2_DESCRIPTION	Hiệp sĩ được thêm {b.towers.knights.skill_a.hero_armor_inc[2]}% giáp cơ bản và thêm {b.towers.knights.skill_a.armor_inc_per_hero[2]}% giáp cho mỗi anh hùng ở gần.
+TOWER_KNIGHTS_4_SKILL_B_3_DESCRIPTION	Hiệp sĩ được thêm {b.towers.knights.skill_a.hero_armor_inc[3]}% giáp cơ bản và thêm {b.towers.knights.skill_a.armor_inc_per_hero[3]}% giáp cho mỗi anh hùng ở gần.
+TOWER_KNIGHTS_4_SKILL_B_NAME	HỘ VỆ CẢM HỨNG
+TOWER_KNIGHTS_4_SKILL_B_NOTE	Không ai sống sót một mình.
+TOWER_KNIGHTS_4_SKILL_C_1_DESCRIPTION	Khi một đồng minh tử trận gần đó, hiệp sĩ được thêm {b.towers.knights.skill_c.s_cd_mult[1]}% tốc độ đánh và có {b.towers.knights.skill_c.stun_chance[1]}% tỉ lệ làm choáng kẻ địch trong {b.towers.knights.skill_c.duration} giây.
+TOWER_KNIGHTS_4_SKILL_C_2_DESCRIPTION	Khi một đồng minh tử trận gần đó, hiệp sĩ được thêm {b.towers.knights.skill_c.s_cd_mult[2]}% tốc độ đánh và có {b.towers.knights.skill_c.stun_chance[2]}% tỉ lệ làm choáng kẻ địch trong {b.towers.knights.skill_c.duration} giây.
+TOWER_KNIGHTS_4_SKILL_C_3_DESCRIPTION	Khi một đồng minh tử trận gần đó, hiệp sĩ được thêm {b.towers.knights.skill_c.s_cd_mult[3]}% tốc độ đánh và có {b.towers.knights.skill_c.stun_chance[3]}% tỉ lệ làm choáng kẻ địch trong {b.towers.knights.skill_c.duration} giây.
+TOWER_KNIGHTS_4_SKILL_C_NAME	TƯỞNG NHỚ NGƯỜI NGÃ XUỐNG
+TOWER_KNIGHTS_4_SKILL_C_NOTE	Bất chấp mọi nghịch cảnh.
+TOWER_KNIGHTS_4_ULT_DESCRIPTION	Khi máu thấp hơn {b.towers.knights.ultimate.hp_trigger}%, hiệp sĩ trở nên bất tử trong {b.towers.knights.ultimate.duration} giây. Chỉ kích hoạt khi cận chiến.
+TOWER_KNIGHTS_4_ULT_NAME	TRẬN CHIẾN CUỐI CÙNG
+TOWER_KNIGHTS_DESC	Lứa hiệp sĩ đầu tiên dưới quyền Vua cũ. Họ trung thành và đáng tin cậy, như bộ giáp sáng loáng họ khoác trên người.
+TOWER_KNIGHTS_NAME	HỘI HIỆP SĨ
+TOWER_LIGHT_PRIESTESS_DESC	Nữ tu tận tụy của Giáo Hội Ánh Sáng, tiêu diệt kẻ địch đồng thời bảo vệ đồng minh ở gần.
+TOWER_LIGHT_PRIESTESS_NAME	NỮ TU ÁNH SÁNG
+TOWER_MAGE_1_DESCRIPTION	Pháp sư bắn tia phép xuyên giáp vào kẻ địch, bỏ qua mọi lớp bảo vệ vật lý.
+TOWER_MAGE_1_NAME	THÁP PHÁP SƯ
+TOWER_MAGE_2_DESCRIPTION	Pháp sư lành nghề bắn tia phép cường hóa, có thể xé toạc giáp, thịt và xương.
+TOWER_MAGE_2_NAME	THÁP PHÁP SƯ LÀNH NGHỀ
+TOWER_MAGE_3_DESCRIPTION	Đại pháp sư bắn tia phép năng lượng cao, xé nát chính bản chất của quân địch.
+TOWER_MAGE_3_NAME	THÁP ĐẠI PHÁP SƯ
+TOWER_MAGES_DESCRIPTION	Pháp sư bắn tia phép xuyên giáp vào kẻ địch, bỏ qua mọi lớp bảo vệ vật lý.
+TOWER_MAGES_UPGRADE_BRANCH_A_TITLE	Dệt phép
+TOWER_MAGES_UPGRADE_BRANCH_B_TITLE	Pháp sư tối cao
+TOWER_MAGES_UPGRADE_COST_DESC	Giảm {b.towers.upgrades.mages.l2.s_build_cost_red_factor}% chi phí xây và nâng cấp tháp pháp sư.
+TOWER_MAGES_UPGRADE_COST_TITLE	NỀ BÍ ẨN
+TOWER_MAGES_UPGRADE_DMGPERTOWER_DESC	Tăng {b.towers.upgrades.mages.l4b.s_dmg_factors}% sát thương cơ bản của pháp sư cho mỗi tháp pháp sư đã xây (tối đa {b.towers.upgrades.mages.l4b.s_dmg_factors_max}%).
+TOWER_MAGES_UPGRADE_DMGPERTOWER_TITLE	CHIA SẺ TRI THỨC
+TOWER_MAGES_UPGRADE_LEVEL2_DESCRIPTION	Pháp sư lành nghề bắn tia phép cường hóa, có thể xé toạc giáp, thịt và xương.
+TOWER_MAGES_UPGRADE_LEVEL3_DESCRIPTION	Đại pháp sư bắn tia phép năng lượng cao, xé nát chính bản chất của quân địch.
+TOWER_MAGES_UPGRADE_LEVEL3_SMALL_DESCRIPTION	Đại pháp sư bắn tia phép năng lượng cao, xé nát chính bản chất của quân địch.
+TOWER_MAGES_UPGRADE_MINDAMAGE_DESC	Tăng {b.towers.upgrades.mages.l1.s_min_dmg_factor}% sát thương tối thiểu của pháp sư.
+TOWER_MAGES_UPGRADE_MINDAMAGE_TITLE	HỖN LOẠN CÓ KIỂM SOÁT
+TOWER_MAGES_UPGRADE_RANGEDMG_DESC	Tăng {b.towers.upgrades.mages.l3b.s_range_factor}% tầm đánh thường và {b.towers.upgrades.mages.l3b.s_dmg_factor}% sát thương của pháp sư.
+TOWER_MAGES_UPGRADE_RANGEDMG_TITLE	VỤ NỔ TẬP TRUNG
+TOWER_MAGES_UPGRADE_SKILLCD_DESC	Giảm {b.towers.upgrades.mages.l4a.s_skills_cd_red_factor}% thời gian hồi kỹ năng của tháp pháp sư.
+TOWER_MAGES_UPGRADE_SKILLCD_TITLE	NGHIÊN CỨU BÍ TRUYỀN
+TOWER_MAGES_UPGRADE_SKILLCOST_DESC	Giảm {b.towers.upgrades.mages.l3a.s_skill_cost_red_factor}% chi phí kỹ năng của tháp pháp sư.
+TOWER_MAGES_UPGRADE_SKILLCOST_TITLE	UYÊN BÁC
+TOWER_MAGES_UPGRADE_ULTIMATE_DESC	Mở khóa kỹ năng Tối Thượng cho mọi tháp pháp sư.
+TOWER_MAGES_UPGRADE_ULTIMATE_TITLE	PHÁP SƯ TỐI THƯỢNG
+TOWER_MARKSMAN_UPGRADE_BLOCKEDDMG_DESC	Tăng {b.towers.upgrades.archers.l3a.s_disabled_dmg_factor}% sát thương cơ bản của xạ thủ lên kẻ địch bị chặn hoặc bị choáng.
+TOWER_MARKSMAN_UPGRADE_BLOCKEDDMG_TITLE	PHÁT BẮN HOÀN HẢO
+TOWER_MARKSMAN_UPGRADE_BRANCH_A_TITLE	Thiện xạ
+TOWER_MARKSMAN_UPGRADE_BRANCH_B_TITLE	Loạt bắn
+TOWER_MARKSMAN_UPGRADE_COOLDOWN_DESC	Tăng {b.towers.upgrades.archers.l3b.s_attack_speed_factor}% tốc độ đánh của xạ thủ.
+TOWER_MARKSMAN_UPGRADE_COOLDOWN_TITLE	BẮN NHANH
+TOWER_MARKSMAN_UPGRADE_CRITDAMAGE_DESC	Mỗi phát bắn có {b.towers.upgrades.archers.l4a.double_dmg_chance}% tỉ lệ gây gấp đôi sát thương.
+TOWER_MARKSMAN_UPGRADE_CRITDAMAGE_TITLE	MẮT ĐẠI BÀNG
+TOWER_MARKSMAN_UPGRADE_DAMAGE_DESC	Tăng {b.towers.upgrades.archers.l2.s_dmg_factor}% sát thương cơ bản của xạ thủ.
+TOWER_MARKSMAN_UPGRADE_DAMAGE_TITLE	ĐẠN SẮC BÉN
+TOWER_MARKSMAN_UPGRADE_MAXDAMAGE_DESC	Đòn tấn công của xạ thủ gây sát thương tối đa lên kẻ địch không giáp.
+TOWER_MARKSMAN_UPGRADE_MAXDAMAGE_TITLE	LỘ ĐIỂM YẾU
+TOWER_MARKSMAN_UPGRADE_RANGE_DESC	Tăng {b.towers.upgrades.archers.l1.s_range_factor}% tầm bắn của xạ thủ.
+TOWER_MARKSMAN_UPGRADE_RANGE_TITLE	MẮT DIỀU HÂU
+TOWER_MARKSMAN_UPGRADE_ULTIMATE_DESC	Mở khóa kỹ năng Tối Thượng cho mọi tháp xạ thủ.
+TOWER_MARKSMAN_UPGRADE_ULTIMATE_TITLE	LÍNH GÁC TỐI THƯỢNG
+TOWER_MINERS_1_DESCRIPTION	Những thợ mỏ người lùn này sẽ đào vàng mỗi khi không phải chiến đấu.
+TOWER_MINERS_1_NAME	THỢ ĐÀO VÀNG I
+TOWER_MINERS_2_DESCRIPTION	Những thợ mỏ người lùn này sẽ đào vàng mỗi khi không phải chiến đấu.
+TOWER_MINERS_2_NAME	THỢ ĐÀO VÀNG II
+TOWER_MINERS_3_DESCRIPTION	Những thợ mỏ người lùn này sẽ đào vàng mỗi khi không phải chiến đấu.
+TOWER_MINERS_3_NAME	THỢ ĐÀO VÀNG III
+TOWER_MINERS_4_DESCRIPTION	Những thợ mỏ người lùn này sẽ đào vàng mỗi khi không phải chiến đấu.
+TOWER_MINERS_4_NAME	THỢ ĐÀO VÀNG IV
+TOWER_MINERS_4_SKILL_A_1_DESCRIPTION	Phóng một xe goòng đâm vào kẻ địch, gây {b.towers.miners.skill_a.cart.damage_min[1]}-{b.towers.miners.skill_a.cart.damage_max[1]} sát thương nổ và thả ra 2 người lùn chiến đấu trên đường trong {b.towers.miners.skill_a.soldier.duration[1]} giây.
+TOWER_MINERS_4_SKILL_A_2_DESCRIPTION	Phóng một xe goòng đâm vào kẻ địch, gây {b.towers.miners.skill_a.cart.damage_min[2]}-{b.towers.miners.skill_a.cart.damage_max[2]} sát thương nổ và thả ra 2 người lùn chiến đấu trên đường trong {b.towers.miners.skill_a.soldier.duration[2]} giây.
+TOWER_MINERS_4_SKILL_A_3_DESCRIPTION	Phóng một xe goòng đâm vào kẻ địch, gây {b.towers.miners.skill_a.cart.damage_min[3]}-{b.towers.miners.skill_a.cart.damage_max[3]} sát thương nổ và thả ra 2 người lùn chiến đấu trên đường trong {b.towers.miners.skill_a.soldier.duration[3]} giây.
+TOWER_MINERS_4_SKILL_A_NAME	THỢ HANG ĐIÊN CUỒNG
+TOWER_MINERS_4_SKILL_A_NOTE	Trật đường ray rồi!
+TOWER_MINERS_4_SKILL_B_1_DESCRIPTION	Khi người lùn trồi lên đường, họ gây {b.towers.miners.skill_b.aura.damage_min[1]}-{b.towers.miners.skill_b.aura.damage_max[1]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.miners.skill_b.stun.duration[1]} giây.
+TOWER_MINERS_4_SKILL_B_2_DESCRIPTION	Khi người lùn trồi lên đường, họ gây {b.towers.miners.skill_b.aura.damage_min[2]}-{b.towers.miners.skill_b.aura.damage_max[2]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.miners.skill_b.stun.duration[2]} giây.
+TOWER_MINERS_4_SKILL_B_3_DESCRIPTION	Khi người lùn trồi lên đường, họ gây {b.towers.miners.skill_b.aura.damage_min[3]}-{b.towers.miners.skill_b.aura.damage_max[3]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.miners.skill_b.stun.duration[3]} giây.
+TOWER_MINERS_4_SKILL_B_NAME	NỔ ĐƯỜNG HẦM
+TOWER_MINERS_4_SKILL_B_NOTE	Hãy sợ những gì ẩn dưới lòng đất!
+TOWER_MINERS_4_SKILL_B_UNIT_NAME	Thợ Mỏ Người Lùn
+TOWER_MINERS_4_SKILL_C_1_DESCRIPTION	Tháp giờ tạo vàng ngay cả khi đang chiến đấu, với {b.towers.miners.skill_c.gold_factor[1]}% tốc độ bình thường.
+TOWER_MINERS_4_SKILL_C_2_DESCRIPTION	Tháp giờ tạo vàng ngay cả khi đang chiến đấu, với {b.towers.miners.skill_c.gold_factor[2]}% tốc độ bình thường.
+TOWER_MINERS_4_SKILL_C_3_DESCRIPTION	Tháp giờ tạo vàng ngay cả khi đang chiến đấu, với {b.towers.miners.skill_c.gold_factor[3]}% tốc độ bình thường.
+TOWER_MINERS_4_SKILL_C_NAME	THỢ MỎ DỰ BỊ
+TOWER_MINERS_4_SKILL_C_NOTE	Mọi người vào vị trí!
+TOWER_MINERS_4_ULT_DESCRIPTION	Sau khi đào trong {b.towers.miners.ultimate.cooldown} giây, thợ mỏ trúng một mạch vàng lớn, cho {b.towers.miners.ultimate.s_min_gold}-{b.towers.miners.ultimate.s_max_gold} vàng trong {b.towers.miners.ultimate.duration} giây.
+TOWER_MINERS_4_ULT_NAME	CƠN SỐT VÀNG
+TOWER_MINERS_DESC	Những người lùn gan dạ dùng cuốc vừa để chiến đấu vừa để đào vàng ở bất cứ đâu họ đến.
+TOWER_MINERS_NAME	THỢ ĐÀO VÀNG
+TOWER_MUSKETEERS_DESCRIPTION	Những xạ thủ tầm xa kiên nhẫn, cẩn trọng và chính xác chết người, với vũ khí tối tân.
+TOWER_MUSKETEERS_NAME	ĐỒN LÍNH NGỰ LÂM
+TOWER_MUSKETEERS_SHRAPNEL_DESCRIPTION	Đạn nổ đặc biệt bắn mảnh văng ra một vùng, gây sát thương lên mọi kẻ địch mặt đất trong tầm.
+TOWER_MUSKETEERS_SHRAPNEL_DESCRIPTION_1	Phát bắn tầm ngắn gây {b.kr1_mode.towers.musketeers.shrapnel.s0_damage_min_base}-{b.kr1_mode.towers.musketeers.shrapnel.s0_damage_max_base} sát thương lên một vùng.
+TOWER_MUSKETEERS_SHRAPNEL_DESCRIPTION_2	Tăng sát thương diện rộng của Đạn Mảnh lên {b.kr1_mode.towers.musketeers.shrapnel.s1_damage_min_base}-{b.kr1_mode.towers.musketeers.shrapnel.s1_damage_max_base} điểm.
+TOWER_MUSKETEERS_SHRAPNEL_DESCRIPTION_3	Tăng sát thương diện rộng của Đạn Mảnh lên {b.kr1_mode.towers.musketeers.shrapnel.s2_damage_min_base}-{b.kr1_mode.towers.musketeers.shrapnel.s2_damage_max_base} điểm.
+TOWER_MUSKETEERS_SHRAPNEL_NAME	ĐẠN MẢNH
+TOWER_MUSKETEERS_SHRAPNEL_NAME_1	ĐẠN MẢNH
+TOWER_MUSKETEERS_SHRAPNEL_NAME_2	ĐẠN MẢNH II
+TOWER_MUSKETEERS_SHRAPNEL_NAME_3	ĐẠN MẢNH III
+TOWER_MUSKETEERS_SHRAPNEL_NOTE	Ăn đạn chùm này!
+TOWER_MUSKETEERS_SNIPER_DESCRIPTION	Phát bắn tầm xa với tỉ lệ tăng dần để giết ngay kẻ địch hoặc gây sát thương cực lớn.
+TOWER_MUSKETEERS_SNIPER_DESCRIPTION_1	Phát bắn tầm xa có {b.kr1_mode.towers.musketeers.sniper.s0_instakill_chance}% tỉ lệ giết ngay kẻ địch hoặc gây sát thương cực lớn.
+TOWER_MUSKETEERS_SNIPER_DESCRIPTION_2	Tăng tỉ lệ giết ngay kẻ địch lên {b.kr1_mode.towers.musketeers.sniper.s1_instakill_chance}%.
+TOWER_MUSKETEERS_SNIPER_DESCRIPTION_3	Tăng tỉ lệ giết ngay kẻ địch lên {b.kr1_mode.towers.musketeers.sniper.s2_instakill_chance}%.
+TOWER_MUSKETEERS_SNIPER_NAME	PHÁT BẮN TỈA
+TOWER_MUSKETEERS_SNIPER_NAME_1	PHÁT BẮN TỈA
+TOWER_MUSKETEERS_SNIPER_NAME_2	PHÁT BẮN TỈA II
+TOWER_MUSKETEERS_SNIPER_NAME_3	PHÁT BẮN TỈA III
+TOWER_MUSKETEERS_SNIPER_NOTE	Một phát... Một mạng...
+TOWER_OWL_1_DESCRIPTION	Chết chóc và chính xác, cặp đôi nguy hiểm này rình rập trên bầu trời, săn đuổi con mồi từ trên cao.
+TOWER_OWL_1_NAME	KỴ SĨ CÚ I
+TOWER_OWL_2_DESCRIPTION	Chết chóc và chính xác, cặp đôi nguy hiểm này rình rập trên bầu trời, săn đuổi con mồi từ trên cao.
+TOWER_OWL_2_NAME	KỴ SĨ CÚ II
+TOWER_OWL_3_DESCRIPTION	Chết chóc và chính xác, cặp đôi nguy hiểm này rình rập trên bầu trời, săn đuổi con mồi từ trên cao.
+TOWER_OWL_3_NAME	KỴ SĨ CÚ III
+TOWER_OWL_4_DESCRIPTION	Chết chóc và chính xác, cặp đôi nguy hiểm này rình rập trên bầu trời, săn đuổi con mồi từ trên cao.
+TOWER_OWL_4_NAME	KỴ SĨ CÚ IV
+TOWER_OWL_4_SKILL_A_1_DESCRIPTION	Bổ nhào xuống kẻ địch bên dưới, mổ bằng chiếc mỏ sắc, gây {b.towers.owl.skill_a.damage_min[1]}-{b.towers.owl.skill_a.damage_max[1]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_A_2_DESCRIPTION	Bổ nhào xuống kẻ địch bên dưới, mổ bằng chiếc mỏ sắc, gây {b.towers.owl.skill_a.damage_min[2]}-{b.towers.owl.skill_a.damage_max[2]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_A_3_DESCRIPTION	Bổ nhào xuống kẻ địch bên dưới, mổ bằng chiếc mỏ sắc, gây {b.towers.owl.skill_a.damage_min[3]}-{b.towers.owl.skill_a.damage_max[3]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_A_NAME	CÚ BỔ NHÀO TỬ THẦN
+TOWER_OWL_4_SKILL_A_NOTE	Ngón tay của Chúa.
+TOWER_OWL_4_SKILL_B_1_DESCRIPTION	Rít lên dữ dội, làm chậm kẻ địch trong vùng {b.towers.owl.skill_b.s_slow_factor[1]}% và khiến chúng nhận thêm {b.towers.owl.skill_b.s_weak_factor[1]}% sát thương trong {b.towers.owl.skill_b.duration[1]} giây.
+TOWER_OWL_4_SKILL_B_2_DESCRIPTION	Rít lên dữ dội, làm chậm kẻ địch trong vùng {b.towers.owl.skill_b.s_slow_factor[2]}% và khiến chúng nhận thêm {b.towers.owl.skill_b.s_weak_factor[2]}% sát thương trong {b.towers.owl.skill_b.duration[2]} giây.
+TOWER_OWL_4_SKILL_B_3_DESCRIPTION	Rít lên dữ dội, làm chậm kẻ địch trong vùng {b.towers.owl.skill_b.s_slow_factor[3]}% và khiến chúng nhận thêm {b.towers.owl.skill_b.s_weak_factor[3]}% sát thương trong {b.towers.owl.skill_b.duration[3]} giây.
+TOWER_OWL_4_SKILL_B_NAME	TIẾNG RÍT THỢ SĂN
+TOWER_OWL_4_SKILL_B_NOTE	Đến lượt ngươi gào thét.
+TOWER_OWL_4_SKILL_C_1_DESCRIPTION	Ném một chiếc rìu khổng lồ từ xa, gây {b.towers.owl.skill_c.damage_min[1]}-{b.towers.owl.skill_c.damage_max[1]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_C_2_DESCRIPTION	Ném một chiếc rìu khổng lồ từ xa, gây {b.towers.owl.skill_c.damage_min[2]}-{b.towers.owl.skill_c.damage_max[2]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_C_3_DESCRIPTION	Ném một chiếc rìu khổng lồ từ xa, gây {b.towers.owl.skill_c.damage_min[3]}-{b.towers.owl.skill_c.damage_max[3]} sát thương vật lý trên một vùng.
+TOWER_OWL_4_SKILL_C_NAME	CÚ NÉM XA
+TOWER_OWL_4_SKILL_C_NOTE	Coi chừng!… Muộn rồi.
+TOWER_OWL_4_ULT_DESCRIPTION	Tạo ra một cơn lốc đẩy tối đa {b.towers.owl.ultimate.enemies_max} kẻ địch lùi lại trên đường, gây {b.towers.owl.ultimate.s_dot_damage} sát thương chuẩn mỗi giây trong {b.towers.owl.ultimate.duration} giây lên mỗi kẻ bị ảnh hưởng.
+TOWER_OWL_4_ULT_NAME	CUỒNG PHONG ĐẨY LÙI
+TOWER_OWL_CHANGE_MODE_CHASE_DESCRIPTION	Tuần tra một vùng rộng để tìm kẻ địch.
+TOWER_OWL_CHANGE_MODE_CHASE_NAME	Chế độ Truy đuổi
+TOWER_OWL_CHANGE_MODE_CHASE_NOTE	Tìm và diệt.
+TOWER_OWL_CHANGE_MODE_RALLY_DESCRIPTION	Tấn công kẻ địch quanh khu vực đã chọn.
+TOWER_OWL_CHANGE_MODE_RALLY_NAME	Chế độ Tập hợp
+TOWER_OWL_CHANGE_MODE_RALLY_NOTE	Ta chờ. Ta quan sát. Ta tấn công.
+TOWER_OWL_DESC	Kết hợp lòng dũng cảm và trí tuệ, Kỵ Sĩ Cú tuần tra bầu trời, trừng phạt kẻ phạm tội và bảo vệ người cần giúp.
+TOWER_OWL_NAME	KỴ SĨ CÚ
+TOWER_OWL_UPGRADE_A_DESCRIPTION	Giảm chi phí xây và nâng cấp tháp {b.towers.owl.upgrades.upg_a.build_cost_red}.
+TOWER_OWL_UPGRADE_B_DESCRIPTION	Tháp bỏ qua {b.towers.owl.upgrades.upg_b.armor_red}% giáp của kẻ địch.
+TOWER_OWL_UPGRADE_C_DESCRIPTION	Giảm {b.towers.owl.upgrades.upg_c.skills_cd_red_factor}% thời gian hồi kỹ năng của tháp.
+TOWER_OWL_UPGRADE_D_DESCRIPTION	Tăng {b.towers.owl.upgrades.upg_d.atk_cooldown_factor}% tốc độ đánh của tháp ở cấp IV.
+TOWER_OWL_UPGRADE_F_DESCRIPTION	Tăng {b.towers.owl.upgrades.upg_f.s_range_factor}% tầm đánh của tháp.
+TOWER_OWL_UPGRADE_H_DESCRIPTION	Tăng {b.towers.owl.upgrades.upg_h.s_dmg_factor}% sát thương của tháp.
+TOWER_OWL_UPGRADE_I_DESCRIPTION	Tăng {b.towers.owl.upgrades.upg_i.s_speed_factor}% tốc độ di chuyển của Kỵ Sĩ Cú.
+TOWER_PALADINS_DESCRIPTION	Huấn luyện hiệp sĩ thánh, một dòng chiến binh thần thánh. Họ là hình mẫu của sự che chở thiêng liêng và phòng thủ thiên giới.
+TOWER_PALADINS_HEALING_DESCRIPTION	Hiệp sĩ thánh có thể chữa vết thương bằng Thánh Quang mỗi khi bị thương.
+TOWER_PALADINS_HEALING_DESCRIPTION_1	Hiệp sĩ thánh có thể tự hồi {b.kr1_mode.towers.paladins.healing.mod.s0_heal_min_base} đến {b.kr1_mode.towers.paladins.healing.mod.s0_heal_max_base} máu mỗi {b.kr1_mode.towers.paladins.healing.cooldown} giây.
+TOWER_PALADINS_HEALING_DESCRIPTION_2	Tăng lượng máu hồi lên {b.kr1_mode.towers.paladins.healing.mod.s1_heal_min_base}-{b.kr1_mode.towers.paladins.healing.mod.s1_heal_max_base}.
+TOWER_PALADINS_HEALING_DESCRIPTION_3	Tăng lượng máu hồi lên {b.kr1_mode.towers.paladins.healing.mod.s2_heal_min_base}-{b.kr1_mode.towers.paladins.healing.mod.s2_heal_max_base}.
+TOWER_PALADINS_HEALING_NAME	ÁNH SÁNG CHỮA LÀNH
+TOWER_PALADINS_HEALING_NAME_1	ÁNH SÁNG CHỮA LÀNH
+TOWER_PALADINS_HEALING_NAME_2	ÁNH SÁNG CHỮA LÀNH II
+TOWER_PALADINS_HEALING_NAME_3	ÁNH SÁNG CHỮA LÀNH III
+TOWER_PALADINS_HEALING_NOTE	Hãy có ánh sáng!
+TOWER_PALADINS_HOLY_STRIKE_DESCRIPTION	Mỗi đòn đánh có tỉ lệ trở thành Thánh Kích, gây sát thương thần thánh diện rộng.
+TOWER_PALADINS_HOLY_STRIKE_DESCRIPTION_1	Đòn đánh của hiệp sĩ thánh có tỉ lệ trở thành Thánh Kích, gây {b.kr1_mode.towers.paladins.holystrike.s0_damage_min_base} đến {b.kr1_mode.towers.paladins.holystrike.s0_damage_max_base} sát thương thần thánh diện rộng.
+TOWER_PALADINS_HOLY_STRIKE_DESCRIPTION_2	Tăng sát thương diện rộng của Thánh Kích lên {b.kr1_mode.towers.paladins.holystrike.s1_damage_min_base}-{b.kr1_mode.towers.paladins.holystrike.s1_damage_max_base} điểm.
+TOWER_PALADINS_HOLY_STRIKE_DESCRIPTION_3	Tăng sát thương diện rộng của Thánh Kích lên {b.kr1_mode.towers.paladins.holystrike.s2_damage_min_base}-{b.kr1_mode.towers.paladins.holystrike.s2_damage_max_base} điểm.
+TOWER_PALADINS_HOLY_STRIKE_NAME	THÁNH KÍCH
+TOWER_PALADINS_HOLY_STRIKE_NAME_1	THÁNH KÍCH
+TOWER_PALADINS_HOLY_STRIKE_NAME_2	THÁNH KÍCH II
+TOWER_PALADINS_HOLY_STRIKE_NAME_3	THÁNH KÍCH III
+TOWER_PALADINS_HOLY_STRIKE_NOTE	Hãy bị thanh tẩy bằng lửa thánh!
+TOWER_PALADINS_NAME	THÁNH ĐOÀN
+TOWER_PALADINS_SHIELD_DESCRIPTION	Tăng cường khả năng phòng thủ của hiệp sĩ thánh, giúp họ bền bỉ hơn.
+TOWER_PALADINS_SHIELD_DESCRIPTION_1	Tăng cường khả năng phòng thủ của hiệp sĩ thánh, nâng giáp lên mức CAO.
+TOWER_PALADINS_SHIELD_NAME	KHIÊN DŨNG CẢM
+TOWER_PALADINS_SHIELD_NAME_1	KHIÊN DŨNG CẢM
+TOWER_PALADINS_SHIELD_NOTE	Không lùi bước, không đầu hàng!
+TOWER_PRIESTESS_1_DESCRIPTION	Nhờ lời cầu nguyện và phép thuật thánh, không đồng minh nào gục ngã và không kẻ địch nào thoát khỏi mà lành lặn.
+TOWER_PRIESTESS_1_NAME	NỮ TU ÁNH SÁNG I
+TOWER_PRIESTESS_2_DESCRIPTION	Nhờ lời cầu nguyện và phép thuật thánh, không đồng minh nào gục ngã và không kẻ địch nào thoát khỏi mà lành lặn.
+TOWER_PRIESTESS_2_NAME	NỮ TU ÁNH SÁNG II
+TOWER_PRIESTESS_3_DESCRIPTION	Nhờ lời cầu nguyện và phép thuật thánh, không đồng minh nào gục ngã và không kẻ địch nào thoát khỏi mà lành lặn.
+TOWER_PRIESTESS_3_NAME	NỮ TU ÁNH SÁNG III
+TOWER_PRIESTESS_4_DESCRIPTION	Nhờ lời cầu nguyện và phép thuật thánh, không đồng minh nào gục ngã và không kẻ địch nào thoát khỏi mà lành lặn.
+TOWER_PRIESTESS_4_NAME	NỮ TU ÁNH SÁNG IV
+TOWER_PRIESTESS_4_SKILL_A_1_DESCRIPTION	Chiếu thánh quang lên một nhóm đơn vị, hồi {b.towers.light_priestess.skill_a.s_total_heal[1]} máu trong {b.towers.light_priestess.skill_a.duration[1]} giây và cho thêm {b.towers.light_priestess.skill_a.armor_inc[1]}% giáp trong thời gian đó.
+TOWER_PRIESTESS_4_SKILL_A_2_DESCRIPTION	Chiếu thánh quang lên một nhóm đơn vị, hồi {b.towers.light_priestess.skill_a.s_total_heal[2]} máu trong {b.towers.light_priestess.skill_a.duration[2]} giây và cho thêm {b.towers.light_priestess.skill_a.armor_inc[2]}% giáp trong thời gian đó.
+TOWER_PRIESTESS_4_SKILL_A_3_DESCRIPTION	Chiếu thánh quang lên một nhóm đơn vị, hồi {b.towers.light_priestess.skill_a.s_total_heal[3]} máu trong {b.towers.light_priestess.skill_a.duration[3]} giây và cho thêm {b.towers.light_priestess.skill_a.armor_inc[3]}% giáp trong thời gian đó.
+TOWER_PRIESTESS_4_SKILL_A_NAME	THÁNH ĐỊA
+TOWER_PRIESTESS_4_SKILL_A_NOTE	Tỏa sáng như kim cương.
+TOWER_PRIESTESS_4_SKILL_B_1_DESCRIPTION	Kẻ địch quanh tháp bị làm chậm {b.towers.light_priestess.skill_b.s_slow_factor[1]}% và bị câm lặng trong {b.towers.light_priestess.skill_b.silence_duration[1]} giây.
+TOWER_PRIESTESS_4_SKILL_B_2_DESCRIPTION	Kẻ địch quanh tháp bị làm chậm {b.towers.light_priestess.skill_b.s_slow_factor[2]}% và bị câm lặng trong {b.towers.light_priestess.skill_b.silence_duration[2]} giây.
+TOWER_PRIESTESS_4_SKILL_B_3_DESCRIPTION	Kẻ địch quanh tháp bị làm chậm {b.towers.light_priestess.skill_b.s_slow_factor[3]}% và bị câm lặng trong {b.towers.light_priestess.skill_b.silence_duration[3]} giây.
+TOWER_PRIESTESS_4_SKILL_B_NAME	VÒNG TĨNH LẶNG
+TOWER_PRIESTESS_4_SKILL_B_NOTE	Không nghe điều ác. Không nói điều ác.
+TOWER_PRIESTESS_4_SKILL_C_1_DESCRIPTION	Ban phước cho một tháp trong tầm, tăng {b.towers.light_priestess.skill_c.s_dmg_factor[1]}% sát thương của tháp trong {b.towers.light_priestess.skill_c.dmg_inc_duration[1]} giây.
+TOWER_PRIESTESS_4_SKILL_C_2_DESCRIPTION	Ban phước cho một tháp trong tầm, tăng {b.towers.light_priestess.skill_c.s_dmg_factor[2]}% sát thương của tháp trong {b.towers.light_priestess.skill_c.dmg_inc_duration[2]} giây.
+TOWER_PRIESTESS_4_SKILL_C_3_DESCRIPTION	Ban phước cho một tháp trong tầm, tăng {b.towers.light_priestess.skill_c.s_dmg_factor[3]}% sát thương của tháp trong {b.towers.light_priestess.skill_c.dmg_inc_duration[3]} giây.
+TOWER_PRIESTESS_4_SKILL_C_NAME	THẦN DƯỢC
+TOWER_PRIESTESS_4_SKILL_C_NOTE	Màn phô diễn sức mạnh chói lòa.
+TOWER_PRIESTESS_4_ULT_DESCRIPTION	Hóa thân thành hình thái thần thánh trong {b.towers.light_priestess.ultimate.duration} giây, tấn công bằng một chùm tia gây {b.towers.light_priestess.ultimate.s_damage_min}-{b.towers.light_priestess.ultimate.s_damage_max} sát thương phép mỗi giây, đồng thời phá giáp kẻ địch mỗi giây. Các đơn vị quanh tháp bất tử trong thời gian này.
+TOWER_PRIESTESS_4_ULT_NAME	HÓA THÂN ÁNH SÁNG
+TOWER_RANGER_1_DESCRIPTION	Giữ gìn sự bình yên của khu rừng là sứ mệnh của họ, và họ chẳng mấy thân thiện với người lạ.
+TOWER_RANGER_1_NAME	KIỂM LÂM TINH NHUỆ I
+TOWER_RANGER_2_DESCRIPTION	Giữ gìn sự bình yên của khu rừng là sứ mệnh của họ, và họ chẳng mấy thân thiện với người lạ.
+TOWER_RANGER_2_NAME	KIỂM LÂM TINH NHUỆ II
+TOWER_RANGER_3_DESCRIPTION	Giữ gìn sự bình yên của khu rừng là sứ mệnh của họ, và họ chẳng mấy thân thiện với người lạ.
+TOWER_RANGER_3_NAME	KIỂM LÂM TINH NHUỆ III
+TOWER_RANGER_4_DESCRIPTION	Giữ gìn sự bình yên của khu rừng là sứ mệnh của họ, và họ chẳng mấy thân thiện với người lạ.
+TOWER_RANGER_4_NAME	KIỂM LÂM TINH NHUỆ IV
+TOWER_RANGER_4_SKILL_A_1_DESCRIPTION	Bắn 3 mũi tên đặc biệt đầu độc mục tiêu, gây {b.towers.ranger.skill_a.poison.s_damage_total[1]} sát thương chuẩn trong {b.towers.ranger.skill_a.poison.duration[1]} giây.
+TOWER_RANGER_4_SKILL_A_2_DESCRIPTION	Bắn 3 mũi tên đặc biệt đầu độc mục tiêu, gây {b.towers.ranger.skill_a.poison.s_damage_total[2]} sát thương chuẩn trong {b.towers.ranger.skill_a.poison.duration[2]} giây.
+TOWER_RANGER_4_SKILL_A_3_DESCRIPTION	Bắn 3 mũi tên đặc biệt đầu độc mục tiêu, gây {b.towers.ranger.skill_a.poison.s_damage_total[3]} sát thương chuẩn trong {b.towers.ranger.skill_a.poison.duration[3]} giây.
+TOWER_RANGER_4_SKILL_A_NAME	TÊN TẨM ĐỘC
+TOWER_RANGER_4_SKILL_A_NOTE	Được tẩm bằng tình yêu.
+TOWER_RANGER_4_SKILL_B_1_DESCRIPTION	Bắn một phát tích lực gây {b.towers.ranger.skill_b.bullet.damage_min[1]}-{b.towers.ranger.skill_b.bullet.damage_max[1]} sát thương vật lý lên mục tiêu, làm choáng nó trong {b.towers.ranger.skill_b.stun_duration[1]} giây và làm chậm kẻ địch xung quanh {b.towers.ranger.skill_b.aura.s_slow_factor[1]}% trong {b.towers.ranger.skill_b.aura.duration[1]} giây.
+TOWER_RANGER_4_SKILL_B_2_DESCRIPTION	Bắn một phát tích lực gây {b.towers.ranger.skill_b.bullet.damage_min[2]}-{b.towers.ranger.skill_b.bullet.damage_max[2]} sát thương vật lý lên mục tiêu, làm choáng nó trong {b.towers.ranger.skill_b.stun_duration[2]} giây và làm chậm kẻ địch xung quanh {b.towers.ranger.skill_b.aura.s_slow_factor[2]}% trong {b.towers.ranger.skill_b.aura.duration[2]} giây.
+TOWER_RANGER_4_SKILL_B_3_DESCRIPTION	Bắn một phát tích lực gây {b.towers.ranger.skill_b.bullet.damage_min[3]}-{b.towers.ranger.skill_b.bullet.damage_max[3]} sát thương vật lý lên mục tiêu, làm choáng nó trong {b.towers.ranger.skill_b.stun_duration[3]} giây và làm chậm kẻ địch xung quanh {b.towers.ranger.skill_b.aura.s_slow_factor[3]}% trong {b.towers.ranger.skill_b.aura.duration[3]} giây.
+TOWER_RANGER_4_SKILL_B_NAME	PHÁT BẮN GAI GÓC
+TOWER_RANGER_4_SKILL_B_NOTE	Đất này đang thiếu chút rừng.
+TOWER_RANGER_4_SKILL_C_1_DESCRIPTION	Mũi tên bật nảy {b.towers.ranger.skill_c.max_bounces[1]} lần giữa các kẻ địch gần mục tiêu chính, mỗi lần gây {b.towers.ranger.skill_c.bounce_damage_mult[1]}% sát thương của lần trúng trước.
+TOWER_RANGER_4_SKILL_C_2_DESCRIPTION	Mũi tên bật nảy {b.towers.ranger.skill_c.max_bounces[2]} lần giữa các kẻ địch gần mục tiêu chính, mỗi lần gây {b.towers.ranger.skill_c.bounce_damage_mult[2]}% sát thương của lần trúng trước.
+TOWER_RANGER_4_SKILL_C_3_DESCRIPTION	Mũi tên bật nảy {b.towers.ranger.skill_c.max_bounces[3]} lần giữa các kẻ địch gần mục tiêu chính, mỗi lần gây {b.towers.ranger.skill_c.bounce_damage_mult[3]}% sát thương của lần trúng trước.
+TOWER_RANGER_4_SKILL_C_NAME	MẸO RỪNG XANH
+TOWER_RANGER_4_SKILL_C_NOTE	Đặc sản thực thụ của tiên tộc.
+TOWER_RANGER_4_ULT_DESCRIPTION	Cứ mỗi {b.towers.ranger.ultimate.cooldown} giây, giết ngay một kẻ địch có máu dưới {b.towers.ranger.ultimate.hp_threshold}% tổng máu.
+TOWER_RANGER_4_ULT_NAME	NHẮM BẮN TÀN NHẪN
+TOWER_RANGER_DESC	Với kiến thức về độc dược và tài ngụy trang bậc thầy, những kiểm lâm này giữ cho khu rừng sạch bóng kẻ ác và mọi hiểm nguy.
+TOWER_RANGER_NAME	KIỂM LÂM TINH NHUỆ
+TOWER_RANGERS_DESCRIPTION	Những bậc thầy cung thuật huyền thoại, họ có thể trút mưa tên nhanh hơn và xa hơn bất kỳ lực lượng nào trong vương quốc.
+TOWER_RANGERS_NAME	HANG Ổ KIỂM LÂM
+TOWER_RANGERS_POISON_DESCRIPTION	Đầu độc kẻ địch, gây sát thương theo thời gian.
+TOWER_RANGERS_POISON_DESCRIPTION_1	Đầu độc kẻ địch, gây {b.kr1_mode.towers.ranger.poison.mod.s0_damage_base} sát thương trong {b.kr1_mode.towers.ranger.poison.mod.duration} giây.
+TOWER_RANGERS_POISON_DESCRIPTION_2	Độc trở nên chết người hơn, gây {b.kr1_mode.towers.ranger.poison.mod.s1_damage_base} sát thương trong {b.kr1_mode.towers.ranger.poison.mod.duration} giây.
+TOWER_RANGERS_POISON_DESCRIPTION_3	Độc càng thêm chết chóc, gây {b.kr1_mode.towers.ranger.poison.mod.s2_damage_base} sát thương trong {b.kr1_mode.towers.ranger.poison.mod.duration} giây.
+TOWER_RANGERS_POISON_NAME	TÊN ĐỘC
+TOWER_RANGERS_POISON_NAME_1	TÊN ĐỘC
+TOWER_RANGERS_POISON_NAME_2	TÊN ĐỘC II
+TOWER_RANGERS_POISON_NAME_3	TÊN ĐỘC III
+TOWER_RANGERS_POISON_NOTE	Không đau đâu... lâu đâu.
+TOWER_RANGERS_THORNS_DESCRIPTION	Triệu hồi gai và dây leo bẫy, giữ chặt và vô hiệu hóa kẻ địch mặt đất trong tầm.
+TOWER_RANGERS_THORNS_DESCRIPTION_1	Triệu hồi gai và dây leo bẫy kẻ địch, gây {b.kr1_mode.towers.ranger.thorn.mod.s_damage_min_max} sát thương mỗi giây trong {b.kr1_mode.towers.ranger.thorn.mod.s0_duration_base} giây.
+TOWER_RANGERS_THORNS_DESCRIPTION_2	Tăng thời gian hiệu lực lên {b.kr1_mode.towers.ranger.thorn.mod.s1_duration_base} giây, giúp gai gây nhiều sát thương hơn.
+TOWER_RANGERS_THORNS_DESCRIPTION_3	Tăng thời gian hiệu lực lên {b.kr1_mode.towers.ranger.thorn.mod.s2_duration_base} giây, giúp gai gây sát thương còn nhiều hơn nữa.
+TOWER_RANGERS_THORNS_NAME	CƠN THỊNH NỘ CỦA RỪNG
+TOWER_RANGERS_THORNS_NAME_1	CƠN THỊNH NỘ CỦA RỪNG
+TOWER_RANGERS_THORNS_NAME_2	CƠN THỊNH NỘ CỦA RỪNG II
+TOWER_RANGERS_THORNS_NAME_3	CƠN THỊNH NỘ CỦA RỪNG III
+TOWER_RANGERS_THORNS_NOTE	Là bẫy đó!
+TOWER_ROOM_EQUIPPED_SKILLS	Kỹ năng đã trang bị
+TOWER_ROOM_EQUIPPED_TOWERS	Tháp đã trang bị
+TOWER_ROOM_LOCKED_SLOT	Đạt %d SAO để mở khóa.
+TOWER_ROOM_LVL	CẤP
+TOWER_ROOM_NEW	MỚI
+TOWER_ROOM_TUTORIAL_DESCRIPTION_STEP_1	Duyệt qua danh sách tháp.
+TOWER_ROOM_TUTORIAL_DESCRIPTION_STEP_2	Trang bị những tháp bạn muốn dùng trên chiến trường.
+TOWER_ROOM_TUTORIAL_DESCRIPTION_STEP_3	Mua nâng cấp và kỹ năng cho tháp.
+TOWER_ROOM_TUTORIAL_DESCRIPTION_STEP_4	Lên cấp tháp trong chiến đấu để nhận điểm nâng cấp và mở khóa kỹ năng mới.
+TOWER_ROOM_TUTORIAL_DESCRIPTION_STEP_5	Dùng điểm nâng cấp để mua kỹ năng mới cho tháp.
+TOWER_ROOM_TUTORIAL_ENTER_DESCRIPTION	Nâng cấp tháp của bạn!
+TOWER_ROOM_ULTIMATE	Tối Thượng
+TOWER_ROOM_XP	KN
+TOWER_ROOM_XP_BOOST_ICON	+KN
+TOWER_ROOM_XP_BOOST_INFO	Nhận gấp đôi KN
+TOWER_SELL	Bán Tháp
+TOWER_SNIPER_1_DESCRIPTION	Không ai thoát khỏi tầm nhìn và độ chính xác của những thiện xạ này (trừ khi đứng ở điểm mù của họ).
+TOWER_SNIPER_1_NAME	THÁP CANH GÁC I
+TOWER_SNIPER_2_DESCRIPTION	Không ai thoát khỏi tầm nhìn và độ chính xác của những thiện xạ này (trừ khi đứng ở điểm mù của họ).
+TOWER_SNIPER_2_NAME	THÁP CANH GÁC II
+TOWER_SNIPER_3_DESCRIPTION	Không ai thoát khỏi tầm nhìn và độ chính xác của những thiện xạ này (trừ khi đứng ở điểm mù của họ).
+TOWER_SNIPER_3_NAME	THÁP CANH GÁC III
+TOWER_SNIPER_4_DESCRIPTION	Không ai thoát khỏi tầm nhìn và độ chính xác của những thiện xạ này (trừ khi đứng ở điểm mù của họ).
+TOWER_SNIPER_4_NAME	THÁP CANH GÁC IV
+TOWER_SNIPER_4_SKILL_A_1_DESCRIPTION	Hạ gục kẻ địch bằng đòn đánh thường giúp đòn tiếp theo gây thêm {b.towers.sniper.skill_a.s_damage_factor[1]}% sát thương và giảm {b.towers.sniper.skill_a.cd_red_factor[1]}% thời gian hồi.
+TOWER_SNIPER_4_SKILL_A_2_DESCRIPTION	Hạ gục kẻ địch bằng đòn đánh thường giúp đòn tiếp theo gây thêm {b.towers.sniper.skill_a.s_damage_factor[2]}% sát thương và giảm {b.towers.sniper.skill_a.cd_red_factor[2]}% thời gian hồi.
+TOWER_SNIPER_4_SKILL_A_3_DESCRIPTION	Hạ gục kẻ địch bằng đòn đánh thường giúp đòn tiếp theo gây thêm {b.towers.sniper.skill_a.s_damage_factor[3]}% sát thương và giảm {b.towers.sniper.skill_a.cd_red_factor[3]}% thời gian hồi.
+TOWER_SNIPER_4_SKILL_A_NAME	ĐÀ CHIẾN ĐẤU
+TOWER_SNIPER_4_SKILL_A_NOTE	Viên này nối viên kia.
+TOWER_SNIPER_4_SKILL_B_1_DESCRIPTION	Đòn đánh chính xác gây chảy máu cho kẻ địch, gây {b.towers.sniper.skill_b.bleed.s_damage_min[1]}-{b.towers.sniper.skill_b.bleed.s_damage_max[1]} sát thương chuẩn trong {b.towers.sniper.skill_b.bleed.duration} giây.
+TOWER_SNIPER_4_SKILL_B_2_DESCRIPTION	Đòn đánh chính xác gây chảy máu cho kẻ địch, gây {b.towers.sniper.skill_b.bleed.s_damage_min[2]}-{b.towers.sniper.skill_b.bleed.s_damage_max[2]} sát thương chuẩn trong {b.towers.sniper.skill_b.bleed.duration} giây.
+TOWER_SNIPER_4_SKILL_B_3_DESCRIPTION	Đòn đánh chính xác gây chảy máu cho kẻ địch, gây {b.towers.sniper.skill_b.bleed.s_damage_min[3]}-{b.towers.sniper.skill_b.bleed.s_damage_max[3]} sát thương chuẩn trong {b.towers.sniper.skill_b.bleed.duration} giây.
+TOWER_SNIPER_4_SKILL_B_NAME	VẾT THƯƠNG CHÍ MẠNG
+TOWER_SNIPER_4_SKILL_B_NOTE	Ngươi sẽ cần băng gạc đấy.
+TOWER_SNIPER_4_SKILL_C_1_DESCRIPTION	Chú chó canh trung thành chặn và tấn công kẻ địch ở điểm mù của tháp trong chốc lát, gây {b.towers.sniper.skill_c.s_damage_min[1]}-{b.towers.sniper.skill_c.s_damage_max[1]} sát thương vật lý.
+TOWER_SNIPER_4_SKILL_C_2_DESCRIPTION	Chú chó canh trung thành chặn và tấn công kẻ địch ở điểm mù của tháp trong chốc lát, gây {b.towers.sniper.skill_c.s_damage_min[2]}-{b.towers.sniper.skill_c.s_damage_max[2]} sát thương vật lý.
+TOWER_SNIPER_4_SKILL_C_3_DESCRIPTION	Chú chó canh trung thành chặn và tấn công kẻ địch ở điểm mù của tháp trong chốc lát, gây {b.towers.sniper.skill_c.s_damage_min[3]}-{b.towers.sniper.skill_c.s_damage_max[3]} sát thương vật lý.
+TOWER_SNIPER_4_SKILL_C_NAME	CHÓ HỘ VỆ
+TOWER_SNIPER_4_SKILL_C_NOTE	Một chú chó hư ngoan.
+TOWER_SNIPER_4_ULT_DESCRIPTION	Cơ chế tiên tiến cho phép xạ thủ bắn 3 phát liên tiếp, mỗi phát gây thêm {b.towers.sniper.ultimate.s_damage_factor}% sát thương.
+TOWER_SNIPER_4_ULT_NAME	BA PHÁT LIÊN HOÀN
+TOWER_SNIPER_CHANGE_MODE_FOREMOST_DESCRIPTION	Chuyển mục tiêu sang kẻ địch gần lối ra nhất.
+TOWER_SNIPER_CHANGE_MODE_FOREMOST_NAME	Mục tiêu: Dẫn đầu
+TOWER_SNIPER_CHANGE_MODE_FOREMOST_NOTE	Muốn chết trước à?

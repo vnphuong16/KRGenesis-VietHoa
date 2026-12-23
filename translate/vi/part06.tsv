@@ -1,0 +1,300 @@
+POWER_ASPECT_OF_SOL_L5B_NAME	UY THẾ ÁP ĐẢO
+POWER_ASPECT_OF_SOL_L6_DESC	Khi được triệu hồi, Hóa Thân của Sol còn gây {b.upgrades.power_aspect_of_sol.l6.damage_min}-{b.upgrades.power_aspect_of_sol.l6.damage_max} sát thương chuẩn lên kẻ địch trong khu vực.
+POWER_ASPECT_OF_SOL_L6_NAME	GIÁNG LÂM TRỪNG PHẠT
+POWER_ASPECT_OF_SOL_MENUBOTTOM_DESCRIPTION	Triệu hồi hóa thân của hiệp sĩ đầu tiên để chiến đấu với kẻ địch.
+POWER_ASPECT_OF_SOL_MENUBOTTOM_NAME	HÓA THÂN CỦA SOL
+POWER_ASPECT_OF_SOL_NAME	HÓA THÂN CỦA SOL
+POWER_MUSKETEERS_DESC	Lính Ngự Lâm là lực lượng mới nhất của quân Linirea, dùng súng hỏa mai để hạ gục những kẻ địch quan trọng.
+POWER_MUSKETEERS_L1_DESC	Triệu hồi hai đơn vị tầm xa chiến đấu với kẻ địch trong {b.powers.musketeers.soldier.duration} giây.
+POWER_MUSKETEERS_L2A_DESC	Tăng thời gian tồn tại của đơn vị thêm {b.upgrades.power_musketeers.l2a.duration_inc} giây.
+POWER_MUSKETEERS_L2A_NAME	CUỘC SĂN DÀI
+POWER_MUSKETEERS_L2B_DESC	Tăng tầm bắn của đơn vị thêm {b.upgrades.power_musketeers.l2b.s_range_factor}% và tốc độ di chuyển thêm {b.upgrades.power_musketeers.l2b.s_movement_factor}%.
+POWER_MUSKETEERS_L2B_NAME	BAO QUÁT RỘNG
+POWER_MUSKETEERS_L3_DESC	Tăng sát thương của đơn vị thêm {b.upgrades.power_musketeers.l3.s_damage_inc}% và tốc độ đánh thêm {b.upgrades.power_musketeers.l3.s_attack_cooldown}%.
+POWER_MUSKETEERS_L3_NAME	SÚNG CẢI TIẾN
+POWER_MUSKETEERS_L4A_DESC	Lính ngự lâm gây thêm {b.upgrades.power_musketeers.l4a.extra_damage}% sát thương lên kẻ địch bị chặn và bị choáng.
+POWER_MUSKETEERS_L4A_NAME	NGẮM BẮN CHẾT NGƯỜI
+POWER_MUSKETEERS_L4B_DESC	Đòn bắn của lính ngự lâm xuyên {b.upgrades.power_musketeers.l4b.reduce_armor_factor}% giáp của mục tiêu.
+POWER_MUSKETEERS_L4B_NAME	ĐẠN LÕI THÉP
+POWER_MUSKETEERS_L5A_DESC	Giảm thời gian hồi triệu hồi {b.upgrades.power_musketeers.l5a.cd_reduction} giây và tăng tốc độ đánh thêm {b.upgrades.power_musketeers.l5a.s_attack_cooldown}%.
+POWER_MUSKETEERS_L5A_NAME	NẠP ĐẠN NHANH
+POWER_MUSKETEERS_L5B_DESC	Lính ngự lâm có {b.upgrades.power_musketeers.l5b.instakill_chance}% tỉ lệ giết ngay kẻ địch còn dưới {b.upgrades.power_musketeers.l5b.hp_threshold}% máu tối đa.
+POWER_MUSKETEERS_L5B_NAME	PHÁT BẮN TỈA
+POWER_MUSKETEERS_L6_DESC	Phát bắn đầu tiên của lính ngự lâm gây {b.upgrades.power_musketeers.l6.damage_min}-{b.upgrades.power_musketeers.l6.damage_max} sát thương nổ trong vùng nhỏ và làm choáng kẻ địch trong {b.upgrades.power_musketeers.l6.stun_duration} giây.
+POWER_MUSKETEERS_L6_NAME	ĐẠN CHÙM
+POWER_MUSKETEERS_MENUBOTTOM_DESCRIPTION	Triệu hồi lính ngự lâm bắn vào kẻ địch.
+POWER_MUSKETEERS_MENUBOTTOM_NAME	NGỰ LÂM QUÂN TINH NHUỆ
+POWER_MUSKETEERS_NAME	NGỰ LÂM QUÂN TINH NHUỆ
+POWER_RAIN_OF_FIRE_DESC	Triệu hồi sức mạnh hủy diệt của ma thuật, trút mưa thiên thạch rực lửa xuống một khu vực, gây lượng sát thương khổng lồ lên kẻ địch.
+POWER_RAIN_OF_FIRE_L1_DESC	Trút {b.powers.rain_of_fire.meteor_count} thiên thạch rực lửa xuống một khu vực, gây {b.powers.rain_of_fire.bullet.damage_min}-{b.powers.rain_of_fire.bullet.damage_max} sát thương chuẩn lên kẻ địch.
+POWER_RAIN_OF_FIRE_L2A_DESC	Giảm thời gian hồi phép {b.upgrades.power_rain_of_fire.l2a.cd_reduction} giây.
+POWER_RAIN_OF_FIRE_L2A_NAME	THI PHÉP THẦN TỐC
+POWER_RAIN_OF_FIRE_L2B_DESC	Tăng sát thương thiên thạch thêm {b.upgrades.power_rain_of_fire.l2b.s_damage_factor}%.
+POWER_RAIN_OF_FIRE_L2B_NAME	BỐC CHÁY DỮ DỘI
+POWER_RAIN_OF_FIRE_L3_DESC	Thiên thạch giờ thiêu đốt mặt đất, gây {b.upgrades.power_rain_of_fire.l3.s_damage_min}-{b.upgrades.power_rain_of_fire.l3.s_damage_max} sát thương chuẩn trong {b.upgrades.power_rain_of_fire.l3.duration} giây.
+POWER_RAIN_OF_FIRE_L3_NAME	DUNG NHAM TRÀN
+POWER_RAIN_OF_FIRE_L4A_DESC	Tăng sát thương mặt đất cháy thêm {b.upgrades.power_rain_of_fire.l4a.s_damage_inc}% và thời gian thêm {b.upgrades.power_rain_of_fire.l4a.duration_inc} giây.
+POWER_RAIN_OF_FIRE_L4A_NAME	SÓNG NHIỆT
+POWER_RAIN_OF_FIRE_L4B_DESC	Bắn thêm {b.upgrades.power_rain_of_fire.l4b.meteor_inc} thiên thạch vào khu vực.
+POWER_RAIN_OF_FIRE_L4B_NAME	MẢNH VỠ THIÊU ĐỐT
+POWER_RAIN_OF_FIRE_L5A_DESC	Mặt đất cháy làm chậm kẻ địch {b.upgrades.power_rain_of_fire.l5a.s_slow_factor}% trong {b.upgrades.power_rain_of_fire.l5a.duration} giây.
+POWER_RAIN_OF_FIRE_L5A_NAME	BIỂN LỬA NUỐT CHỬNG
+POWER_RAIN_OF_FIRE_L5B_DESC	Thiên thạch phát nổ thêm một lần sau khi va chạm, gây {b.upgrades.power_rain_of_fire.l5b.damage_min}-{b.upgrades.power_rain_of_fire.l5b.damage_max} sát thương chuẩn.
+POWER_RAIN_OF_FIRE_L5B_NAME	LÕI BẤT ỔN
+POWER_RAIN_OF_FIRE_L6_DESC	Bắn thêm {b.upgrades.power_rain_of_fire.l6.cataclysm_count} thiên thạch khắp màn chơi và giảm thời gian hồi phép {b.upgrades.power_rain_of_fire.l6.cd_reduction} giây.
+POWER_RAIN_OF_FIRE_L6_NAME	ĐẠI HỒNG THỦY LỬA
+POWER_RAIN_OF_FIRE_MENUBOTTOM_DESCRIPTION	Trút mưa thiên thạch xuống một khu vực, gây sát thương lên kẻ địch bên dưới.
+POWER_RAIN_OF_FIRE_MENUBOTTOM_NAME	MƯA LỬA
+POWER_RAIN_OF_FIRE_NAME	Mưa Lửa
+POWER_REGENERATION_CIRCLE_DESC	Những tu sĩ rừng xanh mạnh mẽ và ẩn dật chỉ rời khỏi rừng khi tình thế nguy cấp và đồng minh cần giúp đỡ.
+POWER_REGENERATION_CIRCLE_L1_DESC	Hồi máu cho tối đa {b.powers.regeneration_circle.max_targets} đơn vị đồng minh, tổng cộng {b.powers.regeneration_circle.heal.s_total_healing} máu mỗi đơn vị trong {b.powers.regeneration_circle.duration} giây.
+POWER_REGENERATION_CIRCLE_L2A_DESC	Tăng tổng lượng hồi máu mỗi mục tiêu lên {b.upgrades.power_regeneration_circle.l2a.s_total_healing}.
+POWER_REGENERATION_CIRCLE_L2A_NAME	SINH LỰC CƯỜNG HÓA
+POWER_REGENERATION_CIRCLE_L2B_DESC	Tăng số đồng minh chịu ảnh hưởng của phép lên {b.upgrades.power_regeneration_circle.l2b.s_new_total_targets}.
+POWER_REGENERATION_CIRCLE_L2B_NAME	MỞ RỘNG PHẠM VI
+POWER_REGENERATION_CIRCLE_L3_DESC	Tu sĩ ở lại trên đường sau khi thi phép, chiến đấu với kẻ địch đang đến.
+POWER_REGENERATION_CIRCLE_L3_NAME	VỆ THẦN THIÊN NHIÊN
+POWER_REGENERATION_CIRCLE_L4A_DESC	Anh hùng trong vòng tròn nhận thêm {b.upgrades.power_regeneration_circle.l4a.s_hero_heal_factor}% lượng hồi máu từ phép.
+POWER_REGENERATION_CIRCLE_L4A_NAME	HỒI XUÂN
+POWER_REGENERATION_CIRCLE_L4B_DESC	Kẻ địch đi qua vòng tròn bị làm chậm {b.upgrades.power_regeneration_circle.l4b.s_slow}% trong suốt thời gian phép.
+POWER_REGENERATION_CIRCLE_L4B_NAME	SA LẦY
+POWER_REGENERATION_CIRCLE_L5A_DESC	Khi thi triển, phép giảm {b.upgrades.power_regeneration_circle.l5a.cooldown_reduction}% thời gian hồi kỹ năng của anh hùng trong khu vực.
+POWER_REGENERATION_CIRCLE_L5A_NAME	PHƯỚC LÀNH THIÊN NHIÊN
+POWER_REGENERATION_CIRCLE_L5B_DESC	Đơn vị đồng minh trong vòng tròn và chính tu sĩ bất khả xâm phạm trong {b.upgrades.power_regeneration_circle.l5b.duration} giây.
+POWER_REGENERATION_CIRCLE_L5B_NAME	KHIÊN LÁ
+POWER_REGENERATION_CIRCLE_L6_DESC	Tu sĩ trở nên mạnh hơn và hồi {b.powers.regeneration_circle.archdruid.heal_per_hit} máu cho đồng minh trong vòng tròn mỗi đòn đánh.
+POWER_REGENERATION_CIRCLE_L6_NAME	PHƯỚC LÀNH ĐẠI TU SĨ
+POWER_REGENERATION_CIRCLE_MENUBOTTOM_DESCRIPTION	Triệu hồi một tu sĩ hồi máu cho đồng minh.
+POWER_REGENERATION_CIRCLE_MENUBOTTOM_NAME	HIỀN GIẢ HOANG DÃ
+POWER_REGENERATION_CIRCLE_NAME	HIỀN GIẢ HOANG DÃ
+POWER_REGENERATION_CIRCLE_SOLDIER_NAME	FINEGAS
+POWER_REGSON_DESC	Người thừa kế thực sự của Ngai Vàng Hoàng Hôn có thể tàn sát kẻ địch ngay tại chỗ khi xuất hiện trên chiến trường.
+POWER_REGSON_L1_DESC	Reg'son giết ngay một kẻ địch có tối đa {b.powers.regson.instakill_hp_max} máu. Kẻ địch mạnh hơn sẽ chịu sát thương chuẩn bằng {b.powers.regson.hp_max_damage_factor}% máu tối đa thay thế. Với trùm, sát thương bằng {b.powers.regson.boss_hp_max_damage_factor}% máu tối đa.
+POWER_REGSON_L2A_DESC	Tăng ngưỡng máu tối đa để giết ngay từ {b.powers.regson.instakill_hp_max} lên {b.upgrades.power_regson.l2a.s_new_instakill_hp_max}.
+POWER_REGSON_L2A_NAME	LUÔN HOÀN THÀNH
+POWER_REGSON_L2B_DESC	Giảm thời gian hồi phép {b.upgrades.power_regson.l2b.cooldown_reduction} giây.
+POWER_REGSON_L2B_NAME	LUÔN SẴN SÀNG
+POWER_REGSON_L3_DESC	Đòn của Reg'son còn làm choáng mục tiêu và mọi kẻ địch xung quanh trong {b.upgrades.power_regson.l3.stun_duration} giây.
+POWER_REGSON_L3_NAME	TƯ THẾ ĐÁNG SỢ
+POWER_REGSON_L4A_DESC	Nếu mục tiêu chết, Reg'son tấn công mọi kẻ địch trong vùng nhỏ, gây {b.upgrades.power_regson.l4a.damage_min}-{b.upgrades.power_regson.l4a.damage_max} sát thương vật lý.
+POWER_REGSON_L4A_NAME	LƯỠI KIẾM XOAY
+POWER_REGSON_L4B_DESC	Tăng sát thương lên kẻ địch vượt ngưỡng giết ngay thành {b.upgrades.power_regson.l4b.hp_max_damage_factor}% máu tối đa ( {b.upgrades.power_regson.l4b.boss_hp_max_damage_factor}% với trùm).
+POWER_REGSON_L4B_NAME	KHẮC TINH
+POWER_REGSON_L5A_DESC	Mỗi kẻ địch bị Reg'son giết giảm thời gian hồi phép {b.upgrades.power_regson.l5a.cooldown_per_kill} giây.
+POWER_REGSON_L5A_NAME	MINH OAN
+POWER_REGSON_L5B_DESC	Làm suy yếu trùm và tiểu trùm khiến chúng nhận thêm {b.upgrades.power_regson.l5b.s_extra_damage}% sát thương từ nguồn khác trong {b.upgrades.power_regson.l5b.duration} giây.
+POWER_REGSON_L5B_NAME	CẮT CỔ
+POWER_REGSON_L6_DESC	Cứ mỗi {b.upgrades.power_regson.l6.uses} lần dùng phép, thời gian hồi được làm mới ngay lập tức.
+POWER_REGSON_L6_NAME	CUỘC SĂN QUỶ DỊ
+POWER_REGSON_MENUBOTTOM_DESCRIPTION	Reg'son ra đòn, hành quyết một kẻ địch.
+POWER_REGSON_MENUBOTTOM_NAME	BẢN ÁN TỬ
+POWER_REGSON_NAME	BẢN ÁN TỬ
+POWER_REINFORCEMENTS_DESC	Tình huống đặc biệt đòi hỏi biện pháp đặc biệt, và dân thường sẵn sàng góp tay (và chĩa ba) để bảo vệ vương quốc khỏi quân xâm lược.
+POWER_REINFORCEMENTS_L1_DESC	Triệu hồi hai đơn vị cận chiến chiến đấu với kẻ địch trong {b.powers.reinforcements.soldier.duration} giây.
+POWER_REINFORCEMENTS_L2A_DESC	Tăng thời gian tồn tại của đơn vị thêm {b.upgrades.power_reinforcements.l2a.duration_extra} giây.
+POWER_REINFORCEMENTS_L2A_NAME	HIỆN DIỆN LÂU DÀI
+POWER_REINFORCEMENTS_L2B_DESC	Tăng sát thương của đơn vị thêm {b.upgrades.power_reinforcements.l2b.s_damage_factor}%.
+POWER_REINFORCEMENTS_L2B_NAME	BÀI HỌC CHIẾN ĐẤU
+POWER_REINFORCEMENTS_L3_DESC	Tăng giáp của đơn vị thêm {b.upgrades.power_reinforcements.l3.armor}% và máu thêm {b.upgrades.power_reinforcements.l3.s_hp_factor}%.
+POWER_REINFORCEMENTS_L3_NAME	TRANG BỊ CHẤT LƯỢNG
+POWER_REINFORCEMENTS_L4A_DESC	Giảm thời gian hồi {b.upgrades.power_reinforcements.l4a.cooldown_decrease} giây và tăng tốc độ di chuyển.
+POWER_REINFORCEMENTS_L4A_NAME	LUYỆN TẬP THỂ LỰC
+POWER_REINFORCEMENTS_L4B_DESC	Tăng giáp thêm {b.upgrades.power_reinforcements.l4b.armor_increase}%.
+POWER_REINFORCEMENTS_L4B_NAME	GIÁP XÍCH
+POWER_REINFORCEMENTS_L5A_DESC	Tăng sát thương của đơn vị thêm {b.upgrades.power_reinforcements.l5a.s_dmg_factor}% và máu tối đa thêm {b.upgrades.power_reinforcements.l5a.s_hp_factor}%.
+POWER_REINFORCEMENTS_L5A_NAME	THÉP TÔI
+POWER_REINFORCEMENTS_L5B_DESC	Đơn vị giờ phản lại {b.upgrades.power_reinforcements.l5b.spiked_armor}% sát thương từ đòn cận chiến nhận vào.
+POWER_REINFORCEMENTS_L5B_NAME	GIÁP GAI
+POWER_REINFORCEMENTS_L6_DESC	Triệu hồi một người cầm cờ có {b.powers.reinforcements.special_soldier.hp_max} máu và gây {b.powers.reinforcements.special_soldier.melee_attack.damage_min}-{b.powers.reinforcements.special_soldier.melee_attack.damage_max} sát thương vật lý. Người cầm cờ còn giúp đơn vị gần đó tăng {b.powers.reinforcements.special_soldier.buff_armor_max_factor}% giáp và {b.powers.reinforcements.special_soldier.s_buff_dmg_factor}% sát thương.
+POWER_REINFORCEMENTS_L6_NAME	NGƯỜI CẦM CỜ VÔ ĐỊCH
+POWER_REINFORCEMENTS_MENUBOTTOM_DESCRIPTION	Triệu hồi thêm đơn vị cận chiến để chiến đấu với kẻ địch.
+POWER_REINFORCEMENTS_MENUBOTTOM_NAME	QUÂN TIẾP VIỆN
+POWER_REINFORCEMENTS_NAME	Quân Tiếp Viện
+POWER_ROOM_EQUIPPED_POWERS	Phép đã trang bị
+POWER_ROYAL_EDICT_DESC	Dù trông yếu ớt, Lão Vương đủ thông thái để cổ vũ các tháp, giúp chúng gây thêm sát thương.
+POWER_ROYAL_EDICT_L1_DESC	Tăng sát thương của các tháp gần đó thêm {b.powers.royal_edict.s_buff_dmg_factor}% trong {b.powers.royal_edict.mod_duration} giây.
+POWER_ROYAL_EDICT_L2A_DESC	Tăng tầm bắn của tháp thêm {b.upgrades.power_royal_edict.l2a.s_range_factor}%.
+POWER_ROYAL_EDICT_L2A_NAME	TẦM NHÌN BAN PHƯỚC
+POWER_ROYAL_EDICT_L2B_DESC	Doanh trại hồi sinh ngay toàn bộ lính.
+POWER_ROYAL_EDICT_L2B_NAME	LỜI HIỆU TRIỆU
+POWER_ROYAL_EDICT_L3_DESC	Tăng phạm vi của phép thêm {b.upgrades.power_royal_edict.l3.s_range_factor}%.
+POWER_ROYAL_EDICT_L3_NAME	VẦN THƠ CỔ VŨ
+POWER_ROYAL_EDICT_L4A_DESC	Tăng hiệu ứng cường hóa sát thương thêm {b.upgrades.power_royal_edict.l4a.dmg_factor_inc}%.
+POWER_ROYAL_EDICT_L4A_NAME	QUYẾT TÂM MÃNH LIỆT
+POWER_ROYAL_EDICT_L4B_DESC	Kẻ địch rơi thêm vàng trong suốt thời gian phép.
+POWER_ROYAL_EDICT_L4B_NAME	PHẦN THƯỞNG HẬU HĨNH
+POWER_ROYAL_EDICT_L5A_DESC	Làm mới ngay thời gian hồi kỹ năng của tháp (trừ kỹ năng Tối Thượng).
+POWER_ROYAL_EDICT_L5A_NAME	HIỆU SUẤT ĐỒNG ĐỘI
+POWER_ROYAL_EDICT_L5B_DESC	Tăng thời gian hiệu lực của phép thêm {b.upgrades.power_royal_edict.l5b.s_duration_factor}%.
+POWER_ROYAL_EDICT_L5B_NAME	VẢI TINH XẢO
+POWER_ROYAL_EDICT_L6_DESC	Hiệu ứng của phép trở thành toàn bản đồ.
+POWER_ROYAL_EDICT_L6_NAME	CHIẾU CHỈ TOÀN CÕI
+POWER_ROYAL_EDICT_MENUBOTTOM_DESCRIPTION	Tăng sát thương của các tháp gần đó trong vài giây.
+POWER_ROYAL_EDICT_MENUBOTTOM_NAME	CHIẾU CHỈ HOÀNG GIA
+POWER_ROYAL_EDICT_NAME	Chiếu Chỉ Hoàng Gia
+POWER_SHEEPMORPH_BARBARIAN_SHEEP_NAME	Cừu Man Rợ
+POWER_SHEEPMORPH_BOMB_SHEEP_NAME	Cừu Bom
+POWER_SHEEPMORPH_DESC	Đôi khi ma thuật không phải để thổi bay mọi thứ, mà để biến đổi mọi thứ, như kẻ thù của bạn... để rồi thổi bay chúng.
+POWER_SHEEPMORPH_L1_DESC	Biến tối đa {b.powers.sheepmorph.max_targets} kẻ địch trong khu vực thành cừu trong {b.powers.sheepmorph.duration} giây. Máu của cừu bằng {b.powers.sheepmorph.hp_factor}% máu của kẻ địch bị biến hình.
+POWER_SHEEPMORPH_L2A_DESC	Tăng thời gian hiệu lực của phép lên {b.upgrades.power_sheepmorph.l2a.s_new_total_duration} giây.
+POWER_SHEEPMORPH_L2A_NAME	ĐẦU ÓC NÔNG TRẠI
+POWER_SHEEPMORPH_L2B_DESC	Tăng số kẻ địch chịu ảnh hưởng của phép lên {b.upgrades.power_sheepmorph.l2b.s_new_total_targets}.
+POWER_SHEEPMORPH_L2B_NAME	ĐẠO QUÂN NÔNG TRẠI
+POWER_SHEEPMORPH_L3_DESC	Kẻ địch bị biến hình có {b.upgrades.power_sheepmorph.l3.chance}% tỉ lệ lây lời nguyền sang kẻ địch gần đó khi chết.
+POWER_SHEEPMORPH_L3_NAME	LÂY LAN
+POWER_SHEEPMORPH_L4A_DESC	Kẻ địch bị biến thành cừu ninja đi dọc đường và chiến đấu với kẻ địch. Cừu ninja có {b.powers.sheepmorph.hp_factor}% máu của kẻ địch gốc và gây {b.powers.sheepmorph.ninja.melee_attack.damage_min}-{b.powers.sheepmorph.ninja.melee_attack.damage_max} sát thương vật lý.
+POWER_SHEEPMORPH_L4A_NAME	CỪU NINJA
+POWER_SHEEPMORPH_L4B_DESC	Kẻ địch bị biến thành những con cừu nhanh nhẹn, chết chóc bay ngược lại và phát nổ khi chết, gây {b.upgrades.power_sheepmorph.l4b.damage_min}-{b.upgrades.power_sheepmorph.l4b.damage_max} sát thương nổ. Máu của cừu bằng {b.upgrades.power_sheepmorph.l4b.hp_factor}% máu của kẻ địch bị biến hình.
+POWER_SHEEPMORPH_L4B_NAME	SIÊU CỪU
+POWER_SHEEPMORPH_L5A_DESC	Cừu Ninja mất {b.upgrades.power_sheepmorph.l5a.hp_percent_per_second}% tổng máu mỗi giây, lây lời nguyền nhanh hơn.
+POWER_SHEEPMORPH_L5A_NAME	BẢN NĂNG BẨM SINH
+POWER_SHEEPMORPH_L5B_DESC	Cứ mỗi {b.upgrades.power_sheepmorph.l5b.cooldown} giây, cừu thả bom (tối đa {b.upgrades.power_sheepmorph.l5b.max_bombs} quả mỗi con) tồn tại trong {b.upgrades.power_sheepmorph.l5b.duration} giây, mỗi quả gây {b.upgrades.power_sheepmorph.l5b.damage_min}-{b.upgrades.power_sheepmorph.l5b.damage_max} sát thương nổ.
+POWER_SHEEPMORPH_L5B_NAME	CỪU BOM
+POWER_SHEEPMORPH_L6_DESC	Biến một kẻ địch thành cừu man rợ có {b.powers.sheepmorph.barbarian.hp_max} máu và gây {b.powers.sheepmorph.barbarian.melee_attack.damage_min}-{b.powers.sheepmorph.barbarian.melee_attack.damage_max} sát thương vật lý lên kẻ địch.
+POWER_SHEEPMORPH_L6_NAME	NHÀ VÔ ĐỊCH CỦA LOÀI CỪU
+POWER_SHEEPMORPH_MENUBOTTOM_DESCRIPTION	Biến kẻ địch thành cừu.
+POWER_SHEEPMORPH_MENUBOTTOM_NAME	BIẾN CỪU
+POWER_SHEEPMORPH_NAME	BIẾN CỪU
+POWER_SHEEPMORPH_NINJA_SHEEP_NAME	Cừu Ninja
+POWER_SOARING_SHOP_DESC	Cửa hàng gnome làm ăn phát đạt này không biết đến giới hạn, đưa việc kinh doanh lên tận bầu trời.
+POWER_SOARING_SHOP_L1_DESC	Cửa Hàng Gnome tồn tại trong {b.powers.soaring_shop.duration} giây và tấn công kẻ địch bằng hàng hóa gây {b.powers.soaring_shop.attack_1.damage_min}-{b.powers.soaring_shop.attack_1.damage_max} sát thương nổ.
+POWER_SOARING_SHOP_L2A_DESC	Tăng vùng ảnh hưởng của vụ nổ thêm {b.upgrades.power_soaring_shop.l2a.s_radius_factor}%.
+POWER_SOARING_SHOP_L2A_NAME	DỊCH VỤ LỪNG DANH
+POWER_SOARING_SHOP_L2B_DESC	Giảm thời gian hồi phép {b.upgrades.power_soaring_shop.l2b.cd_reduction} giây.
+POWER_SOARING_SHOP_L2B_NAME	NHẬP HÀNG NHANH
+POWER_SOARING_SHOP_L3_DESC	Gnome giờ còn ném Bom Băng, gây {b.powers.soaring_shop.attack_2.damage_min}-{b.powers.soaring_shop.attack_2.damage_max} sát thương nổ và đóng băng kẻ địch trong {b.powers.soaring_shop.attack_2.stun_duration} giây.
+POWER_SOARING_SHOP_L3_NAME	CHIẾN TRANH LẠNH
+POWER_SOARING_SHOP_L4A_DESC	Tăng sát thương của mọi đòn tấn công từ Cửa Hàng Gnome thêm {b.upgrades.power_soaring_shop.l4a.s_damage_inc}%.
+POWER_SOARING_SHOP_L4A_NAME	DANH MỤC HIỆN ĐẠI
+POWER_SOARING_SHOP_L4B_DESC	Giảm thời gian hồi ném Bom Băng {b.upgrades.power_soaring_shop.l4b.cd_reduction} giây.
+POWER_SOARING_SHOP_L4B_NAME	CHUỖI LẠNH
+POWER_SOARING_SHOP_L5A_DESC	Giảm thời gian hồi đòn đánh thường xuống {b.upgrades.power_soaring_shop.l5a.s_cd_reduction} giây.
+POWER_SOARING_SHOP_L5A_NAME	TỰ THANH TOÁN
+POWER_SOARING_SHOP_L5B_DESC	Tăng thời gian tồn tại của Cửa Hàng Gnome lên {b.upgrades.power_soaring_shop.l5b.s_duration_factor} giây.
+POWER_SOARING_SHOP_L5B_NAME	TĂNG CA
+POWER_SOARING_SHOP_L6_DESC	Cứ vài đòn, Gnome thả một quả bom béo mini gây {b.powers.soaring_shop.attack_3.damage_min}-{b.powers.soaring_shop.attack_3.damage_max} sát thương nổ.
+POWER_SOARING_SHOP_L6_NAME	THƯƠNG VỤ BÙNG NỔ
+POWER_SOARING_SHOP_MENUBOTTOM_DESCRIPTION	Triệu hồi một cửa hàng bay ném chất nổ.
+POWER_SOARING_SHOP_MENUBOTTOM_NAME	CỬA HÀNG GNOME
+POWER_SOARING_SHOP_NAME	CỬA HÀNG GNOME
+POWER_TELEPORTATION_SIGIL_DESC	Bí thuật dịch chuyển không gian thường được dùng trên chiến trường để làm rối loạn quân địch.
+POWER_TELEPORTATION_SIGIL_L1_DESC	Dịch chuyển một số ít kẻ địch lùi lại trên đường.
+POWER_TELEPORTATION_SIGIL_L2A_DESC	Thời gian kẻ địch xuất hiện lại trên đường tăng lên {b.upgrades.power_teleportation_sigil.l2a.s_duration_factor} giây.
+POWER_TELEPORTATION_SIGIL_L2A_NAME	TRUY VẾT BÍ THUẬT
+POWER_TELEPORTATION_SIGIL_L2B_DESC	Kẻ địch bị dịch chuyển bị làm chậm trong {b.upgrades.power_teleportation_sigil.l2b.slow_duration} giây.
+POWER_TELEPORTATION_SIGIL_L2B_NAME	CHUYỂN ĐỘNG CHẬM
+POWER_TELEPORTATION_SIGIL_L3_DESC	Kẻ địch có {b.upgrades.power_teleportation_sigil.l3.second_tp_chance}% tỉ lệ bị dịch chuyển lần thứ hai, xuất hiện lại xa hơn phía sau.
+POWER_TELEPORTATION_SIGIL_L3_NAME	PHÉP VANG VỌNG
+POWER_TELEPORTATION_SIGIL_L4A_DESC	Thời gian hồi của Ấn Dịch Chuyển giảm {b.upgrades.power_teleportation_sigil.l4a.s_cd_reduction} giây.
+POWER_TELEPORTATION_SIGIL_L4A_NAME	THÔNG THẠO ẤN CHÚ
+POWER_TELEPORTATION_SIGIL_L4B_DESC	Tăng số kẻ địch có thể bị dịch chuyển lên {b.upgrades.power_teleportation_sigil.l4b.max_tp_count}.
+POWER_TELEPORTATION_SIGIL_L4B_NAME	MỞ RỘNG PHẠM VI
+POWER_TELEPORTATION_SIGIL_L5A_DESC	Kẻ địch bị dịch chuyển gây ít hơn {b.upgrades.power_teleportation_sigil.l5a.s_damage_red}% sát thương và bị câm lặng trong {b.upgrades.power_teleportation_sigil.l5a.s_debuff_duration} giây.
+POWER_TELEPORTATION_SIGIL_L5A_NAME	SAY DỊCH CHUYỂN
+POWER_TELEPORTATION_SIGIL_L5B_DESC	Kẻ địch bị dịch chuyển lần thứ hai bị choáng trong {b.upgrades.power_teleportation_sigil.l5b.stun_duration} giây.
+POWER_TELEPORTATION_SIGIL_L5B_NAME	CHOÁNG VÁNG
+POWER_TELEPORTATION_SIGIL_L6_DESC	Kẻ địch có {b.upgrades.power_teleportation_sigil.l6.instakill_chance}% tỉ lệ không xuất hiện lại sau khi bị dịch chuyển.
+POWER_TELEPORTATION_SIGIL_L6_NAME	LẠC TRONG KHÔNG GIAN
+POWER_TELEPORTATION_SIGIL_MENUBOTTOM_DESCRIPTION	Dịch chuyển một số kẻ địch lùi lại trên đường.
+POWER_TELEPORTATION_SIGIL_MENUBOTTOM_NAME	ẤN DỊCH CHUYỂN
+POWER_TELEPORTATION_SIGIL_NAME	ẤN DỊCH CHUYỂN
+POWER_THUNDER_ZAPPER_DESC	Ngay cả trong quá khứ, người lùn đã nổi tiếng với việc nghịch các thế lực như sấm sét, khai thác nó thành vũ khí chết người.
+POWER_THUNDER_ZAPPER_L1_DESC	Triệu hồi Cỗ Máy Phóng Sét di chuyển dọc đường, gây {b.powers.thunder_zapper.damage_aura.s_damage_min}-{b.powers.thunder_zapper.damage_aura.s_damage_max} sát thương chuẩn diện rộng trong {b.powers.thunder_zapper.duration} giây.
+POWER_THUNDER_ZAPPER_L2A_DESC	Tăng sát thương của trường năng lượng thêm {b.upgrades.power_thunder_zapper.l2a.s_dmg_factor}%.
+POWER_THUNDER_ZAPPER_L2A_NAME	GIÁP CHÂN SẤM SÉT
+POWER_THUNDER_ZAPPER_L2B_DESC	Tăng thời gian tồn tại của Cỗ Máy lên {b.upgrades.power_thunder_zapper.l2b.s_duration_factor} giây.
+POWER_THUNDER_ZAPPER_L2B_NAME	ĐỒ CHỐNG HỒ QUANG
+POWER_THUNDER_ZAPPER_L3_DESC	Nâng cấp cuộn dây để phóng sét nảy giữa kẻ địch mỗi {b.upgrades.power_thunder_zapper.l3.cooldown} giây, gây {b.upgrades.power_thunder_zapper.l3.damage_min}-{b.upgrades.power_thunder_zapper.l3.damage_max} sát thương chuẩn mỗi lần nảy.
+POWER_THUNDER_ZAPPER_L3_NAME	CHUYỂN HƯỚNG SÉT
+POWER_THUNDER_ZAPPER_L4A_DESC	Giảm thời gian hồi của Cỗ Máy {b.upgrades.power_thunder_zapper.l4a.cd_reduction} giây.
+POWER_THUNDER_ZAPPER_L4A_NAME	CUỘN DÂY GIA CỐ
+POWER_THUNDER_ZAPPER_L4B_DESC	Làm chậm kẻ địch bị trường năng lượng gây sát thương {b.upgrades.power_thunder_zapper.l4b.s_slow_factor}%.
+POWER_THUNDER_ZAPPER_L4B_NAME	HỒ QUANG ĐIỆN GIẬT
+POWER_THUNDER_ZAPPER_L5A_DESC	Tăng vùng trường năng lượng của Cỗ Máy thêm {b.upgrades.power_thunder_zapper.l5a.s_radius_factor}%.
+POWER_THUNDER_ZAPPER_L5A_NAME	DÒNG ĐIỆN MỞ RỘNG
+POWER_THUNDER_ZAPPER_L5B_DESC	Làm choáng kẻ địch trong khu vực quanh vị trí triệu hồi Cỗ Máy trong {b.upgrades.power_thunder_zapper.l5b.stun_duration} giây.
+POWER_THUNDER_ZAPPER_L5B_NAME	TIA SÉT TÊ LIỆT
+POWER_THUNDER_ZAPPER_L6_DESC	Thêm sét đánh vào cuộn dây của Cỗ Máy mỗi {b.upgrades.power_thunder_zapper.l6.cooldown} giây, mỗi lần gây {b.upgrades.power_thunder_zapper.l6.damage_min}-{b.upgrades.power_thunder_zapper.l6.damage_max} sát thương chuẩn diện rộng.
+POWER_THUNDER_ZAPPER_L6_NAME	MÀN TRÌNH DIỄN CHỚP GIẬT
+POWER_THUNDER_ZAPPER_MENUBOTTOM_DESCRIPTION	Triệu hồi Cỗ Máy Phóng Sét giật điện kẻ địch.
+POWER_THUNDER_ZAPPER_MENUBOTTOM_NAME	MÁY PHÓNG SÉT
+POWER_THUNDER_ZAPPER_NAME	MÁY PHÓNG SÉT
+POWER_TYPE	Loại
+POWER_TYPE_DAMAGE	SÁT THƯƠNG
+POWER_TYPE_SUMMON	TRIỆU HỒI
+POWER_TYPE_UTILITY	HỖ TRỢ
+POWER_WINTERSONGS_WRATH_DESC	Elora Wintersong hỗ trợ bằng sức mạnh băng giá, triệu hồi bão tuyết đóng băng và cản trở kẻ địch.
+POWER_WINTERSONGS_WRATH_L1_DESC	Elora xuất hiện và tạo bão tuyết quanh mình, giảm {b.powers.wintersongs_wrath.s_slow_factor}% tốc độ di chuyển của kẻ địch gần đó trong {b.powers.wintersongs_wrath.duration} giây.
+POWER_WINTERSONGS_WRATH_L2A_DESC	Tăng thời gian bão tuyết lên {b.upgrades.power_wintersongs_wrath.l2a.s_duration} giây.
+POWER_WINTERSONGS_WRATH_L2A_NAME	GIÓ BẤT TẬN
+POWER_WINTERSONGS_WRATH_L2B_DESC	Tăng phạm vi ảnh hưởng của bão tuyết thêm {b.upgrades.power_wintersongs_wrath.l2b.s_radius_factor}%.
+POWER_WINTERSONGS_WRATH_L2B_NAME	VƯƠN XA BĂNG GIÁ
+POWER_WINTERSONGS_WRATH_L3_DESC	Elora phóng gai băng tiến theo mọi hướng của con đường, mỗi gai gây {b.upgrades.power_wintersongs_wrath.l3.damage_min}-{b.upgrades.power_wintersongs_wrath.l3.damage_max} sát thương phép lên kẻ địch.
+POWER_WINTERSONGS_WRATH_L3_NAME	CƠN THỊNH NỘ MÙA ĐÔNG
+POWER_WINTERSONGS_WRATH_L4A_DESC	Nhân đôi số gai băng tạo ra trên đường.
+POWER_WINTERSONGS_WRATH_L4A_NAME	MÙA ĐÔNG TIẾN BƯỚC
+POWER_WINTERSONGS_WRATH_L4B_DESC	Tăng hiệu ứng làm chậm của bão tuyết lên {b.upgrades.power_wintersongs_wrath.l4b.s_slow_factor}% tốc độ di chuyển của kẻ địch.
+POWER_WINTERSONGS_WRATH_L4B_NAME	TUYẾT DÀY
+POWER_WINTERSONGS_WRATH_L5A_DESC	Tăng sát thương của gai băng thêm {b.upgrades.power_wintersongs_wrath.l5a.s_damage_inc}%.
+POWER_WINTERSONGS_WRATH_L5A_NAME	BĂNG BẤT HOẠI
+POWER_WINTERSONGS_WRATH_L5B_DESC	Gai băng làm choáng kẻ địch trúng đòn trong {b.upgrades.power_wintersongs_wrath.l5b.stun_duration} giây.
+POWER_WINTERSONGS_WRATH_L5B_NAME	HẠ THÂN NHIỆT
+POWER_WINTERSONGS_WRATH_L6_DESC	Elora giờ còn làm chậm mọi kẻ địch trong màn chơi trong {b.upgrades.power_wintersongs_wrath.l6.duration} giây.
+POWER_WINTERSONGS_WRATH_L6_NAME	KỶ BĂNG HÀ
+POWER_WINTERSONGS_WRATH_MENUBOTTOM_DESCRIPTION	Triệu hồi Elora để đóng băng và cản trở kẻ địch.
+POWER_WINTERSONGS_WRATH_MENUBOTTOM_NAME	CƠN THỊNH NỘ CỦA WINTERSONG
+POWER_WINTERSONGS_WRATH_NAME	CƠN THỊNH NỘ CỦA WINTERSONG
+POWERS_TITLE	Phép thuật
+PRICE_FREE	Miễn phí
+PRIVACY_POLICY_ASK_AGE	Bạn sinh năm nào?
+PRIVACY_POLICY_BUTTON_LINK	Chính sách bảo mật
+PRIVACY_POLICY_CONSENT_SHORT	Trước khi chơi, vui lòng xác nhận bạn (và phụ huynh, nếu bạn là trẻ em hoặc vị thành niên) đã đọc và hiểu chính sách bảo mật của chúng tôi.
+PRIVACY_POLICY_LINK	CHÍNH SÁCH BẢO MẬT
+PRIVACY_POLICY_WELCOME	Chào mừng!
+PROCESSING YOUR REQUEST	ĐANG XỬ LÝ YÊU CẦU
+PROGRESSION_ROOM_reward_claim	NHẬN!
+QA_BY_LOLLIPOP	QA bởi Lollipop Robot
+QUIT	Thoát
+resist damage from	kháng sát thương từ
+RESTORE_PURCHASES	Khôi phục
+REWARD_CHEST_1_NAME	RƯƠNG CƠ BẢN
+REWARD_CHEST_2_NAME	RƯƠNG XA XỈ
+REWARD_GEMS_NAME	ĐÁ QUÝ
+SCREEN_MAP_COMING_SOON	SẮP\nRA MẮT
+SCREEN_ROOM_COMING_SOON	SẮP\nRA MẮT
+SECONDS_ABBREVIATION	s
+Sell this tower and get a %s GP refund.	Bán tháp này và nhận lại %s vàng.
+Sell Tower	Bán tháp
+SETTINGS_ADV_ALLOW_LETTERBOXING	Cho phép viền đen để vừa chiều rộng màn chơi.
+SETTINGS_ADV_HIGHLIGHT_AFFORDABLE	Làm nổi bật tháp có nâng cấp đủ tiền mua.
+SETTINGS_DISPLAY	Hiển thị
+SETTINGS_FRAMES_PER_SECOND	FPS
+SETTINGS_FULLSCREEN	Toàn màn hình
+SETTINGS_FULLSCREEN_BORDERLESS	Không viền
+SETTINGS_IMAGE_QUALITY	Chất lượng hình ảnh
+SETTINGS_LANGUAGE	Ngôn ngữ
+SETTINGS_LARGE_MOUSE_POINTER	Con trỏ chuột lớn
+SETTINGS_RETINA_DISPLAY	Màn hình Retina (Mac)
+SETTINGS_SCREEN_RESOLUTION	Độ phân giải
+SETTINGS_SUPPORT	Hỗ trợ
+SETTINGS_VSYNC	Vsync
+SHOP_DESKTOP_TITLE	CỬA HÀNG
+SHOP_ROOM_BEST_VALUE_TITLE	GIÁ\nTỐT NHẤT
+SHOP_ROOM_MOST_POPULAR_TITLE	PHỔ BIẾN\nNHẤT
+SKIP_CINEMATIC	BỎ QUA PHIM
+SLOT_CLOUD_DOWNLOAD_FAILED	Tải bản lưu từ iCloud thất bại, hãy thử lại sau.
+SLOT_CLOUD_DOWNLOAD_SUCCESSFUL	Tải xuống thành công.
+SLOT_CLOUD_UPLOAD_FAILED	Tải bản lưu lên iCloud thất bại, hãy thử lại sau.
+SLOT_CLOUD_UPLOAD_ICLOUD_NOT_CONFIGURED	Thiết bị chưa cấu hình iCloud.
+SLOT_CLOUD_UPLOAD_SUCCESSFUL	Tải lên thành công.
+SLOT_CLOUD_UPLOADING	Đang tải lên...
+SLOT_DELETE_SLOT	Xóa ô lưu?
+SLOT_NAME_UPPER	Ô LƯU
+SLOT_NEW_GAME	TRÒ CHƠI MỚI
+SOLDIER_ALLERIA_CAT_NAME	MÈO RỪNG
+SOLDIER_BARBARIAN_RANDOM_1_NAME	Ransack Root
+SOLDIER_BARBARIAN_RANDOM_10_NAME	Thor
+SOLDIER_BARBARIAN_RANDOM_11_NAME	Obelix
+SOLDIER_BARBARIAN_RANDOM_12_NAME	Drogo
+SOLDIER_BARBARIAN_RANDOM_13_NAME	Hogan
+SOLDIER_BARBARIAN_RANDOM_14_NAME	Ferrigno

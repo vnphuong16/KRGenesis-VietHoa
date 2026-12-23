@@ -1,0 +1,300 @@
+ENEMY_SWAMP_THING_DESCRIPTION	Những sinh vật ghê rợn thuộc về lớp bùn dưới đáy đầm lầy, giấc ngủ của chúng bị ma thuật ô uế phá vỡ.
+ENEMY_SWAMP_THING_EXTRA	- Hồi máu\n- Tiểu trùm
+ENEMY_SWAMP_THING_NAME	Quái Vật Đầm Lầy
+ENEMY_TAINTED_WOLF_DESCRIPTION	Sói xứ Valardul giờ đã bị ma thuật hắc ám biến dạng và trở thành tai họa của lãnh địa Blackburn.
+ENEMY_TAINTED_WOLF_EXTRA	- Né đòn tấn công\n- Kháng phép trung bình
+ENEMY_TAINTED_WOLF_NAME	Sói Ô Uế
+ENEMY_TRICKSTER_DESCRIPTION	Trong khi bọn trộm "lương thiện" dùng vũ lực, tên bịp bợm này ưa dùng màn khói và con dao mà bạn chẳng bao giờ thấy trước.
+ENEMY_TRICKSTER_EXTRA	- Không thể bị nhắm khi bị chặn\n- Kháng phép cao
+ENEMY_TRICKSTER_NAME	Kẻ Bịp Bợm
+ENEMY_TROLL_CHAMPION_DESCRIPTION	Mạnh hơn troll thông thường, thể lực vượt trội cho phép chúng ném rìu đi rất xa.
+ENEMY_TROLL_CHAMPION_EXTRA	- Hồi máu\n- Ném rìu từ xa
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_09_DESCRIPTION	Mạnh hơn troll thông thường, thể lực vượt trội cho phép chúng ném rìu đi rất xa.
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_09_EXTRA	- Giáp trung bình\n- Hồi máu\n- Ném rìu từ xa
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_09_NAME	Troll Vô Địch
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_12_DESCRIPTION	Mạnh hơn troll thông thường, thể lực vượt trội cho phép chúng ném rìu đi rất xa.
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_12_EXTRA	- Giáp trung bình\n- Hồi máu\n- Ném rìu từ xa
+ENEMY_TROLL_CHAMPION_JUMPER_STAGE_12_NAME	Troll Vô Địch
+ENEMY_TROLL_CHAMPION_NAME	Troll Vô Địch
+ENEMY_TROLL_CHIEFTAIN_DESCRIPTION	Những kẻ đánh mạnh này có nhiệm vụ giữ vững sĩ khí bằng trống trận, tiếp sức cho các troll khác.
+ENEMY_TROLL_CHIEFTAIN_EXTRA	- Hồi máu\n- Tăng tốc độ và sát thương cho troll gần đó
+ENEMY_TROLL_CHIEFTAIN_NAME	Tù Trưởng Troll
+ENEMY_TROLL_CRUSHER_DESCRIPTION	Chậm nhưng mạnh mẽ, Troll Nghiền dùng cột đá giáng những đòn làm rung chuyển mặt đất.
+ENEMY_TROLL_CRUSHER_EXTRA	- Hồi máu\n- Làm choáng các tháp gần đó\n- Tiểu trùm
+ENEMY_TROLL_CRUSHER_NAME	Troll Nghiền
+ENEMY_TROLL_GLIDER_DESCRIPTION	Để vượt qua những vực sâu, lũ troll chế ra tàu lượn thô sơ để nhảy từ vách đá này sang vách đá khác.
+ENEMY_TROLL_GLIDER_EXTRA	- Bay\n- Khi bị phá hủy, thả một Chiến Binh Troll xuống đường
+ENEMY_TROLL_GLIDER_NAME	Troll Tàu Lượn
+ENEMY_TROLL_GLIDER_STAGE_13_SUICIDE_DESCRIPTION	Để vượt qua những vực sâu, lũ troll chế ra tàu lượn thô sơ để nhảy từ vách đá này sang vách đá khác.
+ENEMY_TROLL_GLIDER_STAGE_13_SUICIDE_EXTRA	- Bay\n- Khi bị phá hủy, thả một Chiến Binh Troll xuống đường
+ENEMY_TROLL_GLIDER_STAGE_13_SUICIDE_NAME	Troll Tàu Lượn
+ENEMY_TROLL_PATHFINDER_DESCRIPTION	Những chiến binh cơ động trượt xuống các con đường băng trên núi với tốc độ chóng mặt.
+ENEMY_TROLL_PATHFINDER_EXTRA	- Giáp thấp\n- Không thể bị chặn trên mặt băng
+ENEMY_TROLL_PATHFINDER_NAME	Troll Dò Đường
+ENEMY_TROLL_WARRIOR_DESCRIPTION	Những thợ săn đến từ sâu trong núi ưa dùng giáo để săn mồi.
+ENEMY_TROLL_WARRIOR_EXTRA	- Hồi máu
+ENEMY_TROLL_WARRIOR_LANDING_DESCRIPTION	Những thợ săn đến từ sâu trong núi ưa dùng giáo để săn mồi.
+ENEMY_TROLL_WARRIOR_LANDING_EXTRA	- Hồi máu
+ENEMY_TROLL_WARRIOR_LANDING_NAME	Chiến Binh Troll
+ENEMY_TROLL_WARRIOR_NAME	Chiến Binh Troll
+ENEMY_TROLL_WARRIOR_STAGE_13_SUICIDE_GLIDER_DESCRIPTION	Những thợ săn đến từ sâu trong núi ưa dùng giáo để săn mồi.
+ENEMY_TROLL_WARRIOR_STAGE_13_SUICIDE_GLIDER_EXTRA	- Hồi máu
+ENEMY_TROLL_WARRIOR_STAGE_13_SUICIDE_GLIDER_NAME	Chiến Binh Troll
+ENEMY_TWILIGHT_AVENGER_DESCRIPTION	Bị lòng báo thù nuốt chửng, những chiến binh bọc giáp giờ dùng phép thuật khiến cả đồng loại phát nổ khi chết.
+ENEMY_TWILIGHT_AVENGER_EXTRA	- Yểm phép khiến đồng minh phát nổ khi chết\n- Giảm giáp khi bị chặn\n- Giáp cao
+ENEMY_TWILIGHT_AVENGER_NAME	Kẻ Báo Thù Hoàng Hôn
+ENEMY_TWILIGHT_DARKWING_DESCRIPTION	Đội quân chuồn chuồn cơ động có thể nhanh chóng làm rối loạn hàng phòng thủ vững chắc nhất.
+ENEMY_TWILIGHT_DARKWING_EXTRA	- Khi bị giết, thả một Kẻ Quấy Rối Hoàng Hôn xuống đường\n- Bay\n- Tầm xa
+ENEMY_TWILIGHT_DARKWING_NAME	Cánh Đen Hoàng Hôn
+ENEMY_TWILIGHT_DASHER_DESCRIPTION	Nhanh nhẹn và xảo quyệt hơn Kẻ Quấy Rối, chúng nổi tiếng với việc lách qua hàng phòng thủ.
+ENEMY_TWILIGHT_DASHER_EXTRA	- Lao xuyên qua kẻ địch, không thể bị chặn đồng thời gây sát thương diện rộng\n- Kháng phép thấp
+ENEMY_TWILIGHT_DASHER_NAME	Kẻ Lướt Hoàng Hôn
+ENEMY_TWILIGHT_ELITE_DESCRIPTION	Những chiến binh này không cần giáp để tự vệ, chúng sống và chết bằng lưỡi kiếm.
+ENEMY_TWILIGHT_ELITE_EXTRA	- Bắn một loạt tên\n- Hóa thành Cuồng Nộ trước khi chết
+ENEMY_TWILIGHT_ELITE_FURY_DESCRIPTION	Ở ngưỡng cửa tử, chiến binh Tinh Nhuệ Hoàng Hôn rơi vào trạng thái điên cuồng khiến chúng càng nguy hiểm hơn.
+ENEMY_TWILIGHT_ELITE_FURY_EXTRA
+ENEMY_TWILIGHT_ELITE_FURY_NAME	Cuồng Nộ Hoàng Hôn
+ENEMY_TWILIGHT_ELITE_NAME	Tinh Nhuệ Hoàng Hôn
+ENEMY_TWILIGHT_HARASSER_DESCRIPTION	Vừa chết chóc vừa khó nắm bắt khi cận chiến, Kẻ Quấy Rối thật tàn nhẫn.
+ENEMY_TWILIGHT_HARASSER_EXTRA	- Đòn tấn công tầm xa đặc biệt\n- Nhảy lùi khi bị chặn\n- Giáp thấp
+ENEMY_TWILIGHT_HARASSER_NAME	Kẻ Quấy Rối Hoàng Hôn
+ENEMY_TWILIGHT_SCOURGER_BANSHEE_DESCRIPTION	Tiếng vọng từ cái chết của Kẻ Hành Hạ gào thét đòi báo thù.
+ENEMY_TWILIGHT_SCOURGER_BANSHEE_EXTRA	- Phong tỏa tháp
+ENEMY_TWILIGHT_SCOURGER_BANSHEE_NAME	Nữ Yêu Hoàng Hôn
+ENEMY_TWILIGHT_SCOURGER_DESCRIPTION	Những nữ chủ nhân tôn sùng nỗi đau, coi sự sợ hãi là chìa khóa để củng cố đạo quân hoàng hôn.
+ENEMY_TWILIGHT_SCOURGER_EXTRA	- Tăng tốc độ di chuyển và sát thương cho đồng minh\n- Làm choáng một tháp khi chết\n- Kháng phép cao
+ENEMY_TWILIGHT_SCOURGER_NAME	Kẻ Hành Hạ Hoàng Hôn
+ENEMY_TWILIGHT_SHREDDER_DESCRIPTION	Tuy nhỏ bé, những kẻ săn mồi hung ác này tràn lên con mồi và ăn sạch nó chỉ trong vài phút.
+ENEMY_TWILIGHT_SHREDDER_EXTRA	- Tốc độ nhanh\n- Nhảy về phía kẻ địch
+ENEMY_TWILIGHT_SHREDDER_NAME	Bọ Ngựa Xé Xác
+ENEMY_TWILIGHT_TIDESHIFTER_DESCRIPTION	Những pháp sư bẻ cong sức mạnh bão tố theo ý mình để hành hạ kẻ thù.
+ENEMY_TWILIGHT_TIDESHIFTER_EXTRA	- Tạo vùng bão che khuất tầm nhìn\n- Đòn phép diện rộng tích tụ
+ENEMY_TWILIGHT_TIDESHIFTER_NAME	Kẻ Gọi Bão Hoàng Hôn
+ENEMY_WORG_DESCRIPTION	Không nhanh lắm nhưng chắc chắn rất hung tợn. Sẽ cắn còn đau hơn.
+ENEMY_WORG_EXTRA	- Kháng phép trung bình\n- Tốc độ nhanh\n- Né đòn tấn công
+ENEMY_WORG_NAME	Worg
+ENEMY_WORG_SPECIAL
+ENEMY_WULF_DESCRIPTION	Những cục lông nhanh và hung hãn, nhanh đến mức có thể lách qua doanh trại mà không hề hấn gì.
+ENEMY_WULF_EXTRA	- Tốc độ nhanh\n- Né đòn tấn công
+ENEMY_WULF_NAME	Sói Con
+ENEMY_WULF_SPECIAL
+ERROR_MESSAGE_GENERIC	Ối! Đã xảy ra lỗi.
+Extreme	Cực hạn
+FIRST_WEEK_PACK	Quà tặng
+GAME_MODE_LOCKED_STARS	Đạt %d SAO để mở khóa.
+GAME_TITLE_KR6	Kingdom Rush 6: Genesis
+GEMS_BARREL_NAME	THÙNG ĐÁ QUÝ
+GEMS_CHEST_NAME	RƯƠNG ĐÁ QUÝ
+GEMS_HANDFUL_NAME	NẮM ĐÁ QUÝ
+GEMS_MOUNTAIN_NAME	NÚI ĐÁ QUÝ
+GEMS_POUCH_NAME	TÚI ĐÁ QUÝ
+GEMS_WAGON_NAME	XE ĐÁ QUÝ
+GIFT_CLAIMED	Đã nhận quà
+GOOGLE_PLAY	Google Play
+HERO ROOM	ANH HÙNG
+HERO_ASHBITE_CLASS	RỒNG ĐỎ
+HERO_ASHBITE_DESC	Đã gắn bó với Hoàng tử Denas và quân đội của ngài, chú rồng đỏ cùng họ đi từ phương nam về sau chuyến phiêu lưu trước, luôn trung thành với hoàng tộc Linirea.
+HERO_ASHBITE_NAME	ASHBITE
+HERO_ASHBITE_SKILL_A_1_DESCRIPTION	Phun một luồng lửa hình nón gây {b.heroes.hero_ashbite.skill_a.aura.s_damage_min}-{b.heroes.hero_ashbite.skill_a.aura.s_damage_max} sát thương chuẩn lên kẻ địch trong khu vực.
+HERO_ASHBITE_SKILL_A_1_TITLE	HƠI THỞ RỰC LỬA I
+HERO_ASHBITE_SKILL_A_2_DESCRIPTION	Phun một luồng lửa hình nón gây {b.heroes.hero_ashbite.upgrades.upg_sa1.s_damage_min}-{b.heroes.hero_ashbite.upgrades.upg_sa1.s_damage_max} sát thương chuẩn lên kẻ địch trong khu vực.
+HERO_ASHBITE_SKILL_A_2_TITLE	HƠI THỞ RỰC LỬA II
+HERO_ASHBITE_SKILL_A_3_DESCRIPTION	Phun một luồng lửa hình nón gây {b.heroes.hero_ashbite.upgrades.upg_sa2.s_damage_min}-{b.heroes.hero_ashbite.upgrades.upg_sa2.s_damage_max} sát thương chuẩn lên kẻ địch trong khu vực.
+HERO_ASHBITE_SKILL_A_3_TITLE	HƠI THỞ RỰC LỬA III
+HERO_ASHBITE_SKILL_B_1_DESCRIPTION	Hắt hơi làm choáng kẻ địch trong {b.heroes.hero_ashbite.skill_b.stun_duration} giây và để lại than hồng gây {b.heroes.hero_ashbite.skill_b.burn.s_damage} sát thương chuẩn trong {b.heroes.hero_ashbite.skill_b.embers_duration} giây.
+HERO_ASHBITE_SKILL_B_1_TITLE	CÚ HẮT HƠI THIÊU ĐỐT I
+HERO_ASHBITE_SKILL_B_2_DESCRIPTION	Hắt hơi làm choáng kẻ địch trong {b.heroes.hero_ashbite.upgrades.upg_sb1.stun_duration} giây và để lại than hồng gây {b.heroes.hero_ashbite.upgrades.upg_sb1.s_damage} sát thương chuẩn trong {b.heroes.hero_ashbite.upgrades.upg_sb1.embers_duration} giây.
+HERO_ASHBITE_SKILL_B_2_TITLE	CÚ HẮT HƠI THIÊU ĐỐT II
+HERO_ASHBITE_SKILL_B_3_DESCRIPTION	Hắt hơi làm choáng kẻ địch trong {b.heroes.hero_ashbite.upgrades.upg_sb2.stun_duration} giây và để lại than hồng gây {b.heroes.hero_ashbite.upgrades.upg_sb2.s_damage} sát thương chuẩn trong {b.heroes.hero_ashbite.upgrades.upg_sb2.embers_duration} giây.
+HERO_ASHBITE_SKILL_B_3_TITLE	CÚ HẮT HƠI THIÊU ĐỐT III
+HERO_ASHBITE_SKILL_C_1_DESCRIPTION	Đáp xuống đường để chiến đấu với kẻ địch trong {b.heroes.hero_ashbite.skill_c.duration} giây, mỗi cú cắn gây {b.heroes.hero_ashbite.skill_c.damage_min}-{b.heroes.hero_ashbite.skill_c.damage_max} sát thương vật lý. Nếu kẻ địch chết, Ashbite hồi {b.heroes.hero_ashbite.skill_c.heal_ptg}% máu tối đa. Di chuyển sẽ hủy kỹ năng.
+HERO_ASHBITE_SKILL_C_1_TITLE	GIỜ ĂN I
+HERO_ASHBITE_SKILL_C_2_DESCRIPTION	Đáp xuống đường để chiến đấu với kẻ địch trong {b.heroes.hero_ashbite.skill_c.duration} giây, mỗi cú cắn gây {b.heroes.hero_ashbite.skill_c.damage_min}-{b.heroes.hero_ashbite.skill_c.damage_max} sát thương vật lý. Nếu kẻ địch chết, Ashbite hồi {b.heroes.hero_ashbite.upgrades.upg_sc1.heal_ptg}% máu tối đa. Di chuyển sẽ hủy kỹ năng.
+HERO_ASHBITE_SKILL_C_2_TITLE	GIỜ ĂN II
+HERO_ASHBITE_SKILL_C_3_DESCRIPTION	Đáp xuống đường để chiến đấu với kẻ địch trong {b.heroes.hero_ashbite.skill_c.duration} giây, mỗi cú cắn gây {b.heroes.hero_ashbite.skill_c.damage_min}-{b.heroes.hero_ashbite.skill_c.damage_max} sát thương vật lý. Nếu kẻ địch chết, Ashbite hồi {b.heroes.hero_ashbite.upgrades.upg_sc2.heal_ptg}% máu tối đa. Di chuyển sẽ hủy kỹ năng.
+HERO_ASHBITE_SKILL_C_3_TITLE	GIỜ ĂN III
+HERO_ASHBITE_TALENT_1_DESCRIPTION	Đòn đánh thường của Ashbite cũng thiêu đốt kẻ địch, gây {b.heroes.hero_ashbite.talent_1.burn.s_damage} sát thương chuẩn trong {b.heroes.hero_ashbite.talent_1.burn.duration} giây.
+HERO_ASHBITE_TALENT_1_TITLE	KHẠC LỬA
+HERO_ASHBITE_TALENT_2_DESCRIPTION	Các kỹ năng thiêu đốt của Ashbite còn giảm {b.heroes.hero_ashbite.talent_2.armor_red}% giáp của kẻ địch mỗi giây.
+HERO_ASHBITE_TALENT_2_TITLE	CUỒNG NỘ NÓNG CHẢY
+HERO_ASHBITE_ULT_DESCRIPTION	Phun nhiều quả cầu lửa xuống đường, mỗi quả gây {b.heroes.hero_ashbite.ultimate.damage_min}-{b.heroes.hero_ashbite.ultimate.damage_max} sát thương chuẩn diện rộng trong phạm vi xa.
+HERO_ASHBITE_ULT_TITLE	MƯA LỬA HOANG DÃ
+HERO_BOLIN_CLASS	THIỆN XẠ
+HERO_BOLIN_DESC	Bolin Farslayer từng là trưởng an ninh ở Tường Thành Phía Tây cho đến khi quân orc phá vỡ phòng tuyến, buộc ông gia nhập quân đội của Gerald để chiến đấu với lũ da xanh.
+HERO_BOLIN_NAME	BOLIN
+HERO_BOLIN_SKILL_A_1_DESCRIPTION	Bắn 3 quả bom, mỗi quả gây {b.heroes.hero_bolin.skill_a.damage_min}-{b.heroes.hero_bolin.skill_a.damage_max} sát thương vật lý và phủ khói khu vực, làm chậm kẻ địch đi qua.
+HERO_BOLIN_SKILL_A_1_TITLE	SÚNG CỐI KHÓI I
+HERO_BOLIN_SKILL_A_2_DESCRIPTION	Bắn 3 quả bom, mỗi quả gây {b.heroes.hero_bolin.upgrades.upg_sa1.min_damage}-{b.heroes.hero_bolin.upgrades.upg_sa1.max_damage} sát thương vật lý và phủ khói khu vực, làm chậm kẻ địch đi qua.
+HERO_BOLIN_SKILL_A_2_TITLE	SÚNG CỐI KHÓI II
+HERO_BOLIN_SKILL_A_3_DESCRIPTION	Bắn 3 quả bom, mỗi quả gây {b.heroes.hero_bolin.upgrades.upg_sa2.min_damage}-{b.heroes.hero_bolin.upgrades.upg_sa2.max_damage} sát thương vật lý và phủ khói khu vực, làm chậm kẻ địch đi qua.
+HERO_BOLIN_SKILL_A_3_TITLE	SÚNG CỐI KHÓI III
+HERO_BOLIN_SKILL_B_1_DESCRIPTION	Cứ mỗi {b.heroes.hero_bolin.skill_b.cooldown} giây, đặt một quả mìn gần đó, mìn tồn tại cho đến khi kẻ địch đi qua làm nó phát nổ, gây {b.heroes.hero_bolin.skill_b.damage_min}-{b.heroes.hero_bolin.skill_b.damage_max} sát thương nổ. Có thể đặt tối đa {b.heroes.hero_bolin.skill_b.max_mines} quả cùng lúc.
+HERO_BOLIN_SKILL_B_1_TITLE	BÃI MÌN I
+HERO_BOLIN_SKILL_B_2_DESCRIPTION	Cứ mỗi {b.heroes.hero_bolin.skill_b.cooldown} giây, đặt một quả mìn gần đó, mìn tồn tại cho đến khi kẻ địch đi qua làm nó phát nổ, gây {b.heroes.hero_bolin.upgrades.upg_sb1.min_damage}-{b.heroes.hero_bolin.upgrades.upg_sb1.max_damage} sát thương nổ. Có thể đặt tối đa {b.heroes.hero_bolin.upgrades.upg_sb1.max_mines} quả mìn cùng lúc.
+HERO_BOLIN_SKILL_B_2_TITLE	BÃI MÌN II
+HERO_BOLIN_SKILL_B_3_DESCRIPTION	Cứ mỗi {b.heroes.hero_bolin.skill_b.cooldown} giây, đặt một quả mìn gần đó, mìn tồn tại cho đến khi kẻ địch đi qua làm nó phát nổ, gây {b.heroes.hero_bolin.upgrades.upg_sb2.min_damage}-{b.heroes.hero_bolin.upgrades.upg_sb2.max_damage} sát thương nổ. Có thể đặt tối đa {b.heroes.hero_bolin.upgrades.upg_sb2.max_mines} quả cùng lúc.
+HERO_BOLIN_SKILL_B_3_TITLE	BÃI MÌN III
+HERO_BOLIN_SKILL_C_1_DESCRIPTION	Đòn đánh thường gây thêm sát thương bằng {b.heroes.hero_bolin.skill_c.hp_percentage}% máu của kẻ địch. Hiệu ứng bị giảm với trùm.
+HERO_BOLIN_SKILL_C_1_TITLE	KẺ DIỆT KHỔNG LỒ I
+HERO_BOLIN_SKILL_C_2_DESCRIPTION	Đòn đánh thường gây thêm sát thương bằng {b.heroes.hero_bolin.upgrades.upg_sc1.hp_percentage}% máu của kẻ địch. Hiệu ứng bị giảm với trùm.
+HERO_BOLIN_SKILL_C_2_TITLE	KẺ DIỆT KHỔNG LỒ II
+HERO_BOLIN_SKILL_C_3_DESCRIPTION	Đòn đánh thường gây thêm sát thương bằng {b.heroes.hero_bolin.upgrades.upg_sc2.hp_percentage}% máu của kẻ địch. Hiệu ứng bị giảm với trùm.
+HERO_BOLIN_SKILL_C_3_TITLE	KẺ DIỆT KHỔNG LỒ III
+HERO_BOLIN_TALENT_1_DESCRIPTION	Đòn đánh thường của Bolin bỏ qua {b.heroes.hero_bolin.talent_1.armor_penetration}% giáp của kẻ địch.
+HERO_BOLIN_TALENT_1_TITLE	ĐẠN MÀI SẮC
+HERO_BOLIN_TALENT_2_DESCRIPTION	Cứ mỗi {b.heroes.hero_bolin.talent_2.shot_count} phát bắn, Bolin gây {b.heroes.hero_bolin.talent_2.explosion.damage_min}-{b.heroes.hero_bolin.talent_2.explosion.damage_max} sát thương nổ.
+HERO_BOLIN_TALENT_2_TITLE	ĐẠN NỔ
+HERO_BOLIN_ULT_DESCRIPTION	Bắn nhanh {b.heroes.hero_bolin.ultimate.shot_count} phát vào kẻ địch gần đó.
+HERO_BOLIN_ULT_TITLE	HỎA LỰC ÁP CHẾ
+HERO_CONNOR_CLASS	QUÁN QUÂN ĐỀN THÁNH
+HERO_CONNOR_DESC	Connor gia nhập Hiệp Sĩ Đền Thánh từ nhỏ sau khi mất gia đình và nhanh chóng nổi danh là một chiến binh đáng gờm, sống theo châm ngôn 'Sinh ra để thua, sống để chiến thắng'.
+HERO_CONNOR_NAME	CONNOR
+HERO_CONNOR_SKILL_A_1_DESCRIPTION	Vung kiếm xung quanh gây {b.heroes.hero_connor.skill_a.damage_min}-{b.heroes.hero_connor.skill_a.damage_max} sát thương vật lý lên kẻ địch và {b.heroes.hero_connor.skill_a.bleed.s_damage} sát thương chuẩn trong {b.heroes.hero_connor.skill_a.bleed.duration} giây.
+HERO_CONNOR_SKILL_A_1_TITLE	CHÉM ĐỨT MẠCH I
+HERO_CONNOR_SKILL_A_2_DESCRIPTION	Vung kiếm xung quanh gây {b.heroes.hero_connor.upgrades.upg_sa1.damage_min}-{b.heroes.hero_connor.upgrades.upg_sa1.damage_max} sát thương vật lý lên kẻ địch và {b.heroes.hero_connor.skill_a.bleed.sa1_damage} sát thương chuẩn trong {b.heroes.hero_connor.upgrades.upg_sa1.bleed_duration} giây.
+HERO_CONNOR_SKILL_A_2_TITLE	CHÉM ĐỨT MẠCH II
+HERO_CONNOR_SKILL_A_3_DESCRIPTION	Vung kiếm xung quanh gây {b.heroes.hero_connor.upgrades.upg_sa2.damage_min}-{b.heroes.hero_connor.upgrades.upg_sa2.damage_max} sát thương vật lý lên kẻ địch và {b.heroes.hero_connor.skill_a.bleed.sa2_damage} sát thương chuẩn trong {b.heroes.hero_connor.upgrades.upg_sa2.bleed_duration} giây.
+HERO_CONNOR_SKILL_A_3_TITLE	CHÉM ĐỨT MẠCH III
+HERO_CONNOR_SKILL_B_1_DESCRIPTION	Đỡ đòn cận chiến tiếp theo của kẻ địch và phản đòn gây {b.heroes.hero_connor.skill_b.damage_min}-{b.heroes.hero_connor.skill_b.damage_max} sát thương vật lý.
+HERO_CONNOR_SKILL_B_1_TITLE	BÁO ỨNG I
+HERO_CONNOR_SKILL_B_2_DESCRIPTION	Đỡ đòn cận chiến tiếp theo của kẻ địch và phản đòn gây {b.heroes.hero_connor.upgrades.upg_sb1.damage_min}-{b.heroes.hero_connor.upgrades.upg_sb1.damage_max} sát thương vật lý.
+HERO_CONNOR_SKILL_B_2_TITLE	BÁO ỨNG II
+HERO_CONNOR_SKILL_B_3_DESCRIPTION	Đỡ đòn cận chiến tiếp theo của kẻ địch và phản đòn gây {b.heroes.hero_connor.upgrades.upg_sb2.damage_min}-{b.heroes.hero_connor.upgrades.upg_sb2.damage_max} sát thương vật lý.
+HERO_CONNOR_SKILL_B_3_TITLE	BÁO ỨNG III
+HERO_CONNOR_SKILL_C_1_DESCRIPTION	Bổ kiếm xuống đất, tạo ra {b.heroes.hero_connor.skill_c.amount_of_aoes} khe nứt trên đường, mỗi khe gây {b.heroes.hero_connor.skill_c.damage_min}-{b.heroes.hero_connor.skill_c.damage_max} sát thương vật lý lên kẻ địch.
+HERO_CONNOR_SKILL_C_1_TITLE	ĐỊA CHẤN I
+HERO_CONNOR_SKILL_C_2_DESCRIPTION	Bổ kiếm xuống đất, tạo ra {b.heroes.hero_connor.upgrades.upg_sc1.amount_of_aoes} khe nứt trên đường, mỗi khe gây {b.heroes.hero_connor.upgrades.upg_sc1.damage_min}-{b.heroes.hero_connor.upgrades.upg_sc1.damage_max} sát thương vật lý lên kẻ địch.
+HERO_CONNOR_SKILL_C_2_TITLE	ĐỊA CHẤN II
+HERO_CONNOR_SKILL_C_3_DESCRIPTION	Bổ kiếm xuống đất, tạo ra {b.heroes.hero_connor.upgrades.upg_sc2.amount_of_aoes} khe nứt trên đường, mỗi khe gây {b.heroes.hero_connor.upgrades.upg_sc2.damage_min}-{b.heroes.hero_connor.upgrades.upg_sc2.damage_max} sát thương vật lý lên kẻ địch.
+HERO_CONNOR_SKILL_C_3_TITLE	ĐỊA CHẤN III
+HERO_CONNOR_TALENT_1_DESCRIPTION	Connor được tăng {b.heroes.hero_connor.talent_1.s_skill_damage_factor}% sát thương kỹ năng khi máu dưới {b.heroes.hero_connor.talent_1.hp_ptg_to_trigger}% tổng máu.
+HERO_CONNOR_TALENT_1_TITLE	SINH RA ĐỂ CHIẾN ĐẤU
+HERO_CONNOR_TALENT_2_DESCRIPTION	Khi bị giết, Connor hồi sinh với {b.heroes.hero_connor.talent_2.hp_ptg_on_revive}% tổng máu. Hiệu ứng này có thể xảy ra mỗi {b.heroes.hero_connor.talent_2.cooldown} giây một lần.
+HERO_CONNOR_TALENT_2_TITLE	CHÉN THÁNH
+HERO_CONNOR_ULT_DESCRIPTION	Connor gầm lên, làm choáng kẻ địch gần đó trong {b.heroes.hero_connor.ultimate.stun.duration} giây và được tăng {b.heroes.hero_connor.ultimate.s_basic_attack_cooldown}% tốc độ đánh, {b.heroes.hero_connor.ultimate.s_base_damage_factor}% sát thương và {b.heroes.hero_connor.ultimate.s_movement_speed}% tốc độ di chuyển trong {b.heroes.hero_connor.ultimate.duration} giây.
+HERO_CONNOR_ULT_TITLE	CƠN THỊNH NỘ ĐỀN THÁNH
+HERO_DRAKKAN_CLASS	VỆ THẦN BÍ THUẬT
+HERO_DRAKKAN_CLONE_NAME	RỒNG PHÂN THÂN
+HERO_DRAKKAN_DESC	Được các pháp sư tạo ra để bảo vệ thành phố, Drakkan là vũ khí sống làm từ năng lượng bí thuật thuần túy nhằm ngăn chặn quân đội của Vez'nan.
+HERO_DRAKKAN_NAME	DRAKKAN
+HERO_DRAKKAN_SKILL_A_1_DESCRIPTION	Bắn ra một làn sóng năng lượng, gây {b.heroes.hero_drakkan.skill_a.aura.s_damage_min}-{b.heroes.hero_drakkan.skill_a.aura.s_damage_max} sát thương phép lên kẻ địch trong khu vực và câm lặng chúng trong {b.heroes.hero_drakkan.skill_a.silence.duration} giây.
+HERO_DRAKKAN_SKILL_A_1_TITLE	XUNG VÔ HIỆU I
+HERO_DRAKKAN_SKILL_A_2_DESCRIPTION	Bắn ra một làn sóng năng lượng, gây {b.heroes.hero_drakkan.upgrades.upg_sa1.s_damage_min}-{b.heroes.hero_drakkan.upgrades.upg_sa1.s_damage_max} sát thương phép lên kẻ địch trong khu vực và câm lặng chúng trong {b.heroes.hero_drakkan.upgrades.upg_sa1.silence_duration} giây.
+HERO_DRAKKAN_SKILL_A_2_TITLE	XUNG VÔ HIỆU II
+HERO_DRAKKAN_SKILL_A_3_DESCRIPTION	Bắn ra một làn sóng năng lượng, gây {b.heroes.hero_drakkan.upgrades.upg_sa2.s_damage_min}-{b.heroes.hero_drakkan.upgrades.upg_sa2.s_damage_max} sát thương phép lên kẻ địch trong khu vực và câm lặng chúng trong {b.heroes.hero_drakkan.upgrades.upg_sa2.silence_duration} giây.
+HERO_DRAKKAN_SKILL_A_3_TITLE	XUNG VÔ HIỆU III
+HERO_DRAKKAN_SKILL_B_1_DESCRIPTION	Drakkan phát nổ gây {b.heroes.hero_drakkan.skill_b.aura.damage_min}-{b.heroes.hero_drakkan.skill_b.aura.damage_max} sát thương phép lên kẻ địch trong khu vực.
+HERO_DRAKKAN_SKILL_B_1_TITLE	PHÂN RÃ I
+HERO_DRAKKAN_SKILL_B_2_DESCRIPTION	Drakkan phát nổ gây {b.heroes.hero_drakkan.upgrades.upg_sb1.damage_min}-{b.heroes.hero_drakkan.upgrades.upg_sb1.damage_max} sát thương phép lên kẻ địch trong khu vực.
+HERO_DRAKKAN_SKILL_B_2_TITLE	PHÂN RÃ II
+HERO_DRAKKAN_SKILL_B_3_DESCRIPTION	Drakkan phát nổ gây {b.heroes.hero_drakkan.upgrades.upg_sb2.damage_min}-{b.heroes.hero_drakkan.upgrades.upg_sb2.damage_max} sát thương phép lên kẻ địch trong khu vực.
+HERO_DRAKKAN_SKILL_B_3_TITLE	PHÂN RÃ III
+HERO_DRAKKAN_SKILL_C_1_DESCRIPTION	Drakkan tạo ra một phân thân ma thuật chiến đấu với kẻ địch trong {b.heroes.hero_drakkan.skill_c.clone.duration} giây.
+HERO_DRAKKAN_SKILL_C_1_TITLE	SONG LONG I
+HERO_DRAKKAN_SKILL_C_2_DESCRIPTION	Drakkan tạo ra một phân thân ma thuật chiến đấu với kẻ địch trong {b.heroes.hero_drakkan.upgrades.upg_sc1.duration} giây.
+HERO_DRAKKAN_SKILL_C_2_TITLE	SONG LONG II
+HERO_DRAKKAN_SKILL_C_3_DESCRIPTION	Drakkan tạo ra một phân thân ma thuật chiến đấu với kẻ địch trong {b.heroes.hero_drakkan.upgrades.upg_sc2.duration} giây.
+HERO_DRAKKAN_SKILL_C_3_TITLE	SONG LONG III
+HERO_DRAKKAN_TALENT_1_DESCRIPTION	Drakkan có khả năng dịch chuyển tức thời qua khoảng cách xa.
+HERO_DRAKKAN_TALENT_1_TITLE	DỊCH CHUYỂN PHÉP
+HERO_DRAKKAN_TALENT_2_DESCRIPTION	Thời gian hồi kỹ năng của Drakkan giảm {b.heroes.hero_drakkan.talent_2.skills_cd_red}%.
+HERO_DRAKKAN_TALENT_2_TITLE	ÁI LỰC BÍ THUẬT
+HERO_DRAKKAN_ULT_DESCRIPTION	Bắn thiên thạch ma thuật khắp chiến trường. Mỗi thiên thạch gây {b.heroes.hero_drakkan.ultimate.damage_min}-{b.heroes.hero_drakkan.ultimate.damage_max} sát thương phép lên kẻ địch trúng đòn.
+HERO_DRAKKAN_ULT_TITLE	BÃO BÍ THUẬT
+HERO_FAUSTUS_CLASS	VỆ THẦN SA NGÃ
+HERO_FAUSTUS_DESC	Chiến đấu chống lại sự tha hóa, Faustus bay lên phương bắc để giao cảm với Cây Sồi Bạc nhưng chỉ thấy nó đã bị thiêu rụi. Phẫn nộ vì mất mát, giờ đây Faustus lang thang tìm kẻ thù để tiêu diệt.
+HERO_FAUSTUS_NAME	FAUSTUS
+HERO_FAUSTUS_SKILL_A_1_DESCRIPTION	Dựng kết giới phép thuật quanh mình trong {b.heroes.hero_faustus.skill_a.reflect.duration} giây, vô hiệu hóa và phản lại {b.heroes.hero_faustus.skill_a.reflect.damage_factor}% sát thương nhận vào cho kẻ tấn công.
+HERO_FAUSTUS_SKILL_A_1_TITLE	TẤM VẢI LIỆM TỬ THẦN I
+HERO_FAUSTUS_SKILL_A_2_DESCRIPTION	Dựng kết giới phép thuật quanh mình trong {b.heroes.hero_faustus.upgrades.upg_sa1.reflect_duration} giây, vô hiệu hóa và phản lại {b.heroes.hero_faustus.upgrades.upg_sa1.reflect_damage_factor}% sát thương nhận vào cho kẻ tấn công.
+HERO_FAUSTUS_SKILL_A_2_TITLE	TẤM VẢI LIỆM TỬ THẦN II
+HERO_FAUSTUS_SKILL_A_3_DESCRIPTION	Dựng kết giới phép thuật quanh mình trong {b.heroes.hero_faustus.upgrades.upg_sa2.reflect_duration} giây, vô hiệu hóa và phản lại {b.heroes.hero_faustus.upgrades.upg_sa2.reflect_damage_factor}% sát thương nhận vào cho kẻ tấn công.
+HERO_FAUSTUS_SKILL_A_3_TITLE	TẤM VẢI LIỆM TỬ THẦN III
+HERO_FAUSTUS_SKILL_B_1_DESCRIPTION	Thiêu đốt mặt đất bằng ngọn lửa độc gây tối đa {b.heroes.hero_faustus.skill_b.poison.s_damage_min}-{b.heroes.hero_faustus.skill_b.poison.s_damage_max} sát thương chuẩn trong {b.heroes.hero_faustus.skill_b.aura.duration} giây lên mọi kẻ địch trong khu vực.
+HERO_FAUSTUS_SKILL_B_1_TITLE	HƠI THỞ DỊ THƯỜNG I
+HERO_FAUSTUS_SKILL_B_2_DESCRIPTION	Thiêu đốt mặt đất bằng ngọn lửa độc gây tối đa {b.heroes.hero_faustus.upgrades.upg_sb1.poison_s_damage_min}-{b.heroes.hero_faustus.upgrades.upg_sb1.poison_s_damage_max} sát thương chuẩn trong {b.heroes.hero_faustus.skill_b.aura.duration} giây lên mọi kẻ địch trong khu vực.
+HERO_FAUSTUS_SKILL_B_2_TITLE	HƠI THỞ DỊ THƯỜNG II
+HERO_FAUSTUS_SKILL_B_3_DESCRIPTION	Thiêu đốt mặt đất bằng ngọn lửa độc gây tối đa {b.heroes.hero_faustus.upgrades.upg_sb2.poison_s_damage_min}-{b.heroes.hero_faustus.upgrades.upg_sb2.poison_s_damage_max} sát thương chuẩn trong {b.heroes.hero_faustus.skill_b.aura.duration} giây lên mọi kẻ địch trong khu vực.
+HERO_FAUSTUS_SKILL_B_3_TITLE	HƠI THỞ DỊ THƯỜNG III
+HERO_FAUSTUS_SKILL_C_1_DESCRIPTION	Gầm lên trong cơn giận đau đớn, gây {b.heroes.hero_faustus.skill_c.damage_min}-{b.heroes.hero_faustus.skill_c.damage_max} sát thương phép lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_faustus.skill_c.stun_duration} giây.
+HERO_FAUSTUS_SKILL_C_1_TITLE	CƠN GIẬN CHẾT CHÓC I
+HERO_FAUSTUS_SKILL_C_2_DESCRIPTION	Gầm lên trong cơn giận đau đớn, gây {b.heroes.hero_faustus.upgrades.upg_sc1.damage_min}-{b.heroes.hero_faustus.upgrades.upg_sc1.damage_max} sát thương phép lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_faustus.upgrades.upg_sc1.stun_duration} giây.
+HERO_FAUSTUS_SKILL_C_2_TITLE	CƠN GIẬN CHẾT CHÓC II
+HERO_FAUSTUS_SKILL_C_3_DESCRIPTION	Gầm lên trong cơn giận đau đớn, gây {b.heroes.hero_faustus.upgrades.upg_sc2.damage_min}-{b.heroes.hero_faustus.upgrades.upg_sc2.damage_max} sát thương phép lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_faustus.upgrades.upg_sc2.stun_duration} giây.
+HERO_FAUSTUS_SKILL_C_3_TITLE	CƠN GIẬN CHẾT CHÓC III
+HERO_FAUSTUS_TALENT_1_DESCRIPTION	Giảm mạnh thời gian hồi sinh của Faustus xuống còn {b.heroes.hero_faustus.talent_1.s_dead_lifetime} giây.
+HERO_FAUSTUS_TALENT_1_TITLE	NỬA SỐNG NỬA CHẾT
+HERO_FAUSTUS_TALENT_2_DESCRIPTION	Đòn đánh thường của Faustus làm suy yếu kẻ địch, khiến chúng nhận thêm {b.heroes.hero_faustus.talent_2.s_received_damage_factor}% sát thương trong {b.heroes.hero_faustus.talent_2.duration} giây.
+HERO_FAUSTUS_TALENT_2_TITLE	ĐỘC LỰC
+HERO_FAUSTUS_ULT_DESCRIPTION	Hóa thành rồng xương và rải khí độc dọc đường đi, gây {b.heroes.hero_faustus.ultimate.poison.s_damage_min}-{b.heroes.hero_faustus.ultimate.poison.s_damage_max} sát thương chuẩn trong {b.heroes.hero_faustus.ultimate.gas_duration} giây. Kẻ địch bị giết trong vùng ảnh hưởng sẽ sống dậy thành Xác Đầm Lầy đồng minh.
+HERO_FAUSTUS_ULT_TITLE	CON ĐƯỜNG BẤT TỬ
+HERO_GENERAL_UPGRADE_ARMOR_INCREASE_DESCRIPTION	Tăng giáp của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.armor_inc}%.
+HERO_GENERAL_UPGRADE_BASE_AOE_INCREASE_DESCRIPTION	Tăng vùng sát thương cơ bản của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_range_factor}%.
+HERO_GENERAL_UPGRADE_BASE_DMG_INCREASE_DESCRIPTION	Tăng sát thương cơ bản của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_dmg_factor}%.
+HERO_GENERAL_UPGRADE_DMG_COND_INCREASE_DESCRIPTION	Tăng sát thương cơ bản của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_dmg_factor}% khi máu trên {b.heroes.hero_name.upgrades.upgrade_name.hp_ptg_threshold}%.
+HERO_GENERAL_UPGRADE_DODGE_CHANCE_INCREASE_DESCRIPTION	Tăng tỉ lệ né tránh của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.dodge_chance}%.
+HERO_GENERAL_UPGRADE_FASTER_RESPAWN_TIME_DESCRIPTION	Giảm thời gian hồi sinh của anh hùng xuống còn {b.heroes.hero_name.upgrades.upgrade_name.dead_lifetime} giây.
+HERO_GENERAL_UPGRADE_HEALTH_REGEN_INCREASE_DESCRIPTION	Tăng tốc độ hồi máu của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_regen_factor}%.
+HERO_GENERAL_UPGRADE_HP_INCREASE_DESCRIPTION	Tăng máu của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.hp_ptg}%.
+HERO_GENERAL_UPGRADE_MOV_SPEED_INCREASE_DESCRIPTION	Tăng tốc độ di chuyển của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_movement_factor}%.
+HERO_GENERAL_UPGRADE_MR_RESISTANCE_DESCRIPTION	Anh hùng có {b.heroes.hero_name.upgrades.upgrade_name.magic_res}% kháng phép.
+HERO_GENERAL_UPGRADE_RANGE_INCREASE_DESCRIPTION	Tăng tầm đánh thường của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_range_factor}%.
+HERO_GENERAL_UPGRADE_REVIVE_DESCRIPTION	Anh hùng có {b.heroes.hero_name.upgrades.upgrade_name.chance}% tỉ lệ hồi sinh với {b.heroes.hero_name.upgrades.upgrade_name.hp_ptg}% tổng máu.
+HERO_GENERAL_UPGRADE_ROF_INCREASE_DESCRIPTION	Tăng tốc độ đánh của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_attack_cooldown}%.
+HERO_GENERAL_UPGRADE_SKILL_CD_REDUCTION_DESCRIPTION	Giảm thời gian hồi kỹ năng của anh hùng {b.heroes.hero_name.upgrades.upgrade_name.skill_red_factor}%.
+HERO_GENERAL_UPGRADE_SKILL_DMG_INCREASE_DESCRIPTION	Tăng sát thương kỹ năng của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_skill_dmg_factor}%.
+HERO_GENERAL_UPGRADE_TAKE_FLIGHT_DESCRIPTION	Anh hùng bay qua khoảng cách xa và di chuyển nhanh hơn.
+HERO_GENERAL_UPGRADE_XP_GAIN_INCREASE_DESCRIPTION	Tăng lượng kinh nghiệm nhận được của anh hùng thêm {b.heroes.hero_name.upgrades.upgrade_name.s_xp_inc_factor}%.
+HERO_GERALD_CLASS	CỨU TINH THỜI GIAN
+HERO_GERALD_DESC	Sống sót sau cơn cuồng bạo của Vez'nan, Gerald được giao nhiệm vụ thay đổi quá khứ để ngăn Phù Thủy Hắc Ám sử dụng Giọt Lệ Elynie.
+HERO_GERALD_NAME	GERALD
+HERO_GERALD_SKILL_A_1_DESCRIPTION	Tập hợp các đơn vị gần đó, tăng {b.heroes.hero_gerald.skill_a.armor_inc}% giáp cho họ trong {b.heroes.hero_gerald.skill_a.duration} giây.
+HERO_GERALD_SKILL_A_1_TITLE	KHƠI DẬY LÒNG DŨNG CẢM I
+HERO_GERALD_SKILL_A_2_DESCRIPTION	Tập hợp các đơn vị gần đó, tăng {b.heroes.hero_gerald.skill_a.armor_inc}% giáp cho họ trong {b.heroes.hero_gerald.upgrades.upg_sa1.duration} giây.
+HERO_GERALD_SKILL_A_2_TITLE	KHƠI DẬY LÒNG DŨNG CẢM II
+HERO_GERALD_SKILL_A_3_DESCRIPTION	Tập hợp các đơn vị gần đó, tăng {b.heroes.hero_gerald.skill_a.armor_inc}% giáp cho họ trong {b.heroes.hero_gerald.upgrades.upg_sa2.duration} giây.
+HERO_GERALD_SKILL_A_3_TITLE	KHƠI DẬY LÒNG DŨNG CẢM III
+HERO_GERALD_SKILL_B_1_DESCRIPTION	Triệu hồi một tấm khiên giúp Gerald tăng {b.heroes.hero_gerald.skill_b.armor_inc}% giáp trong {b.heroes.hero_gerald.skill_b.duration} giây. Khiên phản lại {b.heroes.hero_gerald.skill_b.spiked_armor}% sát thương cận chiến nhận vào cho kẻ địch.
+HERO_GERALD_SKILL_B_1_TITLE	KHIÊN BÁO ỨNG I
+HERO_GERALD_SKILL_B_2_DESCRIPTION	Triệu hồi một tấm khiên giúp Gerald tăng {b.heroes.hero_gerald.skill_b.armor_inc}% giáp trong {b.heroes.hero_gerald.skill_b.duration} giây. Khiên phản lại {b.heroes.hero_gerald.upgrades.upg_sb1.spiked_armor}% sát thương cận chiến nhận vào cho kẻ địch.
+HERO_GERALD_SKILL_B_2_TITLE	KHIÊN BÁO ỨNG II
+HERO_GERALD_SKILL_B_3_DESCRIPTION	Triệu hồi một tấm khiên giúp Gerald tăng {b.heroes.hero_gerald.upgrades.upg_sb2.armor_inc}% giáp trong {b.heroes.hero_gerald.skill_b.duration} giây. Khiên phản lại {b.heroes.hero_gerald.upgrades.upg_sb1.spiked_armor}% sát thương cận chiến nhận vào cho kẻ địch. Thời gian hồi giảm còn {b.heroes.hero_gerald.upgrades.upg_sb2.cooldown} giây.
+HERO_GERALD_SKILL_B_3_TITLE	KHIÊN BÁO ỨNG III
+HERO_GERALD_SKILL_C_1_DESCRIPTION	Dùng Thánh Tích Thời Gian để tránh cái chết, hồi {b.heroes.hero_gerald.skill_c.hp_ptg}% tổng máu và đẩy lùi kẻ tấn công.
+HERO_GERALD_SKILL_C_1_TITLE	KẺ SỐNG SÓT ĐỊNH MỆNH I
+HERO_GERALD_SKILL_C_2_DESCRIPTION	Dùng Thánh Tích Thời Gian để tránh cái chết, hồi {b.heroes.hero_gerald.upgrades.upg_sc1.hp_ptg}% tổng máu và đẩy lùi kẻ tấn công. Thời gian hồi giảm còn {b.heroes.hero_gerald.upgrades.upg_sc1.cooldown} giây.
+HERO_GERALD_SKILL_C_2_TITLE	KẺ SỐNG SÓT ĐỊNH MỆNH II
+HERO_GERALD_SKILL_C_3_DESCRIPTION	Dùng Thánh Tích Thời Gian để tránh cái chết, hồi {b.heroes.hero_gerald.upgrades.upg_sc2.hp_ptg}% tổng máu và đẩy lùi kẻ tấn công. Thời gian hồi giảm còn {b.heroes.hero_gerald.upgrades.upg_sc2.cooldown} giây.
+HERO_GERALD_SKILL_C_3_TITLE	KẺ SỐNG SÓT ĐỊNH MỆNH III
+HERO_GERALD_TALENT_1_DESCRIPTION	Gerald có {b.heroes.hero_gerald.talent_1.block_chance}% tỉ lệ đỡ đòn cận chiến.
+HERO_GERALD_TALENT_1_TITLE	THÉP TÔI LUYỆN
+HERO_GERALD_TALENT_2_DESCRIPTION	Gerald hồi {b.heroes.hero_gerald.talent_2.regen_ptg}% tổng máu mỗi giây khi đang chặn kẻ địch.
+HERO_GERALD_TALENT_2_TITLE	SINH LỰC CHIẾN TRẬN
+HERO_GERALD_ULT_DESCRIPTION	Tấn công một kẻ địch, gây {b.heroes.hero_gerald.ultimate.s_damage} sát thương chuẩn. Kẻ địch quanh mục tiêu bị choáng trong {b.heroes.hero_gerald.ultimate.hit_stun_duration} giây và chịu {b.heroes.hero_gerald.ultimate.damage_ptg_to_others}% sát thương chính.
+HERO_GERALD_ULT_TITLE	THÁNH KIẾM
+HERO_IGNUS_CLASS	THẦN ĐỒNG LỬA
+HERO_IGNUS_DESC	Làm chủ ma thuật lửa không hề dễ dàng vì nó bất ổn đến nguy hiểm. Chẳng hề nao núng, Ignus dồn hết tâm sức để chinh phục nó cho đến khi trở thành hiện thân của ngọn lửa.
+HERO_IGNUS_NAME	IGNUS
+HERO_IGNUS_SKILL_A_1_DESCRIPTION	Ném một quả cầu lửa vào kẻ địch, gây {b.heroes.hero_ignus.skill_a.damage_min}-{b.heroes.hero_ignus.skill_a.damage_max} sát thương chuẩn lên mục tiêu.
+HERO_IGNUS_SKILL_A_1_TITLE	CẦU LỬA I
+HERO_IGNUS_SKILL_A_2_DESCRIPTION	Ném một quả cầu lửa vào kẻ địch, gây {b.heroes.hero_ignus.upgrades.upg_sa1.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sa1.damage_max} sát thương chuẩn lên mục tiêu.
+HERO_IGNUS_SKILL_A_2_TITLE	CẦU LỬA II
+HERO_IGNUS_SKILL_A_3_DESCRIPTION	Ném một quả cầu lửa vào kẻ địch, gây {b.heroes.hero_ignus.upgrades.upg_sa2.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sa2.damage_max} sát thương chuẩn lên mục tiêu.
+HERO_IGNUS_SKILL_A_3_TITLE	CẦU LỬA III
+HERO_IGNUS_SKILL_B_1_DESCRIPTION	Giải phóng một vụ nổ lửa gây {b.heroes.hero_ignus.skill_b.damage_min}-{b.heroes.hero_ignus.skill_b.damage_max} sát thương chuẩn lên kẻ địch gần đó.
+HERO_IGNUS_SKILL_B_1_TITLE	SÓNG NHIỆT I
+HERO_IGNUS_SKILL_B_2_DESCRIPTION	Giải phóng một vụ nổ lửa gây {b.heroes.hero_ignus.upgrades.upg_sb1.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sb1.damage_max} sát thương chuẩn lên kẻ địch gần đó.
+HERO_IGNUS_SKILL_B_2_TITLE	SÓNG NHIỆT II
+HERO_IGNUS_SKILL_B_3_DESCRIPTION	Giải phóng một vụ nổ lửa gây {b.heroes.hero_ignus.upgrades.upg_sb2.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sb2.damage_max} sát thương chuẩn lên kẻ địch gần đó.
+HERO_IGNUS_SKILL_B_3_TITLE	SÓNG NHIỆT III
+HERO_IGNUS_SKILL_C_1_DESCRIPTION	Nhảy qua lại giữa kẻ địch {b.heroes.hero_ignus.skill_c.max_hits} lần, gây {b.heroes.hero_ignus.skill_c.damage_min}-{b.heroes.hero_ignus.skill_c.damage_max} sát thương chuẩn lên mỗi mục tiêu.
+HERO_IGNUS_SKILL_C_1_TITLE	LAO LỬA I
+HERO_IGNUS_SKILL_C_2_DESCRIPTION	Nhảy qua lại giữa kẻ địch {b.heroes.hero_ignus.skill_c.max_hits} lần, gây {b.heroes.hero_ignus.upgrades.upg_sc1.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sc1.damage_max} sát thương chuẩn lên mỗi mục tiêu.
+HERO_IGNUS_SKILL_C_2_TITLE	LAO LỬA II
+HERO_IGNUS_SKILL_C_3_DESCRIPTION	Nhảy qua lại giữa kẻ địch {b.heroes.hero_ignus.skill_c.max_hits} lần, gây {b.heroes.hero_ignus.upgrades.upg_sc2.damage_min}-{b.heroes.hero_ignus.upgrades.upg_sc2.damage_max} sát thương chuẩn lên mỗi mục tiêu.
+HERO_IGNUS_SKILL_C_3_TITLE	LAO LỬA III
+HERO_IGNUS_TALENT_1_DESCRIPTION	Ignus gây {b.heroes.hero_ignus.talent_1.s_total_damage} sát thương chuẩn mỗi giây lên kẻ địch gần đó.
+HERO_IGNUS_TALENT_1_TITLE	LÕI NÓNG CHẢY
+HERO_IGNUS_TALENT_2_DESCRIPTION	Mỗi lần Ignus dùng kỹ năng, hắn hồi {b.heroes.hero_ignus.talent_2.heal_ptg}% tổng máu.
+HERO_IGNUS_TALENT_2_TITLE	ĐẢO NGƯỢC ENTROPY
+HERO_IGNUS_ULT_DESCRIPTION	Bay vòng tròn với tốc độ cao tạo ra lốc xoáy lửa gây {b.heroes.hero_ignus.ultimate.s_damage_min}-{b.heroes.hero_ignus.ultimate.s_damage_max} sát thương chuẩn lên mỗi kẻ địch gần đó trong {b.heroes.hero_ignus.ultimate.duration} giây.

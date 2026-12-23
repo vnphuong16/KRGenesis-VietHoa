@@ -1,0 +1,300 @@
+TOWER_ALCHEMIST_4_SKILL_C_NOTE	Xứng đáng giải Gnobel.
+TOWER_ALCHEMIST_4_ULT_DESCRIPTION	Ném một bình đặc biệt biến một số kẻ địch thành tượng vàng, rơi thêm {b.towers.alchemist.ultimate.gold_pig.extra_gold} vàng khi bị phá hủy. Hiệu ứng kéo dài {b.towers.alchemist.ultimate.polymorph_duration} giây.
+TOWER_ALCHEMIST_4_ULT_NAME	KIỆT TÁC
+TOWER_ALCHEMIST_DESC	Các nhà giả kim xứ Valardul có cách chiến đấu riêng, dùng thuốc và dược phẩm để cản trở và gây sát thương kẻ địch.
+TOWER_ALCHEMIST_NAME	LỀU GIẢ KIM
+TOWER_ARCANE_DESCRIPTION	Pháp sư bí thuật tập trung vào việc bẻ cong thực tại, cũng như bắn ra tia phép chết chóc nhất mà loài người từng biết.
+TOWER_ARCANE_DESINTEGRATE_DESCRIPTION	Quân địch bị phân rã thành bụi mịn. Hiệu quả tuyệt đối được đảm bảo!
+TOWER_ARCANE_DESINTEGRATE_DESCRIPTION_1	Phân rã một kẻ địch thành bụi mịn mỗi {b.kr1_mode.towers.arcane.disintegrate.cooldown_base} giây.
+TOWER_ARCANE_DESINTEGRATE_DESCRIPTION_2	Giảm thời gian hồi phép từ {b.kr1_mode.towers.arcane.disintegrate.cooldown_base} xuống {b.kr1_mode.towers.arcane.disintegrate.s1_cooldown_base} giây.
+TOWER_ARCANE_DESINTEGRATE_DESCRIPTION_3	Giảm thời gian hồi phép từ {b.kr1_mode.towers.arcane.disintegrate.s1_cooldown_base} xuống {b.kr1_mode.towers.arcane.disintegrate.s2_cooldown_base} giây.
+TOWER_ARCANE_DESINTEGRATE_NAME	TIA TỬ THẦN
+TOWER_ARCANE_DESINTEGRATE_NAME_1	TIA TỬ THẦN
+TOWER_ARCANE_DESINTEGRATE_NAME_2	TIA TỬ THẦN II
+TOWER_ARCANE_DESINTEGRATE_NAME_3	TIA TỬ THẦN III
+TOWER_ARCANE_DESINTEGRATE_NOTE	Avada Kedavra!
+TOWER_ARCANE_NAME	PHÁP SƯ BÍ THUẬT
+TOWER_ARCANE_TELEPORT_DESCRIPTION	Dịch chuyển một nhóm kẻ địch lùi lại một khoảng ngẫu nhiên trên đường.
+TOWER_ARCANE_TELEPORT_DESCRIPTION_1	Dịch chuyển một nhóm tối đa {b.kr1_mode.towers.arcane.teleport.max_count_base} kẻ địch lùi lại một khoảng ngẫu nhiên trên đường mỗi {b.kr1_mode.towers.arcane.teleport.cooldown} giây.
+TOWER_ARCANE_TELEPORT_DESCRIPTION_2	Tăng số kẻ địch tối đa bị dịch chuyển lên {b.kr1_mode.towers.arcane.teleport.s1_max_count_base}.
+TOWER_ARCANE_TELEPORT_DESCRIPTION_3	Tăng số kẻ địch tối đa bị dịch chuyển lên {b.kr1_mode.towers.arcane.teleport.s2_max_count_base}.
+TOWER_ARCANE_TELEPORT_NAME	DỊCH CHUYỂN
+TOWER_ARCANE_TELEPORT_NAME_1	DỊCH CHUYỂN
+TOWER_ARCANE_TELEPORT_NAME_2	DỊCH CHUYỂN II
+TOWER_ARCANE_TELEPORT_NAME_3	DỊCH CHUYỂN III
+TOWER_ARCANE_TELEPORT_NOTE_1	Không gian chỉ là cảm nhận.
+TOWER_ARCHER_1_DESCRIPTION	Cung thủ sẵn sàng tấn công kẻ địch từ xa.
+TOWER_ARCHER_1_NAME	THÁP CUNG THỦ
+TOWER_ARCHER_2_DESCRIPTION	Xạ thủ bắn tên mũi rộng, gây nhiều sát thương hơn. Cung dài của họ có tầm bắn xa hơn.
+TOWER_ARCHER_2_NAME	THÁP XẠ THỦ
+TOWER_ARCHER_3_DESCRIPTION	Khi cung thủ đạt cấp thiện xạ, tầm bắn và sát thương của họ vượt trội mọi cung thủ khác.
+TOWER_ARCHER_3_NAME	THÁP THIỆN XẠ
+TOWER_ARCHERS_1_DESCRIPTION	Từ sau lỗ châu mai, các cung thủ sẵn sàng bắn vào kẻ thù của nhà vua.
+TOWER_ARCHERS_1_NAME	ĐỒN CUNG THỦ I
+TOWER_ARCHERS_2_DESCRIPTION	Từ sau lỗ châu mai, các cung thủ sẵn sàng bắn vào kẻ thù của nhà vua.
+TOWER_ARCHERS_2_NAME	ĐỒN CUNG THỦ II
+TOWER_ARCHERS_3_DESCRIPTION	Từ sau lỗ châu mai, các cung thủ sẵn sàng bắn vào kẻ thù của nhà vua.
+TOWER_ARCHERS_3_NAME	ĐỒN CUNG THỦ III
+TOWER_ARCHERS_4_DESCRIPTION	Từ sau lỗ châu mai, các cung thủ sẵn sàng bắn vào kẻ thù của nhà vua.
+TOWER_ARCHERS_4_NAME	ĐỒN CUNG THỦ IV
+TOWER_ARCHERS_4_SKILL_A_1_DESCRIPTION	Đánh dấu một kẻ địch trong tầm trong {b.towers.archers.skill_c.duration[1]} giây, khiến các nguồn khác gây thêm {b.towers.archers.skill_c.s_weak_factor[1]}% sát thương lên mục tiêu.
+TOWER_ARCHERS_4_SKILL_A_2_DESCRIPTION	Đánh dấu một kẻ địch trong tầm trong {b.towers.archers.skill_c.duration[2]} giây, khiến các nguồn khác gây thêm {b.towers.archers.skill_c.s_weak_factor[2]}% sát thương lên mục tiêu.
+TOWER_ARCHERS_4_SKILL_A_3_DESCRIPTION	Đánh dấu một kẻ địch trong tầm trong {b.towers.archers.skill_c.duration[3]} giây, khiến các nguồn khác gây thêm {b.towers.archers.skill_c.s_weak_factor[3]}% sát thương lên mục tiêu.
+TOWER_ARCHERS_4_SKILL_A_NAME	TÌM ĐIỂM YẾU
+TOWER_ARCHERS_4_SKILL_A_NOTE	Ngươi là kẻ thù số một.
+TOWER_ARCHERS_4_SKILL_B_1_DESCRIPTION	Cung thủ và các tháp gần đó được tăng {b.towers.archers.skill_b.s_range_factor[1]}% tầm bắn.
+TOWER_ARCHERS_4_SKILL_B_2_DESCRIPTION	Cung thủ và các tháp gần đó được tăng {b.towers.archers.skill_b.s_range_factor[2]}% tầm bắn.
+TOWER_ARCHERS_4_SKILL_B_3_DESCRIPTION	Cung thủ và các tháp gần đó được tăng {b.towers.archers.skill_b.s_range_factor[3]}% tầm bắn.
+TOWER_ARCHERS_4_SKILL_B_NAME	MẮT TRÊN TRỜI
+TOWER_ARCHERS_4_SKILL_B_NOTE	Bậc thầy trinh sát.
+TOWER_ARCHERS_4_SKILL_C_1_DESCRIPTION	Bắn 2 mũi tên cùng lúc, gây {b.towers.archers.skill_a.damage_min[1]}-{b.towers.archers.skill_a.damage_max[1]} sát thương vật lý và làm choáng mục tiêu trong {b.towers.archers.skill_a.stun_duration[1]} giây.
+TOWER_ARCHERS_4_SKILL_C_2_DESCRIPTION	Bắn 2 mũi tên cùng lúc, gây {b.towers.archers.skill_a.damage_min[2]}-{b.towers.archers.skill_a.damage_max[2]} sát thương vật lý và làm choáng mục tiêu trong {b.towers.archers.skill_a.stun_duration[2]} giây.
+TOWER_ARCHERS_4_SKILL_C_3_DESCRIPTION	Bắn 2 mũi tên cùng lúc, gây {b.towers.archers.skill_a.damage_min[3]}-{b.towers.archers.skill_a.damage_max[3]} sát thương vật lý và làm choáng mục tiêu trong {b.towers.archers.skill_a.stun_duration[3]} giây.
+TOWER_ARCHERS_4_SKILL_C_NAME	XUYÊN GÂN
+TOWER_ARCHERS_4_SKILL_C_NOTE	Ghim lại cái đã.
+TOWER_ARCHERS_4_ULT_DESCRIPTION	Bắn tên với tốc độ cực nhanh trong {b.towers.archers.ultimate.duration} giây, tăng sát thương của tháp.
+TOWER_ARCHERS_4_ULT_NAME	MƯA TÊN CUỒNG LOẠN
+TOWER_ARCHERS_DESC	Nhanh nhẹn và hiệu quả, những cung thủ này đứng trên đỉnh tháp canh để bao quát toàn bộ chiến trường.
+TOWER_ARCHERS_DESCRIPTION	Cung thủ sẵn sàng tấn công kẻ địch từ xa.
+TOWER_ARCHERS_NAME	ĐỒN CUNG THỦ
+TOWER_ARCHERS_SMALL_DESCRIPTION	Cung thủ sẵn sàng tấn công kẻ địch từ xa.
+TOWER_ARCHERS_UPGRADE_LEVEL2_DESCRIPTION	Xạ thủ bắn tên mũi rộng, gây nhiều sát thương hơn. Cung dài của họ có tầm bắn xa hơn.
+TOWER_ARCHERS_UPGRADE_LEVEL3_DESCRIPTION	Khi cung thủ đạt cấp thiện xạ, tầm bắn và sát thương của họ vượt trội mọi cung thủ khác.
+TOWER_ARTILLERY_UPGRADE_AREAINC_DESC	Tăng vùng tấn công của pháo thêm {b.towers.upgrades.artillery.l1.s_area_inc_factor}%.
+TOWER_ARTILLERY_UPGRADE_AREAINC_TITLE	TẢI NẶNG
+TOWER_ARTILLERY_UPGRADE_BRANCH_A_TITLE	Áp chế
+TOWER_ARTILLERY_UPGRADE_BRANCH_B_TITLE	Phá hủy
+TOWER_ARTILLERY_UPGRADE_COOLDOWN_DESC	Tăng tốc độ tấn công của pháo thêm {b.towers.upgrades.artillery.l3a.s_attack_speed_factor}%.
+TOWER_ARTILLERY_UPGRADE_COOLDOWN_TITLE	TỐI ƯU HÓA
+TOWER_ARTILLERY_UPGRADE_DAMAGE_DESC	Tăng sát thương cơ bản của pháo thêm {b.towers.upgrades.artillery.l2.s_dmg_factor}%.
+TOWER_ARTILLERY_UPGRADE_DAMAGE_TITLE	HỎA LỰC TẬP TRUNG
+TOWER_ARTILLERY_UPGRADE_IGNOREARMOR_DESC	Đòn tấn công của pháo giờ bỏ qua 75% giáp của kẻ địch.
+TOWER_ARTILLERY_UPGRADE_IGNOREARMOR_TITLE	ĐẠN CHÙM
+TOWER_ARTILLERY_UPGRADE_RANGEDMG_DESC	Tăng tầm đánh thường của pháo thêm {b.towers.upgrades.artillery.l4b.s_range_inc_factor}% và sát thương ở tâm nổ thêm {b.towers.upgrades.artillery.l4b.s_dmg_factor}%.
+TOWER_ARTILLERY_UPGRADE_RANGEDMG_TITLE	CHÍNH XÁC CHẾT NGƯỜI
+TOWER_ARTILLERY_UPGRADE_STUN_DESC	Đòn tấn công của pháo làm choáng kẻ địch trong chốc lát.
+TOWER_ARTILLERY_UPGRADE_STUN_TITLE	VỤ NỔ CHẤN ĐỘNG
+TOWER_ARTILLERY_UPGRADE_ULTIMATE_DESC	Mở khóa kỹ năng Tối Thượng cho mọi tháp pháo.
+TOWER_ARTILLERY_UPGRADE_ULTIMATE_TITLE	HỦY DIỆT TỐI THƯỢNG
+TOWER_BARBARIANS_DESCRIPTION	Chiến binh man rợ là những chiến binh hoang dã sẽ nhanh chóng dọn sạch chiến trường, thường phải trả giá bằng chính mạng sống của mình.
+TOWER_BARBARIANS_DOUBLE_AXE_DESCRIPTION	Chiến binh man rợ trang bị thêm một chiếc rìu để gây thêm sát thương.
+TOWER_BARBARIANS_DOUBLE_AXE_DESCRIPTION_1	Chiến binh man rợ trang bị thêm một chiếc rìu để gây thêm {b.kr1_mode.towers.barbarians.dual.s0_damage_inc} sát thương mỗi đòn.
+TOWER_BARBARIANS_DOUBLE_AXE_DESCRIPTION_2	Tăng sát thương đòn đánh của chiến binh man rợ thêm {b.kr1_mode.towers.barbarians.dual.s1_damage_inc} điểm.
+TOWER_BARBARIANS_DOUBLE_AXE_DESCRIPTION_3	Tăng sát thương đòn đánh của chiến binh man rợ thêm {b.kr1_mode.towers.barbarians.dual.s2_damage_inc} điểm.
+TOWER_BARBARIANS_DOUBLE_AXE_NAME	THÊM RÌU
+TOWER_BARBARIANS_DOUBLE_AXE_NAME_1	THÊM RÌU
+TOWER_BARBARIANS_DOUBLE_AXE_NAME_2	THÊM RÌU II
+TOWER_BARBARIANS_DOUBLE_AXE_NAME_3	THÊM RÌU III
+TOWER_BARBARIANS_DOUBLE_AXE_NOTE	Gấp đôi rìu\nGấp đôi niềm vui!
+TOWER_BARBARIANS_NAME	SẢNH MAN RỢ
+TOWER_BARBARIANS_THROWING_AXES_DESCRIPTION	Chiến binh man rợ có thể ném rìu lớn vào kẻ địch mặt đất và trên không trong tầm.
+TOWER_BARBARIANS_THROWING_AXES_DESCRIPTION_1	Chiến binh man rợ có thể ném rìu lớn gây {b.kr1_mode.towers.barbarians.throwing.bullet.s0_damage_min} đến {b.kr1_mode.towers.barbarians.throwing.bullet.s0_damage_max} sát thương lên kẻ địch trong tầm.
+TOWER_BARBARIANS_THROWING_AXES_DESCRIPTION_2	Rìu tốt hơn có thể ném xa hơn và gây {b.kr1_mode.towers.barbarians.throwing.bullet.s1_damage_min}-{b.kr1_mode.towers.barbarians.throwing.bullet.s1_damage_max} sát thương.
+TOWER_BARBARIANS_THROWING_AXES_DESCRIPTION_3	Rìu cải tiến có thể ném xa hơn và gây {b.kr1_mode.towers.barbarians.throwing.bullet.s2_damage_min}-{b.kr1_mode.towers.barbarians.throwing.bullet.s2_damage_max} sát thương.
+TOWER_BARBARIANS_THROWING_AXES_NAME	RÌU NÉM
+TOWER_BARBARIANS_THROWING_AXES_NAME_1	RÌU NÉM
+TOWER_BARBARIANS_THROWING_AXES_NAME_2	RÌU NÉM II
+TOWER_BARBARIANS_THROWING_AXES_NAME_3	RÌU NÉM III
+TOWER_BARBARIANS_THROWING_AXES_NOTE_1	Trời mưa rìu!
+TOWER_BARBARIANS_TWISTER_DESCRIPTION	Khi bị đánh, chiến binh man rợ có tỉ lệ gây sát thương lên kẻ địch xung quanh.
+TOWER_BARBARIANS_TWISTER_DESCRIPTION_1	Khi bị đánh, chiến binh man rợ có tỉ lệ gây {b.kr1_mode.towers.barbarians.twister.s0_damage_min} đến {b.kr1_mode.towers.barbarians.twister.s0_damage_max} sát thương lên mọi kẻ địch xung quanh.
+TOWER_BARBARIANS_TWISTER_DESCRIPTION_2	Tăng tỉ lệ Đòn Lốc Xoáy lên {b.kr1_mode.towers.barbarians.twister.s1_chance_base}% và sát thương lên {b.kr1_mode.towers.barbarians.twister.s1_damage_min}-{b.kr1_mode.towers.barbarians.twister.s1_damage_max}.
+TOWER_BARBARIANS_TWISTER_DESCRIPTION_3	Tăng tỉ lệ Đòn Lốc Xoáy lên {b.kr1_mode.towers.barbarians.twister.s2_chance_base}% và sát thương lên {b.kr1_mode.towers.barbarians.twister.s2_damage_min}-{b.kr1_mode.towers.barbarians.twister.s2_damage_max}.
+TOWER_BARBARIANS_TWISTER_NAME	ĐÒN LỐC XOÁY
+TOWER_BARBARIANS_TWISTER_NAME_1	ĐÒN LỐC XOÁY
+TOWER_BARBARIANS_TWISTER_NAME_2	ĐÒN LỐC XOÁY II
+TOWER_BARBARIANS_TWISTER_NAME_3	ĐÒN LỐC XOÁY III
+TOWER_BARBARIANS_TWISTER_NOTE	Có cái này muốn "rìu" ngươi...
+TOWER_BARRACK_1_DESCRIPTION	Huấn luyện dân quân, những người lính cứng cáp chặn và gây sát thương lên kẻ địch.
+TOWER_BARRACK_1_NAME	DOANH TRẠI DÂN QUÂN
+TOWER_BARRACK_2_DESCRIPTION	Bộ binh được huấn luyện và trang bị tốt hơn dân quân thường. Họ có thể trở thành xương sống của một đạo quân mạnh.
+TOWER_BARRACK_2_NAME	DOANH TRẠI BỘ BINH
+TOWER_BARRACK_3_DESCRIPTION	Hiệp sĩ là binh lính chuyên nghiệp với giáp nặng. Tận trung với bệ hạ, họ sẽ chặn đứng bước tiến của kẻ thù.
+TOWER_BARRACK_3_NAME	DOANH TRẠI HIỆP SĨ
+TOWER_BARRACKS_DESCRIPTION	Huấn luyện dân quân, những người lính cứng cáp chặn và gây sát thương lên kẻ địch.
+TOWER_BARRACKS_SMALL_DESCRIPTION	Huấn luyện dân quân, những người lính cứng cáp chặn và gây sát thương lên kẻ địch.
+TOWER_BARRACKS_STAGE_19_NAME	Xe Ngựa Hoàng Gia
+TOWER_BARRACKS_UPGRADE_BRANCH_A_TITLE	Tiên phong
+TOWER_BARRACKS_UPGRADE_BRANCH_B_TITLE	Thành lũy
+TOWER_BARRACKS_UPGRADE_COOLDOWN_DESC	Giảm thời gian hồi sinh của lính {b.towers.upgrades.barracks.l2.spawn_reduction} giây.
+TOWER_BARRACKS_UPGRADE_COOLDOWN_TITLE	TRIỂN KHAI NHANH
+TOWER_BARRACKS_UPGRADE_CRITDAMAGE_DESC	Đòn cận chiến đầu tiên của lính lên mỗi kẻ địch gây gấp đôi sát thương.
+TOWER_BARRACKS_UPGRADE_CRITDAMAGE_TITLE	TẬP TRUNG CHÍ MẠNG
+TOWER_BARRACKS_UPGRADE_DAMAGE_DESC	Tăng sát thương đòn đánh của lính thêm {b.towers.upgrades.barracks.l1.s_dmg_factor}%.
+TOWER_BARRACKS_UPGRADE_DAMAGE_TITLE	LUYỆN VŨ KHÍ
+TOWER_BARRACKS_UPGRADE_HP_DESC	Tăng máu của lính thêm {b.towers.upgrades.barracks.l1.s_hp_factor}%.
+TOWER_BARRACKS_UPGRADE_HP_TITLE	DA DÀY
+TOWER_BARRACKS_UPGRADE_HPARMOR_DESC	Tăng máu của lính thêm {b.towers.upgrades.barracks.l3b.s_hp_factor}% và giáp thêm {b.towers.upgrades.barracks.l3b.armor_inc}%.
+TOWER_BARRACKS_UPGRADE_HPARMOR_TITLE	KIÊN CƯỜNG
+TOWER_BARRACKS_UPGRADE_LEVEL2_DESCRIPTION	Bộ binh được huấn luyện và trang bị tốt hơn dân quân thường. Họ có thể trở thành xương sống của một đạo quân mạnh.
+TOWER_BARRACKS_UPGRADE_LEVEL3_DESCRIPTION	Hiệp sĩ là binh lính chuyên nghiệp với giáp nặng. Tận trung với bệ hạ, họ sẽ chặn đứng bước tiến của kẻ thù.
+TOWER_BARRACKS_UPGRADE_RESISTDMG_DESC	Lính nhận ít hơn {b.towers.upgrades.barracks.l4b.s_dmg_received_factor}% sát thương khi máu dưới {b.towers.upgrades.barracks.l4b.hp_ptg_threshold}%.
+TOWER_BARRACKS_UPGRADE_RESISTDMG_TITLE	GAN DẠ
+TOWER_BARRACKS_UPGRADE_ULTIMATE_DESC	Mở khóa kỹ năng Tối Thượng cho mọi tháp doanh trại.
+TOWER_BARRACKS_UPGRADE_ULTIMATE_TITLE	VỆ BINH TỐI THƯỢNG
+TOWER_BFG_CLUSTER_DESCRIPTION	Bắn một quả bom đặc biệt phát nổ trên không, thả thêm bom con xuống một vùng rộng.
+TOWER_BFG_CLUSTER_DESCRIPTION_1	Bắn một quả bom nổ thành {b.kr1_mode.towers.bfg.cluster.s0_fragment_count_base} bom con trên vùng rộng, mỗi quả gây {b.kr1_mode.towers.bfg.cluster.fragment.damage_min} đến {b.kr1_mode.towers.bfg.cluster.fragment.damage_max} sát thương.
+TOWER_BFG_CLUSTER_DESCRIPTION_2	Số bom con tăng lên {b.kr1_mode.towers.bfg.cluster.s1_fragment_count_base}, bao phủ vùng rộng hơn.
+TOWER_BFG_CLUSTER_DESCRIPTION_3	Số bom con tăng lên {b.kr1_mode.towers.bfg.cluster.s2_fragment_count_base}, bao phủ vùng còn rộng hơn nữa.
+TOWER_BFG_CLUSTER_NAME	BỆ PHÓNG BOM CHÙM
+TOWER_BFG_CLUSTER_NAME_1	BỆ PHÓNG BOM CHÙM
+TOWER_BFG_CLUSTER_NAME_2	BỆ PHÓNG BOM CHÙM II
+TOWER_BFG_CLUSTER_NAME_3	BỆ PHÓNG BOM CHÙM III
+TOWER_BFG_CLUSTER_NOTE_1	...mùi của Chiến Thắng!
+TOWER_BFG_DESCRIPTION	Khẩu pháo công thành 500mm hay còn gọi "Big Bertha" là cỗ pháo to nhất, khủng nhất khu vực.
+TOWER_BFG_MISSILE_DESCRIPTION	Phóng tên lửa tầm nhiệt tầm xa không bao giờ trượt. Chúng thậm chí tìm mục tiêu khác nếu mất mục tiêu hiện tại.
+TOWER_BFG_MISSILE_DESCRIPTION_1	Phóng tên lửa tầm nhiệt tầm xa không bao giờ trượt, gây {b.kr1_mode.towers.bfg.missile.bullet.s0_damage_min} đến {b.kr1_mode.towers.bfg.missile.bullet.s0_damage_max} sát thương.
+TOWER_BFG_MISSILE_DESCRIPTION_2	Tăng sát thương diện rộng của tên lửa lên {b.kr1_mode.towers.bfg.missile.bullet.s1_damage_min}-{b.kr1_mode.towers.bfg.missile.bullet.s1_damage_max}.
+TOWER_BFG_MISSILE_DESCRIPTION_3	Tăng sát thương diện rộng của tên lửa lên {b.kr1_mode.towers.bfg.missile.bullet.s2_damage_min}-{b.kr1_mode.towers.bfg.missile.bullet.s2_damage_max}.
+TOWER_BFG_MISSILE_NAME	BỆ PHÓNG HƠI THỞ RỒNG
+TOWER_BFG_MISSILE_NAME_1	BỆ PHÓNG HƠI THỞ RỒNG
+TOWER_BFG_MISSILE_NAME_2	BỆ PHÓNG HƠI THỞ RỒNG II
+TOWER_BFG_MISSILE_NAME_3	BỆ PHÓNG HƠI THỞ RỒNG III
+TOWER_BFG_MISSILE_NOTE_1	Hỗn loạn được đảm bảo!
+TOWER_BFG_NAME	BIG BERTHA 500MM
+TOWER_BROKEN_DESCRIPTION	Dập lửa để khôi phục tháp.
+TOWER_BROKEN_NAME	THÁP ĐỔ NÁT
+TOWER_CATAPULT_1_DESCRIPTION	Kỹ thuật công thành được biến thành phương tiện phòng thủ để tàn sát kẻ địch từ xa.
+TOWER_CATAPULT_1_NAME	MÁY BẮN ĐÁ HOÀNG GIA I
+TOWER_CATAPULT_2_DESCRIPTION	Kỹ thuật công thành được biến thành phương tiện phòng thủ để tàn sát kẻ địch từ xa.
+TOWER_CATAPULT_2_NAME	MÁY BẮN ĐÁ HOÀNG GIA II
+TOWER_CATAPULT_3_DESCRIPTION	Kỹ thuật công thành được biến thành phương tiện phòng thủ để tàn sát kẻ địch từ xa.
+TOWER_CATAPULT_3_NAME	MÁY BẮN ĐÁ HOÀNG GIA III
+TOWER_CATAPULT_4_DESCRIPTION	Kỹ thuật công thành được biến thành phương tiện phòng thủ để tàn sát kẻ địch từ xa.
+TOWER_CATAPULT_4_NAME	MÁY BẮN ĐÁ HOÀNG GIA IV
+TOWER_CATAPULT_4_SKILL_A_1_DESCRIPTION	Ném một thùng nhựa đường về phía kẻ địch, gây {b.towers.catapult.basic_attack.damage_min[4]}-{b.towers.catapult.basic_attack.damage_max[4]} sát thương nổ và làm chậm chúng {b.towers.catapult.skill_a.s_slow_factor[1]}% trong {b.towers.catapult.skill_a.slow_duration[1]} giây.
+TOWER_CATAPULT_4_SKILL_A_2_DESCRIPTION	Ném một thùng nhựa đường về phía kẻ địch, gây {b.towers.catapult.basic_attack.damage_min[4]}-{b.towers.catapult.basic_attack.damage_max[4]} sát thương nổ và làm chậm chúng {b.towers.catapult.skill_a.s_slow_factor[2]}% trong {b.towers.catapult.skill_a.slow_duration[2]} giây.
+TOWER_CATAPULT_4_SKILL_A_3_DESCRIPTION	Ném một thùng nhựa đường về phía kẻ địch, gây {b.towers.catapult.basic_attack.damage_min[4]}-{b.towers.catapult.basic_attack.damage_max[4]} sát thương nổ và làm chậm chúng {b.towers.catapult.skill_a.s_slow_factor[3]}% trong {b.towers.catapult.skill_a.slow_duration[3]} giây.
+TOWER_CATAPULT_4_SKILL_A_NAME	VÙNG NHỰA ĐƯỜNG
+TOWER_CATAPULT_4_SKILL_A_NOTE	Làm bẩn sân đấu nào!
+TOWER_CATAPULT_4_SKILL_B_1_DESCRIPTION	Đạn bắn ra giờ phát nổ ngay sau khi chạm đất, gây {b.towers.catapult.skill_b.damage_min[1]}-{b.towers.catapult.skill_b.damage_max[1]} sát thương nổ lên kẻ địch gần đó.
+TOWER_CATAPULT_4_SKILL_B_2_DESCRIPTION	Đạn bắn ra giờ phát nổ ngay sau khi chạm đất, gây {b.towers.catapult.skill_b.damage_min[2]}-{b.towers.catapult.skill_b.damage_max[2]} sát thương nổ lên kẻ địch gần đó.
+TOWER_CATAPULT_4_SKILL_B_3_DESCRIPTION	Đạn bắn ra giờ phát nổ ngay sau khi chạm đất, gây {b.towers.catapult.skill_b.damage_min[3]}-{b.towers.catapult.skill_b.damage_max[3]} sát thương nổ lên kẻ địch gần đó.
+TOWER_CATAPULT_4_SKILL_B_NAME	ĐẠN NĂNG LƯỢNG
+TOWER_CATAPULT_4_SKILL_B_NOTE	Mấy quả này đầy bất ngờ.
+TOWER_CATAPULT_4_SKILL_C_1_DESCRIPTION	Đặt bẫy trên con đường gần đó mỗi {b.towers.catapult.skill_c.cooldown[1]} giây. Bẫy gây {b.towers.catapult.skill_c.damage_min[1]}-{b.towers.catapult.skill_c.damage_max[1]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.catapult.skill_c.stun_duration[1]} giây.
+TOWER_CATAPULT_4_SKILL_C_2_DESCRIPTION	Đặt bẫy trên con đường gần đó mỗi {b.towers.catapult.skill_c.cooldown[2]} giây. Bẫy gây {b.towers.catapult.skill_c.damage_min[2]}-{b.towers.catapult.skill_c.damage_max[2]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.catapult.skill_c.stun_duration[2]} giây.
+TOWER_CATAPULT_4_SKILL_C_3_DESCRIPTION	Đặt bẫy trên con đường gần đó mỗi {b.towers.catapult.skill_c.cooldown[2]} giây. Bẫy gây {b.towers.catapult.skill_c.damage_min[3]}-{b.towers.catapult.skill_c.damage_max[3]} sát thương vật lý và làm choáng kẻ địch trong {b.towers.catapult.skill_c.stun_duration[3]} giây.
+TOWER_CATAPULT_4_SKILL_C_NAME	PHONG TỎA KHU VỰC
+TOWER_CATAPULT_4_SKILL_C_NOTE	Sắc đến mức xuyên thủng chân ogre.
+TOWER_CATAPULT_4_ULT_DESCRIPTION	Ném một tảng đá rực lửa lăn dọc đường, gây {b.towers.catapult.ultimate.s_total_damage} sát thương nổ lên kẻ địch và thiêu đốt chúng, gây {b.towers.catapult.ultimate.burn.s_damage} sát thương chuẩn trong {b.towers.catapult.ultimate.burn.duration} giây.
+TOWER_CATAPULT_4_ULT_NAME	QUẢ CẦU RỰC LỬA
+TOWER_CATAPULT_DESC	Học hỏi từ chiến tranh công thành, người Linirea dùng máy bắn đá khổng lồ để bảo vệ lâu đài khỏi kẻ xâm nhập.
+TOWER_CATAPULT_NAME	MÁY BẮN ĐÁ HOÀNG GIA
+TOWER_CROSSBOWS_1_DESCRIPTION	Bên cạnh sức mạnh vốn có, quân đội của Blackburn giờ còn ưa dùng những chiến thuật đê hèn và đáng sợ.
+TOWER_CROSSBOWS_1_NAME	NỎ BỊ NGUYỀN I
+TOWER_CROSSBOWS_2_DESCRIPTION	Bên cạnh sức mạnh vốn có, quân đội của Blackburn giờ còn ưa dùng những chiến thuật đê hèn và đáng sợ.
+TOWER_CROSSBOWS_2_NAME	NỎ BỊ NGUYỀN II
+TOWER_CROSSBOWS_3_DESCRIPTION	Bên cạnh sức mạnh vốn có, quân đội của Blackburn giờ còn ưa dùng những chiến thuật đê hèn và đáng sợ.
+TOWER_CROSSBOWS_3_NAME	NỎ BỊ NGUYỀN III
+TOWER_CROSSBOWS_4_DESCRIPTION	Bên cạnh sức mạnh vốn có, quân đội của Blackburn giờ còn ưa dùng những chiến thuật đê hèn và đáng sợ.
+TOWER_CROSSBOWS_4_NAME	NỎ BỊ NGUYỀN IV
+TOWER_CROSSBOWS_4_SKILL_A_1_DESCRIPTION	Rơi vào trạng thái cuồng loạn, tăng mạnh tốc độ đánh trong {b.towers.crossbows.skill_a.duration[1]} giây.
+TOWER_CROSSBOWS_4_SKILL_A_2_DESCRIPTION	Rơi vào trạng thái cuồng loạn, tăng mạnh tốc độ đánh trong {b.towers.crossbows.skill_a.duration[2]} giây.
+TOWER_CROSSBOWS_4_SKILL_A_3_DESCRIPTION	Rơi vào trạng thái cuồng loạn, tăng mạnh tốc độ đánh trong {b.towers.crossbows.skill_a.duration[3]} giây.
+TOWER_CROSSBOWS_4_SKILL_A_NAME	CUỒNG LOẠN THA HÓA
+TOWER_CROSSBOWS_4_SKILL_A_NOTE	Chết chóc và cuồng nộ.
+TOWER_CROSSBOWS_4_SKILL_B_1_DESCRIPTION	Kẻ địch bị tháp giết giải phóng một xung năng lượng hắc ám làm chậm kẻ địch gần đó {b.towers.crossbows.skill_b.s_slow_factor[1]}% và giảm {b.towers.crossbows.skill_b.s_weak_factor[1]}% sát thương của chúng trong {b.towers.crossbows.skill_b.slow_duration[1]} giây.
+TOWER_CROSSBOWS_4_SKILL_B_2_DESCRIPTION	Kẻ địch bị tháp giết giải phóng một xung năng lượng hắc ám làm chậm kẻ địch gần đó {b.towers.crossbows.skill_b.s_slow_factor[2]}% và giảm {b.towers.crossbows.skill_b.s_weak_factor[2]}% sát thương của chúng trong {b.towers.crossbows.skill_b.slow_duration[2]} giây.
+TOWER_CROSSBOWS_4_SKILL_B_3_DESCRIPTION	Kẻ địch bị tháp giết giải phóng một xung năng lượng hắc ám làm chậm kẻ địch gần đó {b.towers.crossbows.skill_b.s_slow_factor[3]}% và giảm {b.towers.crossbows.skill_b.s_weak_factor[3]}% sát thương của chúng trong {b.towers.crossbows.skill_b.slow_duration[3]} giây.
+TOWER_CROSSBOWS_4_SKILL_B_NAME	NỖI SỢ HÃI
+TOWER_CROSSBOWS_4_SKILL_B_NOTE	Thích mùi kinh hoàng vào buổi sáng.
+TOWER_CROSSBOWS_4_SKILL_C_1_DESCRIPTION	Bắn một mũi tên nỏ cường hóa gây {b.towers.crossbows.skill_c.damage_min[1]}-{b.towers.crossbows.skill_c.damage_max[1]} sát thương chuẩn và có {b.towers.crossbows.skill_c.instakill_chance[1]}% tỉ lệ giết ngay kẻ địch.
+TOWER_CROSSBOWS_4_SKILL_C_2_DESCRIPTION	Bắn một mũi tên nỏ cường hóa gây {b.towers.crossbows.skill_c.damage_min[2]}-{b.towers.crossbows.skill_c.damage_max[2]} sát thương chuẩn và có {b.towers.crossbows.skill_c.instakill_chance[2]}% tỉ lệ giết ngay kẻ địch.
+TOWER_CROSSBOWS_4_SKILL_C_3_DESCRIPTION	Bắn một mũi tên nỏ cường hóa gây {b.towers.crossbows.skill_c.damage_min[3]}-{b.towers.crossbows.skill_c.damage_max[3]} sát thương chuẩn và có {b.towers.crossbows.skill_c.instakill_chance[3]}% tỉ lệ giết ngay kẻ địch.
+TOWER_CROSSBOWS_4_SKILL_C_NAME	TÊN NỎ NGUYỀN RỦA
+TOWER_CROSSBOWS_4_SKILL_C_NOTE	Xuyên tim, lỗi là ở chúng ta.
+TOWER_CROSSBOWS_4_ULT_DESCRIPTION	Triệu hồi một hiệp sĩ bóng ma đi dọc đường chiến đấu với kẻ địch. Hiệp sĩ có {b.towers.crossbows.ultimate.soldier.hp} máu, gây {b.towers.crossbows.ultimate.soldier.basic_attack.damage_min}-{b.towers.crossbows.ultimate.soldier.basic_attack.damage_max} sát thương vật lý và cũng được hưởng lợi từ kỹ năng Nỗi Sợ Hãi.
+TOWER_CROSSBOWS_4_ULT_NAME	HIỆP SĨ BÓNG MA
+TOWER_CROSSBOWS_4_ULTIMATE_UNIT_NAME	HIỆP SĨ BÓNG MA
+TOWER_CROSSBOWS_DESC	Theo bước chân lãnh chúa, bộ binh tầm xa xứ Valardul cũng dựa vào sức mạnh hắc ám để bảo vệ vùng đất.
+TOWER_CROSSBOWS_NAME	NỎ BỊ NGUYỀN
+TOWER_CULVERINE_1_DESCRIPTION	Kỹ thuật người lùn luôn đi tiên phong... thường là thổi bay kẻ địch.
+TOWER_CULVERINE_1_NAME	PHÁO NGƯỜI LÙN I
+TOWER_CULVERINE_2_DESCRIPTION	Kỹ thuật người lùn luôn đi tiên phong... thường là thổi bay kẻ địch.
+TOWER_CULVERINE_2_NAME	PHÁO NGƯỜI LÙN II
+TOWER_CULVERINE_3_DESCRIPTION	Kỹ thuật người lùn luôn đi tiên phong... thường là thổi bay kẻ địch.
+TOWER_CULVERINE_3_NAME	PHÁO NGƯỜI LÙN III
+TOWER_CULVERINE_4_DESCRIPTION	Kỹ thuật người lùn luôn đi tiên phong... thường là thổi bay kẻ địch.
+TOWER_CULVERINE_4_NAME	PHÁO NGƯỜI LÙN IV
+TOWER_CULVERINE_4_SKILL_A_1_DESCRIPTION	Khẩu pháo quá tải, bắn liên tiếp {b.towers.culverine.skill_c.shots[1]} phát.
+TOWER_CULVERINE_4_SKILL_A_2_DESCRIPTION	Khẩu pháo quá tải, bắn liên tiếp {b.towers.culverine.skill_c.shots[2]} phát.
+TOWER_CULVERINE_4_SKILL_A_3_DESCRIPTION	Khẩu pháo quá tải, bắn liên tiếp {b.towers.culverine.skill_c.shots[3]} phát.
+TOWER_CULVERINE_4_SKILL_A_NAME	HẾT CÔNG SUẤT
+TOWER_CULVERINE_4_SKILL_A_NOTE	Tốc độ chớp mắt KHÔNG phải giới hạn.
+TOWER_CULVERINE_4_SKILL_B_1_DESCRIPTION	Đòn đánh thường của tháp phá hủy {b.towers.culverine.skill_b.armor_red[1]}% giáp của kẻ địch mỗi đòn.
+TOWER_CULVERINE_4_SKILL_B_2_DESCRIPTION	Đòn đánh thường của tháp phá hủy {b.towers.culverine.skill_b.armor_red[2]}% giáp của kẻ địch mỗi đòn.
+TOWER_CULVERINE_4_SKILL_B_3_DESCRIPTION	Đòn đánh thường của tháp phá hủy {b.towers.culverine.skill_b.armor_red[3]}% giáp của kẻ địch mỗi đòn.
+TOWER_CULVERINE_4_SKILL_B_NAME	ĐẠN SẮC
+TOWER_CULVERINE_4_SKILL_B_NOTE	Viên thuốc chì thường khó nuốt.
+TOWER_CULVERINE_4_SKILL_C_1_DESCRIPTION	Phóng một quả bom lưu huỳnh gây {b.towers.culverine.skill_a.damage_min[1]}-{b.towers.culverine.skill_a.damage_max[1]} sát thương nổ lên kẻ địch và để lại một đám mây giảm {b.towers.culverine.skill_a.mr_red[1]}% kháng phép của chúng, tồn tại {b.towers.culverine.skill_a.aura_duration[1]} giây.
+TOWER_CULVERINE_4_SKILL_C_2_DESCRIPTION	Phóng một quả bom lưu huỳnh gây {b.towers.culverine.skill_a.damage_min[2]}-{b.towers.culverine.skill_a.damage_max[2]} sát thương nổ lên kẻ địch và để lại một đám mây giảm {b.towers.culverine.skill_a.mr_red[2]}% kháng phép của chúng, tồn tại {b.towers.culverine.skill_a.aura_duration[2]} giây.
+TOWER_CULVERINE_4_SKILL_C_3_DESCRIPTION	Phóng một quả bom lưu huỳnh gây {b.towers.culverine.skill_a.damage_min[3]}-{b.towers.culverine.skill_a.damage_max[3]} sát thương nổ lên kẻ địch và để lại một đám mây giảm {b.towers.culverine.skill_a.mr_red[3]}% kháng phép của chúng, tồn tại {b.towers.culverine.skill_a.aura_duration[3]} giây.
+TOWER_CULVERINE_4_SKILL_C_NAME	BOM LƯU HUỲNH
+TOWER_CULVERINE_4_SKILL_C_NOTE	Một nhúm hương vị bùng nổ.
+TOWER_CULVERINE_4_ULT_DESCRIPTION	Phun khí nóng sau mỗi {b.towers.culverine.ultimate.attacks_to_trigger} đòn, làm choáng mọi kẻ địch trong tầm và gây {b.towers.culverine.ultimate.damage_min}-{b.towers.culverine.ultimate.damage_max} sát thương nổ lên chúng.
+TOWER_CULVERINE_4_ULT_NAME	KHÓI LỬA
+TOWER_CULVERINE_DESC	Những khẩu pháo tân tiến này được người lùn dùng để củng cố uy thế trên chiến trường bằng thuốc súng và đạn sắt.
+TOWER_CULVERINE_NAME	PHÁO NGƯỜI LÙN
+TOWER_ELVEN_BARRACK_1_DESCRIPTION	Không giáp nhưng nhanh nhẹn, Tiên Rừng thách thức lưỡi kiếm kẻ thù bằng sự linh hoạt.
+TOWER_ELVEN_BARRACK_1_NAME	SẢNH TIÊN RỪNG I
+TOWER_ELVEN_BARRACK_2_DESCRIPTION	Không giáp nhưng nhanh nhẹn, Tiên Rừng thách thức lưỡi kiếm kẻ thù bằng sự linh hoạt.
+TOWER_ELVEN_BARRACK_2_NAME	SẢNH TIÊN RỪNG II
+TOWER_ELVEN_BARRACK_3_DESCRIPTION	Không giáp nhưng nhanh nhẹn, Tiên Rừng thách thức lưỡi kiếm kẻ thù bằng sự linh hoạt.
+TOWER_ELVEN_BARRACK_3_NAME	SẢNH TIÊN RỪNG III
+TOWER_ELVEN_BARRACK_4_DESCRIPTION	Không giáp nhưng nhanh nhẹn, Tiên Rừng thách thức lưỡi kiếm kẻ thù bằng sự linh hoạt.
+TOWER_ELVEN_BARRACK_4_NAME	SẢNH TIÊN RỪNG IV
+TOWER_ELVEN_BARRACK_4_SKILL_A_1_DESCRIPTION	Các tiên xoay đao trong {b.towers.elven_barrack.skill_a.duration[1]} giây, trở nên bất khả xâm phạm và gây {b.towers.elven_barrack.skill_a.s_damage_min[1]}-{b.towers.elven_barrack.skill_a.s_damage_max[1]} sát thương vật lý mỗi giây.
+TOWER_ELVEN_BARRACK_4_SKILL_A_2_DESCRIPTION	Các tiên xoay đao trong {b.towers.elven_barrack.skill_a.duration[2]} giây, trở nên bất khả xâm phạm và gây {b.towers.elven_barrack.skill_a.s_damage_min[2]}-{b.towers.elven_barrack.skill_a.s_damage_max[2]} sát thương vật lý mỗi giây.
+TOWER_ELVEN_BARRACK_4_SKILL_A_3_DESCRIPTION	Các tiên xoay đao trong {b.towers.elven_barrack.skill_a.duration[3]} giây, trở nên bất khả xâm phạm và gây {b.towers.elven_barrack.skill_a.s_damage_min[3]}-{b.towers.elven_barrack.skill_a.s_damage_max[3]} sát thương vật lý mỗi giây.
+TOWER_ELVEN_BARRACK_4_SKILL_A_NAME	ĐAO XOAY
+TOWER_ELVEN_BARRACK_4_SKILL_A_NOTE	Hòa làm một với gió, người bảo vệ thiên nhiên.
+TOWER_ELVEN_BARRACK_4_SKILL_B_1_DESCRIPTION	Các tiên có thể bắn tên vào kẻ địch đang tiến tới, mỗi phát gây {b.towers.elven_barrack.skill_b.damage_min[1]}-{b.towers.elven_barrack.skill_b.damage_max[1]} sát thương vật lý.
+TOWER_ELVEN_BARRACK_4_SKILL_B_2_DESCRIPTION	Các tiên có thể bắn tên vào kẻ địch đang tiến tới, mỗi phát gây {b.towers.elven_barrack.skill_b.damage_min[2]}-{b.towers.elven_barrack.skill_b.damage_max[2]} sát thương vật lý.
+TOWER_ELVEN_BARRACK_4_SKILL_B_3_DESCRIPTION	Các tiên có thể bắn tên vào kẻ địch đang tiến tới, mỗi phát gây {b.towers.elven_barrack.skill_b.damage_min[3]}-{b.towers.elven_barrack.skill_b.damage_max[3]} sát thương vật lý.
+TOWER_ELVEN_BARRACK_4_SKILL_B_NAME	TINH THÔNG CUNG THUẬT
+TOWER_ELVEN_BARRACK_4_SKILL_B_NOTE	Đa nhiệm đỉnh cao.
+TOWER_ELVEN_BARRACK_4_SKILL_C_1_DESCRIPTION	Tăng số lượng Tiên trong sảnh lên {b.towers.elven_barrack.skill_c.max_soldiers}.
+TOWER_ELVEN_BARRACK_4_SKILL_C_NAME	ĐẠI SẢNH
+TOWER_ELVEN_BARRACK_4_SKILL_C_NOTE	Càng đông càng vui.
+TOWER_ELVEN_BARRACK_4_ULT_DESCRIPTION	Cứ mỗi {b.towers.elven_barrack.ultimate.cooldown} giây, mỗi tiên bắn một mũi tên cường hóa gây {b.towers.elven_barrack.ultimate.damage_min}-{b.towers.elven_barrack.ultimate.damage_max} sát thương phép.
+TOWER_ELVEN_BARRACK_4_ULT_NAME	CUNG SỐNG
+TOWER_ELVEN_BARRACK_DESC	Những Tiên Rừng nhanh nhẹn sẵn sàng bảo vệ quê hương khỏi kẻ xâm lược. Họ sẽ đẩy lùi bằng mọi giá.
+TOWER_ELVEN_BARRACK_NAME	SẢNH TIÊN RỪNG
+TOWER_ENGINEER_1_DESCRIPTION	Pháo kích kẻ địch mặt đất, gây sát thương diện rộng.
+TOWER_ENGINEER_1_NAME	SÚNG CỐI NGƯỜI LÙN
+TOWER_ENGINEER_2_DESCRIPTION	Đạn pháo người lùn cải tiến nổ trên vùng còn rộng hơn.
+TOWER_ENGINEER_2_NAME	PHÁO BINH NGƯỜI LÙN
+TOWER_ENGINEER_3_DESCRIPTION	Họ chế tạo chúng ngày càng to hơn nhỉ? Kẻ thù của bạn không có cửa!
+TOWER_ENGINEER_3_NAME	LỰU PHÁO NGƯỜI LÙN
+TOWER_ENGINEERS_DESCRIPTION	Pháo kích kẻ địch mặt đất, gây sát thương diện rộng.
+TOWER_ENGINEERS_SMALL_DESCRIPTION	Pháo kích kẻ địch mặt đất, gây sát thương diện rộng.
+TOWER_ENGINEERS_UPGRADE_LEVEL2_DESCRIPTION	Đạn pháo người lùn cải tiến nổ trên vùng còn rộng hơn.
+TOWER_ENGINEERS_UPGRADE_LEVEL3_DESCRIPTION	Họ chế tạo chúng ngày càng to hơn nhỉ? Kẻ thù của bạn không có cửa!
+TOWER_FORGER_1_DESCRIPTION	Trong tay những pháp sư lão luyện này, phép thuật được tạo hình thành công cụ hay vũ khí cũng nguy hiểm chẳng kém những phép thuật hoang dã và bất ổn.
+TOWER_FORGER_1_NAME	LÒ RÈN BÍ THUẬT I
+TOWER_FORGER_2_DESCRIPTION	Trong tay những pháp sư lão luyện này, phép thuật được tạo hình thành công cụ hay vũ khí cũng nguy hiểm chẳng kém những phép thuật hoang dã và bất ổn.
+TOWER_FORGER_2_NAME	LÒ RÈN BÍ THUẬT II
+TOWER_FORGER_3_DESCRIPTION	Trong tay những pháp sư lão luyện này, phép thuật được tạo hình thành công cụ hay vũ khí cũng nguy hiểm chẳng kém những phép thuật hoang dã và bất ổn.
+TOWER_FORGER_3_NAME	LÒ RÈN BÍ THUẬT III
+TOWER_FORGER_4_DESCRIPTION	Trong tay những pháp sư lão luyện này, phép thuật được tạo hình thành công cụ hay vũ khí cũng nguy hiểm chẳng kém những phép thuật hoang dã và bất ổn.
+TOWER_FORGER_4_NAME	LÒ RÈN BÍ THUẬT IV
+TOWER_FORGER_4_SKILL_A_1_DESCRIPTION	Triệu hồi ba đĩa năng lượng xoay dọc đường, gây {b.towers.forger.skill_a.s_damage_min[1]}-{b.towers.forger.skill_a.s_damage_max[1]} sát thương phép lên mọi kẻ địch trúng đòn.
+TOWER_FORGER_4_SKILL_A_2_DESCRIPTION	Triệu hồi ba đĩa năng lượng xoay dọc đường, gây {b.towers.forger.skill_a.s_damage_min[2]}-{b.towers.forger.skill_a.s_damage_max[2]} sát thương phép lên mọi kẻ địch trúng đòn.
+TOWER_FORGER_4_SKILL_A_3_DESCRIPTION	Triệu hồi ba đĩa năng lượng xoay dọc đường, gây {b.towers.forger.skill_a.s_damage_min[3]}-{b.towers.forger.skill_a.s_damage_max[3]} sát thương phép lên mọi kẻ địch trúng đòn.
+TOWER_FORGER_4_SKILL_A_NAME	ĐĨA CẮT
+TOWER_FORGER_4_SKILL_A_NOTE	Vo ve, cắt lát và thái hạt lựu.
+TOWER_FORGER_4_SKILL_B_1_DESCRIPTION	Triệu hồi {b.towers.forger.skill_b.crystals} tinh thể trên đường, mỗi tinh thể gây {b.towers.forger.skill_b.crystal.s_damage_min[1]}-{b.towers.forger.skill_b.crystal.s_damage_max[1]} sát thương phép mỗi giây. Tinh thể vỡ sau khi gây tổng cộng {b.towers.forger.skill_b.crystal.max_damage[1]} sát thương hoặc sau {b.towers.forger.skill_b.crystal.duration[1]} giây.
+TOWER_FORGER_4_SKILL_B_2_DESCRIPTION	Triệu hồi {b.towers.forger.skill_b.crystals} tinh thể trên đường, mỗi tinh thể gây {b.towers.forger.skill_b.crystal.s_damage_min[2]}-{b.towers.forger.skill_b.crystal.s_damage_max[2]} sát thương phép mỗi giây. Tinh thể vỡ sau khi gây tổng cộng {b.towers.forger.skill_b.crystal.max_damage[2]} sát thương hoặc sau {b.towers.forger.skill_b.crystal.duration[2]} giây.
+TOWER_FORGER_4_SKILL_B_3_DESCRIPTION	Triệu hồi {b.towers.forger.skill_b.crystals} tinh thể trên đường, mỗi tinh thể gây {b.towers.forger.skill_b.crystal.s_damage_min[3]}-{b.towers.forger.skill_b.crystal.s_damage_max[3]} sát thương phép mỗi giây. Tinh thể vỡ sau khi gây tổng cộng {b.towers.forger.skill_b.crystal.max_damage[3]} sát thương hoặc sau {b.towers.forger.skill_b.crystal.duration[3]} giây.
+TOWER_FORGER_4_SKILL_B_NAME	LÍNH GÁC LĂNG KÍNH
+TOWER_FORGER_4_SKILL_B_NOTE	Nỗi đau trong suốt như pha lê.
+TOWER_FORGER_4_SKILL_C_1_DESCRIPTION	Nhốt tối đa {b.towers.forger.skill_c.max_targets[1]} kẻ địch trong ngục năng lượng trong {b.towers.forger.skill_c.stun_duration[1]} giây.
+TOWER_FORGER_4_SKILL_C_2_DESCRIPTION	Nhốt tối đa {b.towers.forger.skill_c.max_targets[2]} kẻ địch trong ngục năng lượng trong {b.towers.forger.skill_c.stun_duration[2]} giây.
+TOWER_FORGER_4_SKILL_C_3_DESCRIPTION	Nhốt tối đa {b.towers.forger.skill_c.max_targets[3]} kẻ địch trong ngục năng lượng trong {b.towers.forger.skill_c.stun_duration[3]} giây.
+TOWER_FORGER_4_SKILL_C_NAME	NGỤC ÁNH SÁNG
+TOWER_FORGER_4_SKILL_C_NOTE	Tất cả bị cấm túc!
+TOWER_FORGER_4_ULT_DESCRIPTION	Triệu hồi một cái hàm hình rồng nuốt chửng một nhóm kẻ địch gần đó.
+TOWER_FORGER_4_ULT_NAME	HÀM BÍ THUẬT
+TOWER_FORGER_DESC	Các pháp sư xứ Arcania dùng trí tưởng tượng mạnh mẽ để tạo hình phép thuật thành những vũ khí nguy hiểm.
+TOWER_FORGER_NAME	LÒ RÈN BÍ THUẬT

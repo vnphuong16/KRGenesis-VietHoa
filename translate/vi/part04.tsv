@@ -1,0 +1,300 @@
+HERO_IGNUS_ULT_TITLE	SIÊU TÂN TINH
+HERO_ILLIANA_CLASS	NGƯỜI THUẦN RỒNG
+HERO_ILLIANA_DESC	Mong muốn vẽ bản đồ mọi ngóc ngách thế giới, Illiana cùng chú rồng Sparky theo Alleria vượt biển đến lục địa mới.
+HERO_ILLIANA_NAME	ILLIANA
+HERO_ILLIANA_SKILL_A_1_DESCRIPTION	Sparky phun một ngọn lửa nảy tối đa {b.heroes.hero_illiana.skill_a.max_bounces} lần, gây {b.heroes.hero_illiana.skill_a.damage_min}-{b.heroes.hero_illiana.skill_a.damage_max} sát thương chuẩn và giảm {b.heroes.hero_illiana.skill_a.armor_red}% giáp kẻ địch.
+HERO_ILLIANA_SKILL_A_1_TITLE	CHẠM! I
+HERO_ILLIANA_SKILL_A_2_DESCRIPTION	Sparky phun một ngọn lửa nảy tối đa {b.heroes.hero_illiana.skill_a.max_bounces} lần, gây {b.heroes.hero_illiana.upgrades.upg_sa1.damage_min}-{b.heroes.hero_illiana.upgrades.upg_sa1.damage_max} sát thương chuẩn và giảm {b.heroes.hero_illiana.skill_a.armor_red}% giáp kẻ địch.
+HERO_ILLIANA_SKILL_A_2_TITLE	CHẠM! II
+HERO_ILLIANA_SKILL_A_3_DESCRIPTION	Sparky phun một ngọn lửa nảy tối đa {b.heroes.hero_illiana.skill_a.max_bounces} lần, gây {b.heroes.hero_illiana.upgrades.upg_sa2.damage_min}-{b.heroes.hero_illiana.upgrades.upg_sa2.damage_max} sát thương chuẩn và giảm {b.heroes.hero_illiana.skill_a.armor_red}% giáp kẻ địch.
+HERO_ILLIANA_SKILL_A_3_TITLE	CHẠM! III
+HERO_ILLIANA_SKILL_B_1_DESCRIPTION	Bắn một quả bom phát nổ, làm choáng kẻ địch trong {b.heroes.hero_illiana.skill_b.stun_duration} giây.
+HERO_ILLIANA_SKILL_B_1_TITLE	BOM KIM TUYẾN I
+HERO_ILLIANA_SKILL_B_2_DESCRIPTION	Bắn một quả bom phát nổ, làm choáng kẻ địch trong {b.heroes.hero_illiana.upgrades.upg_sb1.stun_duration} giây.
+HERO_ILLIANA_SKILL_B_2_TITLE	BOM KIM TUYẾN II
+HERO_ILLIANA_SKILL_B_3_DESCRIPTION	Bắn một quả bom phát nổ, làm choáng kẻ địch trong {b.heroes.hero_illiana.upgrades.upg_sb2.stun_duration} giây.
+HERO_ILLIANA_SKILL_B_3_TITLE	BOM KIM TUYẾN III
+HERO_ILLIANA_SKILL_C_1_DESCRIPTION	Sparky bổ nhào vào một kẻ địch đang bị choáng, gây {b.heroes.hero_illiana.skill_c.damage_min}-{b.heroes.hero_illiana.skill_c.damage_max} sát thương vật lý.
+HERO_ILLIANA_SKILL_C_1_TITLE	CON MỒI DỄ XƠI I
+HERO_ILLIANA_SKILL_C_2_DESCRIPTION	Sparky bổ nhào vào một kẻ địch đang bị choáng, gây {b.heroes.hero_illiana.upgrades.upg_sc1.damage_min}-{b.heroes.hero_illiana.upgrades.upg_sc1.damage_max} sát thương vật lý.
+HERO_ILLIANA_SKILL_C_2_TITLE	CON MỒI DỄ XƠI II
+HERO_ILLIANA_SKILL_C_3_DESCRIPTION	Sparky bổ nhào vào một kẻ địch đang bị choáng, gây {b.heroes.hero_illiana.upgrades.upg_sc2.damage_min}-{b.heroes.hero_illiana.upgrades.upg_sc2.damage_max} sát thương vật lý.
+HERO_ILLIANA_SKILL_C_3_TITLE	CON MỒI DỄ XƠI III
+HERO_ILLIANA_TALENT_1_DESCRIPTION	Illiana có {b.heroes.hero_illiana.talent_1.dodge_chance}% tỉ lệ né đòn cận chiến của kẻ địch.
+HERO_ILLIANA_TALENT_1_TITLE	NHANH NHẸN TIÊN TỘC
+HERO_ILLIANA_TALENT_2_DESCRIPTION	Khi đang bay, đòn đánh thường của Illiana gây thêm {b.heroes.hero_illiana.talent_2.s_damage_factor}% sát thương.
+HERO_ILLIANA_TALENT_2_TITLE	SUNG SƯỚNG TRÊN KHÔNG
+HERO_ILLIANA_ULT_DESCRIPTION	Sparky phun lửa tiên lên đường đi, gây {b.heroes.hero_illiana.ultimate.fire_stream.damage_min}-{b.heroes.hero_illiana.ultimate.fire_stream.damage_max} sát thương chuẩn lên kẻ địch trúng đòn và để lại những vệt lửa gây {b.heroes.hero_illiana.ultimate.fire_decal.s_damage_min}-{b.heroes.hero_illiana.ultimate.fire_decal.s_damage_max} sát thương chuẩn mỗi giây trong {b.heroes.hero_illiana.ultimate.fire_decal.duration} giây.
+HERO_ILLIANA_ULT_TITLE	SPARKY, THIÊU RỤI!
+HERO_ILLIANA_UPGRADE_DRAGON_DAMAGE	Tăng sát thương của Sparky thêm {b.heroes.hero_illiana.upgrades.upg_e.s_dmg_factor}%.
+HERO_MALIK_CLASS	KẺ THOÁT XIỀNG
+HERO_MALIK_DESC	Sau khi được giải thoát khỏi Mỏ Đá Máu, Malik đến Linirea, góp sức cho đồng minh cho đến khi tìm thấy chốn thuộc về thực sự ở Hammerhold.
+HERO_MALIK_NAME	MALIK
+HERO_MALIK_SKILL_A_1_DESCRIPTION	Nhận một lớp khiên máu bằng {b.heroes.hero_malik.skill_a.hp_increase_ptg}% máu của kẻ địch Malik đang chặn trong {b.heroes.hero_malik.skill_a.duration} giây.
+HERO_MALIK_SKILL_A_1_TITLE	BẤT KHUẤT I
+HERO_MALIK_SKILL_A_2_DESCRIPTION	Nhận một lớp khiên máu bằng {b.heroes.hero_malik.upgrades.upg_sa1.hp_increase_ptg}% máu của kẻ địch Malik đang chặn trong {b.heroes.hero_malik.skill_a.duration} giây.
+HERO_MALIK_SKILL_A_2_TITLE	BẤT KHUẤT II
+HERO_MALIK_SKILL_A_3_DESCRIPTION	Nhận một lớp khiên máu bằng {b.heroes.hero_malik.upgrades.upg_sa2.hp_increase_ptg}% máu của kẻ địch Malik đang chặn trong {b.heroes.hero_malik.skill_a.duration} giây.
+HERO_MALIK_SKILL_A_3_TITLE	BẤT KHUẤT III
+HERO_MALIK_SKILL_B_1_DESCRIPTION	Nhảy lên và đập xuống đất gây {b.heroes.hero_malik.skill_b.damage_min}-{b.heroes.hero_malik.skill_b.damage_max} sát thương vật lý lên kẻ địch và làm choáng chúng trong {b.heroes.hero_malik.skill_b.stun_duration} giây.
+HERO_MALIK_SKILL_B_1_TITLE	ĐỘNG ĐẤT I
+HERO_MALIK_SKILL_B_2_DESCRIPTION	Nhảy lên và đập xuống đất gây {b.heroes.hero_malik.skill_b.damage_min}-{b.heroes.hero_malik.skill_b.damage_max} sát thương vật lý lên kẻ địch và làm choáng chúng trong {b.heroes.hero_malik.upgrades.upg_sb1.stun_duration} giây.
+HERO_MALIK_SKILL_B_2_TITLE	ĐỘNG ĐẤT II
+HERO_MALIK_SKILL_B_3_DESCRIPTION	Nhảy lên và đập xuống đất gây {b.heroes.hero_malik.skill_b.damage_min}-{b.heroes.hero_malik.skill_b.damage_max} sát thương vật lý lên kẻ địch và làm choáng chúng trong {b.heroes.hero_malik.upgrades.upg_sb1.stun_duration} giây. Vùng ảnh hưởng được mở rộng.
+HERO_MALIK_SKILL_B_3_TITLE	ĐỘNG ĐẤT III
+HERO_MALIK_SKILL_C_1_DESCRIPTION	Sau một nhịp tích lực ngắn, vung búa đánh bay mục tiêu ra khỏi bản đồ.
+HERO_MALIK_SKILL_C_1_TITLE	XÓA SỔ I
+HERO_MALIK_SKILL_C_2_DESCRIPTION	Sau một nhịp tích lực ngắn, vung búa đánh bay mục tiêu ra khỏi bản đồ. Thời gian hồi giảm còn {b.heroes.hero_malik.upgrades.upg_sc1.cooldown} giây.
+HERO_MALIK_SKILL_C_2_TITLE	XÓA SỔ II
+HERO_MALIK_SKILL_C_3_DESCRIPTION	Sau một nhịp tích lực ngắn, vung búa đánh bay mục tiêu ra khỏi bản đồ. Thời gian hồi giảm còn {b.heroes.hero_malik.upgrades.upg_sc2.cooldown} giây.
+HERO_MALIK_SKILL_C_3_TITLE	XÓA SỔ III
+HERO_MALIK_TALENT_1_DESCRIPTION	Đòn đánh thường của Malik gây sát thương diện rộng.
+HERO_MALIK_TALENT_1_TITLE	BÚA DIỆT THÙ
+HERO_MALIK_TALENT_2_DESCRIPTION	Malik được tăng {b.heroes.hero_malik.talent_2.s_dmg_factor}% sát thương khi không có đơn vị đồng minh xung quanh.
+HERO_MALIK_TALENT_2_TITLE	SÓI ĐƠN ĐỘC
+HERO_MALIK_ULT_DESCRIPTION	Xoay tròn thật nhanh vung búa gây {b.heroes.hero_malik.ultimate.s_total_min_damage}-{b.heroes.hero_malik.ultimate.s_total_max_damage} sát thương vật lý trong {b.heroes.hero_malik.ultimate.duration} giây và làm chậm kẻ địch gần đó.
+HERO_MALIK_ULT_TITLE	LỐC BÚA
+HERO_MYRIATH_CLASS	ẢO THUẬT GIA BÍ THUẬT
+HERO_MYRIATH_CLONE_NAME	Ảo Ảnh của Gemina
+HERO_MYRIATH_DESC	Nhờ làm chủ sức mạnh bí thuật, Gemina tạo ra những ảo ảnh ma thuật để chiến đấu với nhiều kẻ địch cùng lúc, khiến cô trở thành một đối thủ đáng gờm.
+HERO_MYRIATH_NAME	GEMINA
+HERO_MYRIATH_SKILL_A_1_DESCRIPTION	Triệu hồi một ảo ảnh lao vào kẻ địch, gây {b.heroes.hero_myriath.skill_a.damage_min}-{b.heroes.hero_myriath.skill_a.damage_max} sát thương phép và chặn nó lại.
+HERO_MYRIATH_SKILL_A_1_TITLE	ẢO ẢNH TIẾN CÔNG I
+HERO_MYRIATH_SKILL_A_2_DESCRIPTION	Triệu hồi một ảo ảnh lao vào kẻ địch, gây {b.heroes.hero_myriath.upgrades.upg_sa1.min_damage}-{b.heroes.hero_myriath.upgrades.upg_sa1.max_damage} sát thương phép và chặn nó lại.
+HERO_MYRIATH_SKILL_A_2_TITLE	ẢO ẢNH TIẾN CÔNG II
+HERO_MYRIATH_SKILL_A_3_DESCRIPTION	Triệu hồi một ảo ảnh lao vào kẻ địch, gây {b.heroes.hero_myriath.upgrades.upg_sa2.min_damage}-{b.heroes.hero_myriath.upgrades.upg_sa2.max_damage} sát thương phép và chặn nó lại.
+HERO_MYRIATH_SKILL_A_3_TITLE	ẢO ẢNH TIẾN CÔNG III
+HERO_MYRIATH_SKILL_B_1_DESCRIPTION	Né một đòn tấn công, để lại một ảo ảnh chặn kẻ địch thay cô.
+HERO_MYRIATH_SKILL_B_1_TITLE	MỒI NHỬ HỘ VỆ I
+HERO_MYRIATH_SKILL_B_2_DESCRIPTION	Né một đòn tấn công, để lại một ảo ảnh chặn kẻ địch thay cô. Thời gian hồi giảm còn {b.heroes.hero_myriath.upgrades.upg_sb1.cooldown} giây.
+HERO_MYRIATH_SKILL_B_2_TITLE	MỒI NHỬ HỘ VỆ II
+HERO_MYRIATH_SKILL_B_3_DESCRIPTION	Né một đòn tấn công, để lại một ảo ảnh chặn kẻ địch thay cô. Thời gian hồi giảm còn {b.heroes.hero_myriath.upgrades.upg_sb2.cooldown} giây.
+HERO_MYRIATH_SKILL_B_3_TITLE	MỒI NHỬ HỘ VỆ III
+HERO_MYRIATH_SKILL_C_1_DESCRIPTION	Gemina và mỗi ảo ảnh đang hoạt động chém kẻ địch mà họ đang chặn, gây {b.heroes.hero_myriath.skill_c.s_damage_min}-{b.heroes.hero_myriath.skill_c.s_damage_max} sát thương phép lên mỗi mục tiêu.
+HERO_MYRIATH_SKILL_C_1_TITLE	NHÁT CHÉM GƯƠNG I
+HERO_MYRIATH_SKILL_C_2_DESCRIPTION	Gemina và mỗi ảo ảnh đang hoạt động chém kẻ địch mà họ đang chặn, gây {b.heroes.hero_myriath.upgrades.upg_sc1.s_damage_min}-{b.heroes.hero_myriath.upgrades.upg_sc1.s_damage_max} sát thương phép lên mỗi mục tiêu.
+HERO_MYRIATH_SKILL_C_2_TITLE	NHÁT CHÉM GƯƠNG II
+HERO_MYRIATH_SKILL_C_3_DESCRIPTION	Gemina và mỗi ảo ảnh đang hoạt động chém kẻ địch mà họ đang chặn, gây {b.heroes.hero_myriath.upgrades.upg_sc2.s_damage_min}-{b.heroes.hero_myriath.upgrades.upg_sc2.s_damage_max} sát thương phép lên mỗi mục tiêu.
+HERO_MYRIATH_SKILL_C_3_TITLE	NHÁT CHÉM GƯƠNG III
+HERO_MYRIATH_TALENT_1_DESCRIPTION	Máu tối đa của ảo ảnh Gemina tăng lên {b.heroes.hero_myriath.talent_1.s_health_inc} và thời gian tồn tại tăng lên {b.heroes.hero_myriath.talent_1.s_duration_inc} giây.
+HERO_MYRIATH_TALENT_1_TITLE	ÁNH SÁNG RẮN CHẮC
+HERO_MYRIATH_TALENT_2_DESCRIPTION	Ảo ảnh của Gemina phát nổ khi chết, gây {b.heroes.hero_myriath.talent_2.damage_min}-{b.heroes.hero_myriath.talent_2.damage_max} sát thương phép diện rộng.
+HERO_MYRIATH_TALENT_2_TITLE	NỖ LỰC CUỐI CÙNG
+HERO_MYRIATH_ULT_DESCRIPTION	Gemina giải phóng một làn sóng ảo ảnh bay dọc đường đi, gây {b.heroes.hero_myriath.ultimate.damage_min}-{b.heroes.hero_myriath.ultimate.damage_max} sát thương phép lên kẻ địch và tạo ra tối đa {b.heroes.hero_myriath.ultimate.clone_count} ảo ảnh.
+HERO_MYRIATH_ULT_TITLE	TA LÀ QUÂN ĐOÀN
+HERO_ONI_CLASS	THỢ SĂN BÁO THÙ
+HERO_ONI_DESC	Một chiến binh đáng sợ đến từ âm giới, Oni căm ghét quỷ dữ tận xương tủy và sẽ làm mọi cách để tiêu diệt chúng, ngăn cản giao ước của chúng với Vez'nan.
+HERO_ONI_NAME	ONI
+HERO_ONI_SKILL_A_1_DESCRIPTION	Dồn sức mạnh giáng đòn lên một kẻ địch, gây {b.heroes.hero_oni.skill_a.damage_min}-{b.heroes.hero_oni.skill_a.damage_max} sát thương chuẩn.
+HERO_ONI_SKILL_A_1_TITLE	ĐÒN TỬ THẦN I
+HERO_ONI_SKILL_A_2_DESCRIPTION	Dồn sức mạnh giáng đòn lên một kẻ địch, gây {b.heroes.hero_oni.upgrades.upg_sa1.damage_min}-{b.heroes.hero_oni.upgrades.upg_sa1.damage_max} sát thương chuẩn.
+HERO_ONI_SKILL_A_2_TITLE	ĐÒN TỬ THẦN II
+HERO_ONI_SKILL_A_3_DESCRIPTION	Dồn sức mạnh giáng đòn lên một kẻ địch, gây {b.heroes.hero_oni.upgrades.upg_sa2.damage_min}-{b.heroes.hero_oni.upgrades.upg_sa2.damage_max} sát thương chuẩn.
+HERO_ONI_SKILL_A_3_TITLE	ĐÒN TỬ THẦN III
+HERO_ONI_SKILL_B_1_DESCRIPTION	Khi máu dưới {b.heroes.hero_oni.skill_b.trigger_threshold}%, chuyển sang thế phòng thủ, hồi {b.heroes.hero_oni.skill_b.s_heal_ptg}% tổng máu trong {b.heroes.hero_oni.skill_b.s_duration} giây.
+HERO_ONI_SKILL_B_1_TITLE	TẬP TRUNG ÂM GIỚI I
+HERO_ONI_SKILL_B_2_DESCRIPTION	Khi máu dưới {b.heroes.hero_oni.skill_b.trigger_threshold}%, chuyển sang thế phòng thủ, hồi {b.heroes.hero_oni.upgrades.upg_sb1.s_heal_ptg}% tổng máu trong {b.heroes.hero_oni.skill_b.s_duration} giây.
+HERO_ONI_SKILL_B_2_TITLE	TẬP TRUNG ÂM GIỚI II
+HERO_ONI_SKILL_B_3_DESCRIPTION	Khi máu dưới {b.heroes.hero_oni.skill_b.trigger_threshold}%, chuyển sang thế phòng thủ, hồi {b.heroes.hero_oni.upgrades.upg_sb2.s_heal_ptg}% tổng máu trong {b.heroes.hero_oni.skill_b.s_duration} giây.
+HERO_ONI_SKILL_B_3_TITLE	TẬP TRUNG ÂM GIỚI III
+HERO_ONI_SKILL_C_1_DESCRIPTION	Dịch chuyển đến cạnh kẻ địch dẫn đầu gần đó và chém nó ba lần. Mỗi đòn gây {b.heroes.hero_oni.skill_c.damage_min[1]}-{b.heroes.hero_oni.skill_c.damage_max[1]} sát thương vật lý và giảm vĩnh viễn {b.heroes.hero_oni.skill_c.armor_red}% giáp của kẻ địch.
+HERO_ONI_SKILL_C_1_TITLE	CHỚP ĐỊA NGỤC I
+HERO_ONI_SKILL_C_2_DESCRIPTION	Dịch chuyển đến cạnh kẻ địch dẫn đầu gần đó và chém nó ba lần. Mỗi đòn gây {b.heroes.hero_oni.upgrades.upg_sc1.damage_min[2]}-{b.heroes.hero_oni.upgrades.upg_sc1.damage_max[2]} sát thương vật lý và giảm vĩnh viễn {b.heroes.hero_oni.upgrades.upg_sc1.armor_red}% giáp của kẻ địch.
+HERO_ONI_SKILL_C_2_TITLE	CHỚP ĐỊA NGỤC II
+HERO_ONI_SKILL_C_3_DESCRIPTION	Dịch chuyển đến cạnh kẻ địch dẫn đầu gần đó và chém nó ba lần. Mỗi đòn gây {b.heroes.hero_oni.upgrades.upg_sc1.damage_min[3]}-{b.heroes.hero_oni.upgrades.upg_sc2.damage_max[3]} sát thương vật lý và giảm vĩnh viễn {b.heroes.hero_oni.upgrades.upg_sc2.armor_red}% giáp của kẻ địch.
+HERO_ONI_SKILL_C_3_TITLE	CHỚP ĐỊA NGỤC III
+HERO_ONI_TALENT_1_DESCRIPTION	Sau khi dùng kỹ năng, đòn đánh thường tiếp theo của Oni gây thêm {b.heroes.hero_oni.talent_1.s_damage_factor}% sát thương.
+HERO_ONI_TALENT_1_TITLE	COMBO CHẾT NGƯỜI
+HERO_ONI_TALENT_2_DESCRIPTION	Khi chặn cùng một kẻ địch, đòn đánh của Oni hồi máu cho hắn bằng {b.heroes.hero_oni.talent_2.s_lifesteal}% sát thương gây ra.
+HERO_ONI_TALENT_2_TITLE	NHIỆT HUYẾT SONG ĐẤU
+HERO_ONI_ULT_DESCRIPTION	Cắm kiếm xuống đất, triệu hồi lưỡi kiếm của những chiến binh đã ngã xuống, gây {b.heroes.hero_oni.ultimate.damage_min}-{b.heroes.hero_oni.ultimate.damage_max} sát thương chuẩn lên kẻ địch trong khu vực.
+HERO_ONI_ULT_TITLE	KIẾM HÌNH
+HERO_OSNIR_CLASS	VỆ THẦN RỪNG XANH
+HERO_OSNIR_DESC	Vị thần hộ vệ hùng mạnh của rừng xanh chẳng ưa gì bọn cướp. Nếu giải cứu các nàng công chúa giúp giữ gìn hòa bình, Osnir sẽ lên đường săn lùng.
+HERO_OSNIR_NAME	OSNIR
+HERO_OSNIR_SKILL_A_1_DESCRIPTION	Khi đang di chuyển, Osnir húc vào kẻ địch gần đó khi lao qua, gây {b.heroes.hero_osnir.skill_a.damage_min[1]}-{b.heroes.hero_osnir.skill_a.damage_max[1]} sát thương vật lý.
+HERO_OSNIR_SKILL_A_1_TITLE	ĐÁNH & CHẠY I
+HERO_OSNIR_SKILL_A_2_DESCRIPTION	Khi đang di chuyển, Osnir húc vào kẻ địch gần đó khi lao qua, gây {b.heroes.hero_osnir.skill_a.damage_min[2]}-{b.heroes.hero_osnir.skill_a.damage_max[2]} sát thương vật lý.
+HERO_OSNIR_SKILL_A_2_TITLE	ĐÁNH & CHẠY II
+HERO_OSNIR_SKILL_A_3_DESCRIPTION	Khi đang di chuyển, Osnir húc vào kẻ địch gần đó khi lao qua, gây {b.heroes.hero_osnir.skill_a.damage_min[3]}-{b.heroes.hero_osnir.skill_a.damage_max[3]} sát thương vật lý.
+HERO_OSNIR_SKILL_A_3_TITLE	ĐÁNH & CHẠY III
+HERO_OSNIR_SKILL_B_1_DESCRIPTION	Osnir hất gạc lên, gây {b.heroes.hero_osnir.skill_b.damage_min[1]}-{b.heroes.hero_osnir.skill_b.damage_max[1]} sát thương vật lý lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_osnir.skill_b.stun_duration[1]} giây.
+HERO_OSNIR_SKILL_B_1_TITLE	HÚC GẠC I
+HERO_OSNIR_SKILL_B_2_DESCRIPTION	Osnir hất gạc lên, gây {b.heroes.hero_osnir.skill_b.damage_min[2]}-{b.heroes.hero_osnir.skill_b.damage_max[2]} sát thương vật lý lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_osnir.skill_b.stun_duration[2]} giây.
+HERO_OSNIR_SKILL_B_2_TITLE	HÚC GẠC II
+HERO_OSNIR_SKILL_B_3_DESCRIPTION	Osnir hất gạc lên, gây {b.heroes.hero_osnir.skill_b.damage_min[3]}-{b.heroes.hero_osnir.skill_b.damage_max[3]} sát thương vật lý lên kẻ địch gần đó và làm choáng chúng trong {b.heroes.hero_osnir.skill_b.stun_duration[3]} giây.
+HERO_OSNIR_SKILL_B_3_TITLE	HÚC GẠC III
+HERO_OSNIR_SKILL_C_1_DESCRIPTION	Osnir triệu hồi một đàn ba con hươu lao qua con đường đông nhất, mỗi con gây {b.heroes.hero_osnir.stampede.damage[1]} sát thương vật lý diện rộng mỗi đòn với {b.heroes.hero_osnir.stampede.stun_chance}% tỉ lệ làm choáng kẻ địch trong {b.heroes.hero_osnir.stampede.s_stun_duration} giây.
+HERO_OSNIR_SKILL_C_1_TITLE	ĐÀN HƯƠU XUNG KÍCH I
+HERO_OSNIR_SKILL_C_2_DESCRIPTION	Osnir triệu hồi một đàn ba con hươu lao qua con đường đông nhất, mỗi con gây {b.heroes.hero_osnir.stampede.damage[2]} sát thương vật lý diện rộng mỗi đòn với {b.heroes.hero_osnir.stampede.stun_chance}% tỉ lệ làm choáng kẻ địch trong {b.heroes.hero_osnir.stampede.s_stun_duration} giây.
+HERO_OSNIR_SKILL_C_2_TITLE	ĐÀN HƯƠU XUNG KÍCH II
+HERO_OSNIR_SKILL_C_3_DESCRIPTION	Osnir triệu hồi một đàn ba con hươu lao qua con đường đông nhất, mỗi con gây {b.heroes.hero_osnir.stampede.damage[3]} sát thương vật lý diện rộng mỗi đòn với {b.heroes.hero_osnir.stampede.stun_chance}% tỉ lệ làm choáng kẻ địch trong {b.heroes.hero_osnir.stampede.s_stun_duration} giây.
+HERO_OSNIR_SKILL_C_3_TITLE	ĐÀN HƯƠU XUNG KÍCH III
+HERO_OSNIR_TALENT_1_DESCRIPTION	Osnir gây thêm {b.heroes.hero_osnir.talent_1.s_damage_factor}% sát thương lên kẻ địch có nhiều máu hơn mình.
+HERO_OSNIR_TALENT_1_TITLE	THỢ SĂN LÃO LUYỆN
+HERO_OSNIR_TALENT_2_DESCRIPTION	Osnir hồi {b.heroes.hero_osnir.talent_2.heal_ptg}% máu tối đa mỗi lần dùng kỹ năng.
+HERO_OSNIR_TALENT_2_TITLE	THIÊN NHIÊN TÁI SINH
+HERO_OSNIR_ULT_DESCRIPTION	Osnir triệu hồi Hươu Hộ Vệ gây {b.heroes.hero_osnir.ulti.damage} sát thương vật lý diện rộng khi đáp xuống. Nó chặn và chiến đấu với kẻ địch trong {b.heroes.hero_osnir.ulti.duration} giây, mỗi đòn diện rộng gây {b.heroes.hero_osnir.ulti.area_damage} sát thương vật lý.
+HERO_OSNIR_ULT_TITLE	HƯƠU HỘ VỆ
+HERO_OSNIR_ULTI_UNIT_NAME	HƯƠU HỘ VỆ
+HERO_PRINCESS_CLASS	CÔNG CHÚA LINIREA
+HERO_PRINCESS_DESC	Em gái của Hoàng tử Denas thoạt nhìn có vẻ vô hại, cho đến khi cô phô diễn võ nghệ. Lúc đó đến lượt bọn cướp chuẩn bị ăn một trận đòn hoàng gia.
+HERO_PRINCESS_NAME	DALIA
+HERO_PRINCESS_SKILL_A_1_DESCRIPTION	Tung ba cú đấm liên hoàn tàn khốc, gây {b.heroes.hero_princess.skill_a.s_damage_min}-{b.heroes.hero_princess.skill_a.s_damage_max} sát thương phép lên kẻ địch.
+HERO_PRINCESS_SKILL_A_1_TITLE	NẮM ĐẤM VƯƠNG GIẢ I
+HERO_PRINCESS_SKILL_A_2_DESCRIPTION	Tung ba cú đấm liên hoàn tàn khốc, gây {b.heroes.hero_princess.upgrades.upg_sa1.s_damage_min}-{b.heroes.hero_princess.upgrades.upg_sa1.s_damage_max} sát thương phép lên kẻ địch.
+HERO_PRINCESS_SKILL_A_2_TITLE	NẮM ĐẤM VƯƠNG GIẢ II
+HERO_PRINCESS_SKILL_A_3_DESCRIPTION	Tung ba cú đấm liên hoàn tàn khốc, gây {b.heroes.hero_princess.upgrades.upg_sa2.s_damage_min}-{b.heroes.hero_princess.upgrades.upg_sa2.s_damage_max} sát thương phép lên kẻ địch.
+HERO_PRINCESS_SKILL_A_3_TITLE	NẮM ĐẤM VƯƠNG GIẢ III
+HERO_PRINCESS_SKILL_B_1_DESCRIPTION	Ném {b.heroes.hero_princess.skill_b.s_projectile_qty} vật thể từ túi về phía kẻ địch, mỗi vật gây {b.heroes.hero_princess.skill_b.damage_min}-{b.heroes.hero_princess.skill_b.damage_max} sát thương vật lý.
+HERO_PRINCESS_SKILL_B_1_TITLE	VÍ CĂNG PHỒNG I
+HERO_PRINCESS_SKILL_B_2_DESCRIPTION	Ném {b.heroes.hero_princess.skill_b.s_projectile_qty} vật thể từ túi về phía kẻ địch, mỗi vật gây {b.heroes.hero_princess.upgrades.upg_sb1.damage_min}-{b.heroes.hero_princess.upgrades.upg_sb1.damage_max} sát thương vật lý.
+HERO_PRINCESS_SKILL_B_2_TITLE	VÍ CĂNG PHỒNG II
+HERO_PRINCESS_SKILL_B_3_DESCRIPTION	Ném {b.heroes.hero_princess.skill_b.s_projectile_qty} vật thể từ túi về phía kẻ địch, mỗi vật gây {b.heroes.hero_princess.upgrades.upg_sb2.damage_min}-{b.heroes.hero_princess.upgrades.upg_sb2.damage_max} sát thương vật lý.
+HERO_PRINCESS_SKILL_B_3_TITLE	VÍ CĂNG PHỒNG III
+HERO_PRINCESS_SKILL_C_1_DESCRIPTION	Nhảy lên và đập xuống đất, tạo ra {b.heroes.hero_princess.skill_c.wave_count} sóng xung kích, mỗi sóng gây {b.heroes.hero_princess.skill_c.damage_min}-{b.heroes.hero_princess.skill_c.damage_max} sát thương nổ.
+HERO_PRINCESS_SKILL_C_1_TITLE	KIM CƯƠNG GIÁNG I
+HERO_PRINCESS_SKILL_C_2_DESCRIPTION	Nhảy lên và đập xuống đất, tạo ra {b.heroes.hero_princess.upgrades.upg_sc1.wave_count} sóng xung kích, mỗi sóng gây {b.heroes.hero_princess.upgrades.upg_sc1.damage_min}-{b.heroes.hero_princess.upgrades.upg_sc1.damage_max} sát thương nổ.
+HERO_PRINCESS_SKILL_C_2_TITLE	KIM CƯƠNG GIÁNG II
+HERO_PRINCESS_SKILL_C_3_DESCRIPTION	Nhảy lên và đập xuống đất, tạo ra {b.heroes.hero_princess.upgrades.upg_sc2.wave_count} sóng xung kích, mỗi sóng gây {b.heroes.hero_princess.upgrades.upg_sc2.damage_min}-{b.heroes.hero_princess.upgrades.upg_sc2.damage_max} sát thương nổ.
+HERO_PRINCESS_SKILL_C_3_TITLE	KIM CƯƠNG GIÁNG III
+HERO_PRINCESS_TALENT_1_DESCRIPTION	Nhận {b.heroes.hero_princess.talent_1.s_dodge_chance}% tỉ lệ né tránh trong {b.heroes.hero_princess.talent_1.duration} giây sau khi dùng bất kỳ kỹ năng nào trong lúc đang chặn kẻ địch.
+HERO_PRINCESS_TALENT_1_TITLE	PHÒNG THỦ NHANH NHẸN
+HERO_PRINCESS_TALENT_2_DESCRIPTION	Đòn phản công sau khi né của Dalia gây thêm {b.heroes.hero_princess.talent_2.s_damage_factor}% sát thương lên kẻ địch.
+HERO_PRINCESS_TALENT_2_TITLE	CHÍNH XÁC VƯƠNG GIẢ
+HERO_PRINCESS_ULT_DESCRIPTION	Dalia chém một kẻ địch {b.heroes.hero_princess.ultimate.s_number_of_hits} lần bằng thanh kiếm khổng lồ, mỗi đòn gây {b.heroes.hero_princess.ultimate.damage_min}-{b.heroes.hero_princess.ultimate.damage_max} sát thương vật lý diện rộng trước khi đánh bay mục tiêu.
+HERO_PRINCESS_ULT_TITLE	NHÁT CHÉM ĐĂNG QUANG
+HERO_RHODES_CLASS	THÀNH LŨY ĐẤT
+HERO_RHODES_DESC	Vốn chỉ là một nguyên tố đơn giản, Rhodes có được ý chí riêng nhờ các Pháp Sư Mây Bão đặt một viên Ngọc Mặt Trời vào ngực nó trong một thí nghiệm phép thuật, ban cho nó sức mạnh bảo hộ.
+HERO_RHODES_NAME	RHODES
+HERO_RHODES_SKILL_A_1_DESCRIPTION	Bắn một tia sáng từ viên đá, gây {b.heroes.hero_rhodes.skill_a.damage_min}-{b.heroes.hero_rhodes.skill_a.damage_max} sát thương chuẩn lên một kẻ địch.
+HERO_RHODES_SKILL_A_1_TITLE	TIA NẮNG I
+HERO_RHODES_SKILL_A_2_DESCRIPTION	Bắn một tia sáng từ viên đá, gây {b.heroes.hero_rhodes.upgrades.upg_sa1.damage_min}-{b.heroes.hero_rhodes.upgrades.upg_sa1.damage_max} sát thương chuẩn lên một kẻ địch. Thời gian hồi giảm còn {b.heroes.hero_rhodes.upgrades.upg_sa1.cooldown} giây.
+HERO_RHODES_SKILL_A_2_TITLE	TIA NẮNG II
+HERO_RHODES_SKILL_A_3_DESCRIPTION	Bắn một tia sáng từ viên đá, gây {b.heroes.hero_rhodes.upgrades.upg_sa2.damage_min}-{b.heroes.hero_rhodes.upgrades.upg_sa2.damage_max} sát thương chuẩn lên một kẻ địch. Thời gian hồi giảm còn {b.heroes.hero_rhodes.upgrades.upg_sa2.cooldown} giây.
+HERO_RHODES_SKILL_A_3_TITLE	TIA NẮNG III
+HERO_RHODES_SKILL_B_1_DESCRIPTION	Rhodes hồi {b.heroes.hero_rhodes.skill_b.hp_heal_ptg}% tổng máu và tăng {b.heroes.hero_rhodes.skill_b.armor_inc}% giáp của bản thân trong {b.heroes.hero_rhodes.skill_b.duration} giây.
+HERO_RHODES_SKILL_B_1_TITLE	VỎ ĐÁ CỨNG I
+HERO_RHODES_SKILL_B_2_DESCRIPTION	Rhodes hồi {b.heroes.hero_rhodes.upgrades.upg_sb1.hp_heal_ptg}% tổng máu và tăng {b.heroes.hero_rhodes.upgrades.upg_sb1.armor_inc}% giáp của bản thân trong {b.heroes.hero_rhodes.skill_b.duration} giây.
+HERO_RHODES_SKILL_B_2_TITLE	VỎ ĐÁ CỨNG II
+HERO_RHODES_SKILL_B_3_DESCRIPTION	Rhodes hồi {b.heroes.hero_rhodes.upgrades.upg_sb2.hp_heal_ptg}% tổng máu và tăng {b.heroes.hero_rhodes.upgrades.upg_sb2.armor_inc}% giáp của bản thân trong {b.heroes.hero_rhodes.skill_b.duration} giây.
+HERO_RHODES_SKILL_B_3_TITLE	VỎ ĐÁ CỨNG III
+HERO_RHODES_SKILL_C_1_DESCRIPTION	Biến cơ thể thành con quay, giẫm nát kẻ địch, gây {b.heroes.hero_rhodes.skill_c.aura.s_damage_min}-{b.heroes.hero_rhodes.skill_c.aura.s_damage_max} sát thương vật lý và giảm {b.heroes.hero_rhodes.skill_c.slow.s_factor}% tốc độ của chúng trong {b.heroes.hero_rhodes.skill_c.slow.duration} giây.
+HERO_RHODES_SKILL_C_1_TITLE	CON QUAY XOẮN I
+HERO_RHODES_SKILL_C_2_DESCRIPTION	Biến cơ thể thành con quay, giẫm nát kẻ địch, gây {b.heroes.hero_rhodes.skill_c.aura.s_damage_min}-{b.heroes.hero_rhodes.skill_c.aura.s_damage_max} sát thương vật lý và giảm {b.heroes.hero_rhodes.upgrades.upg_sc1.s_slow_factor}% tốc độ của chúng trong {b.heroes.hero_rhodes.skill_c.slow.duration} giây.
+HERO_RHODES_SKILL_C_2_TITLE	CON QUAY XOẮN II
+HERO_RHODES_SKILL_C_3_DESCRIPTION	Biến cơ thể thành con quay, giẫm nát kẻ địch, gây {b.heroes.hero_rhodes.upgrades.upg_sc2.s_damage_min}-{b.heroes.hero_rhodes.upgrades.upg_sc2.s_damage_max} sát thương vật lý và giảm {b.heroes.hero_rhodes.upgrades.upg_sc1.s_slow_factor}% tốc độ của chúng trong {b.heroes.hero_rhodes.skill_c.slow.duration} giây.
+HERO_RHODES_SKILL_C_3_TITLE	CON QUAY XOẮN III
+HERO_RHODES_TALENT_1_DESCRIPTION	Rhodes được tăng {b.heroes.hero_rhodes.talent_1.armor_inc}% giáp khi máu trên {b.heroes.hero_rhodes.talent_1.hp_threshold}% tổng máu.
+HERO_RHODES_TALENT_1_TITLE	BẤT KHẢ XÂM PHẠM
+HERO_RHODES_TALENT_2_DESCRIPTION	Rhodes không bị ảnh hưởng bởi choáng và làm chậm.
+HERO_RHODES_TALENT_2_TITLE	KHÔNG THỂ CẢN PHÁ
+HERO_RHODES_ULT_DESCRIPTION	Giải phóng một tia sáng mạnh mẽ tiến dọc đường đi, gây {b.heroes.hero_rhodes.ultimate.s_total_min_damage}-{b.heroes.hero_rhodes.ultimate.s_total_max_damage} sát thương chuẩn mỗi giây lên mỗi kẻ địch trúng đòn.
+HERO_RHODES_ULT_TITLE	BÃO MẶT TRỜI
+HERO_ROOM_EQUIPPED_HEROES	Anh hùng đã trang bị
+HERO_ROOM_TUTORIAL_DESCRIPTION_STEP_1	Duyệt qua danh sách anh hùng.
+HERO_ROOM_TUTORIAL_DESCRIPTION_STEP_2	Trang bị những anh hùng bạn muốn dùng trên chiến trường.
+HERO_ROOM_TUTORIAL_DESCRIPTION_STEP_3	Mua nâng cấp và kỹ năng cho anh hùng.
+HERO_ROOM_TUTORIAL_DESCRIPTION_STEP_4	Lên cấp anh hùng trong chiến đấu để nhận điểm nâng cấp và mở khóa kỹ năng mới.
+HERO_ROOM_TUTORIAL_DESCRIPTION_STEP_5	Dùng điểm nâng cấp để mua kỹ năng mới cho anh hùng.
+HERO_ROOM_TUTORIAL_TITLE_STEP_4	ĐIỂM NÂNG CẤP
+HERO_STAGE_05_ALLERIA_NAME	ALLERIA
+HERO_STAGE_15_LORD_BLACKBURN_NAME	LÃNH CHÚA BLACKBURN
+HERO_STAGE_18_DENAS_NAME	HOÀNG TỬ DENAS
+HERO_STAGE_22_ALLERIA_NAME	THUYỀN TRƯỞNG ALLERIA
+HERO_ZEFIRA_CLASS	CHIẾN PHÁP SƯ
+HERO_ZEFIRA_DESC	Nữ pháp sư Zefira sử dụng phép thuật tự nhiên như hơi thở. Khao khát thử thách, cô rời học viện để tham gia sứ mệnh của Gerald.
+HERO_ZEFIRA_NAME	ZEFIRA
+HERO_ZEFIRA_SKILL_A_1_DESCRIPTION	Đập kẻ địch bằng một chiếc búa năng lượng khổng lồ gây {b.heroes.hero_zefira.skill_a.damage_min}-{b.heroes.hero_zefira.skill_a.damage_max} sát thương phép diện rộng và làm choáng mục tiêu trong {b.heroes.hero_zefira.skill_a.stun_duration} giây.
+HERO_ZEFIRA_SKILL_A_1_TITLE	BÚA CHÓI LÓA I
+HERO_ZEFIRA_SKILL_A_2_DESCRIPTION	Đập kẻ địch bằng một chiếc búa năng lượng khổng lồ gây {b.heroes.hero_zefira.upgrades.upg_sa1.min_damage}-{b.heroes.hero_zefira.upgrades.upg_sa1.max_damage} sát thương phép diện rộng và làm choáng mục tiêu trong {b.heroes.hero_zefira.skill_a.stun_duration} giây.
+HERO_ZEFIRA_SKILL_A_2_TITLE	BÚA CHÓI LÓA II
+HERO_ZEFIRA_SKILL_A_3_DESCRIPTION	Đập kẻ địch bằng một chiếc búa năng lượng khổng lồ gây {b.heroes.hero_zefira.upgrades.upg_sa2.min_damage}-{b.heroes.hero_zefira.upgrades.upg_sa2.max_damage} sát thương phép diện rộng và làm choáng mục tiêu trong {b.heroes.hero_zefira.skill_a.stun_duration} giây.
+HERO_ZEFIRA_SKILL_A_3_TITLE	BÚA CHÓI LÓA III
+HERO_ZEFIRA_SKILL_B_1_DESCRIPTION	Triệu hồi những thanh kiếm năng lượng xoay tròn giúp tăng {b.heroes.hero_zefira.skill_b.s_resistance_inc}% kháng tính và gây {b.heroes.hero_zefira.skill_b.s_damage_total_lvl1} sát thương phép lên kẻ địch trong {b.heroes.hero_zefira.skill_b.duration} giây.
+HERO_ZEFIRA_SKILL_B_1_TITLE	KIẾM HỘ THÂN I
+HERO_ZEFIRA_SKILL_B_2_DESCRIPTION	Triệu hồi những thanh kiếm năng lượng xoay tròn giúp tăng {b.heroes.hero_zefira.skill_b.s_resistance_inc}% kháng tính và gây {b.heroes.hero_zefira.skill_b.s_damage_total_lvl1} sát thương phép lên kẻ địch trong {b.heroes.hero_zefira.skill_b.duration} giây, đồng thời làm chậm chúng {b.heroes.hero_zefira.upgrades.upg_sb1.s_slow_factor}%.
+HERO_ZEFIRA_SKILL_B_2_TITLE	KIẾM HỘ THÂN II
+HERO_ZEFIRA_SKILL_B_3_DESCRIPTION	Triệu hồi những thanh kiếm năng lượng xoay tròn giúp tăng {b.heroes.hero_zefira.skill_b.s_resistance_inc}% kháng tính và gây {b.heroes.hero_zefira.skill_b.s_damage_total_lvl2} sát thương phép lên kẻ địch trong {b.heroes.hero_zefira.upgrades.upg_sb2.duration} giây, đồng thời làm chậm chúng {b.heroes.hero_zefira.upgrades.upg_sb1.s_slow_factor}%.
+HERO_ZEFIRA_SKILL_B_3_TITLE	KIẾM HỘ THÂN III
+HERO_ZEFIRA_SKILL_C_1_DESCRIPTION	Khi di chuyển quãng đường xa, Zefira dịch chuyển tức thời đến đích, nhận thêm {b.heroes.hero_zefira.skill_c.s_damage_factor}% sát thương trong {b.heroes.hero_zefira.skill_c.duration} giây.
+HERO_ZEFIRA_SKILL_C_1_TITLE	CHỚP TINH TÚ I
+HERO_ZEFIRA_SKILL_C_2_DESCRIPTION	Khi di chuyển quãng đường xa, Zefira dịch chuyển tức thời đến đích, nhận thêm {b.heroes.hero_zefira.skill_c.s_damage_factor}% sát thương trong {b.heroes.hero_zefira.upgrades.upg_sc1.duration} giây.
+HERO_ZEFIRA_SKILL_C_2_TITLE	CHỚP TINH TÚ II
+HERO_ZEFIRA_SKILL_C_3_DESCRIPTION	Khi di chuyển quãng đường xa, Zefira dịch chuyển tức thời đến đích, nhận thêm {b.heroes.hero_zefira.upgrades.upg_sc2.s_dmg_factor}% sát thương trong {b.heroes.hero_zefira.upgrades.upg_sc1.duration} giây.
+HERO_ZEFIRA_SKILL_C_3_TITLE	CHỚP TINH TÚ III
+HERO_ZEFIRA_TALENT_1_DESCRIPTION	Zefira giảm {b.heroes.hero_zefira.talent_1.s_resistance_red}% kháng tính của kẻ địch gần đó.
+HERO_ZEFIRA_TALENT_1_TITLE	HÀO QUANG SUY YẾU
+HERO_ZEFIRA_TALENT_2_DESCRIPTION	Zefira có {b.heroes.hero_zefira.talent_2.crit_chance}% tỉ lệ gây sát thương chí mạng bằng đòn đánh thường.
+HERO_ZEFIRA_TALENT_2_TITLE	THÔNG THẠO PHÉP THUẬT
+HERO_ZEFIRA_ULT_DESCRIPTION	Từ vị trí của mình, phóng mưa giáo năng lượng xuống một đoạn đường, gây tổng cộng {b.heroes.hero_zefira.ultimate.s_total_damage} sát thương phép.
+HERO_ZEFIRA_ULT_TITLE	GIÁO HƯ KHÔNG
+HOURS_ABBREVIATION	g
+INGAME_BALLOON_CLICK_BUILD	Nhấp để xây tháp
+INGAME_BALLOON_CLICK_WAVE	Nhấp để bắt đầu đợt tiếp theo
+INGAME_BALLOON_GOAL	Đừng để kẻ địch vượt qua điểm này
+INGAME_BALLOON_GOLD	Tiêu diệt kẻ địch để kiếm vàng
+INGAME_BALLOON_NEW_HERO	ANH HÙNG MỚI!
+INGAME_BALLOON_NEW_POWER	PHÉP MỚI!
+INGAME_BALLOON_TAP_HERE	Chạm vào đường đi
+INGAME_BALLOON_TAP_TO_CALL	CHẠM ĐỂ GỌI SỚM
+INGAME_BALLOON_TAP_TWICE_BUILD	Nhấp để xây tháp
+INGAME_BALLOON_TAP_TWICE_WAVE	Nhấp để gọi đợt quân
+INGAME_BALLOON_TUTORIAL_WARNING	Chuẩn bị đi! Chúng đến rồi!
+INGAME_TUTORIAL_OK	OK!
+ITEM_BOMB_BOTTOM_DESC	Kiểu như kẻ hủy diệt thế giới vậy.
+ITEM_BOMB_BOTTOM_INFO	Gây sát thương lớn lên mọi kẻ địch trên màn hình.
+ITEM_BOMB_DESCRIPTION	Ông trùm của các loại bom! Quét sạch mọi kẻ địch trên màn hình chỉ với một quả. Cứ chỉ chỗ cần thả!
+ITEM_BOMB_NAME	GÃ BÉO
+ITEM_GOLD_BOTTOM_DESC	Bằng chứng rằng tiền mua được hạnh phúc.
+ITEM_GOLD_BOTTOM_INFO	Triệu hồi một túi vàng cho ngay {b.items.gold.gold} vàng.
+ITEM_GOLD_DESCRIPTION	Đừng phó mặc cho may rủi, mang thêm vàng ra chiến trường!\n\nMỗi túi trị giá 500 đồng vàng.
+ITEM_GOLD_NAME	TÚI VÀNG
+ITEM_HEARTS_BOTTOM_DESC	Nếu thấy chán nản, đây chính là liều thuốc.
+ITEM_HEARTS_BOTTOM_INFO	Hồi {b.items.hearts.lives} mạng cho người chơi.
+ITEM_HEARTS_DESCRIPTION	Những trái tim ma thuật bị nhốt trong bình.\n\nĐập vỡ khi khẩn cấp để nhận thêm 5 mạng.
+ITEM_HEARTS_NAME	HỘP TIM
+ITEMS_TITLE	Vật phẩm
+JOYSTICK_CONFIG_AXIS_DEAD_ZONE	Vùng chết cần analog
+JOYSTICK_CONFIG_AXIS_DEAD_ZONE_XBOX	Vùng chết cần analog
+JOYSTICK_CONFIG_FIRST_REPEAT_DELAY	Độ trễ lặp đầu tiên
+JOYSTICK_CONFIG_POINTER_ACCEL	Gia tốc con trỏ
+JOYSTICK_CONFIG_POINTER_MAX_ACCEL	Gia tốc con trỏ tối đa
+JOYSTICK_CONFIG_POINTER_SENS	Độ nhạy con trỏ
+JOYSTICK_CONFIG_POINTER_SPEED	Tốc độ con trỏ
+JOYSTICK_CONFIG_REPEAT_DELAY	Độ trễ lặp
+JOYSTICK_CONFIG_SWAP_ABXY	Đổi A/B và X/Y
+JOYSTICK_HELP_INGAME_A	Chọn
+JOYSTICK_HELP_INGAME_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_INGAME_AXIS_LEFT_BUTTON	Bật/tắt con trỏ
+JOYSTICK_HELP_INGAME_B	Hủy/Quay lại
+JOYSTICK_HELP_INGAME_BACK	Hiện thẻ thông tin
+JOYSTICK_HELP_INGAME_DPAD_DOWN	Di chuyển đơn vị triệu hồi
+JOYSTICK_HELP_INGAME_DPAD_LEFT	Phép 2
+JOYSTICK_HELP_INGAME_DPAD_RIGHT	Phép 3
+JOYSTICK_HELP_INGAME_DPAD_UP	Phép 1
+JOYSTICK_HELP_INGAME_ESCAPE	Hủy/Quay lại
+JOYSTICK_HELP_INGAME_LB	Anh hùng chính
+JOYSTICK_HELP_INGAME_MOVE_HEROES	Di chuyển anh hùng
+JOYSTICK_HELP_INGAME_MOVE_REINFORCEMENTS	Di chuyển quân tiếp viện
+JOYSTICK_HELP_INGAME_NX_A	Chọn
+JOYSTICK_HELP_INGAME_NX_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_INGAME_NX_AXIS_LEFT_BUTTON	Bật/tắt con trỏ
+JOYSTICK_HELP_INGAME_NX_B	Hủy/Quay lại
+JOYSTICK_HELP_INGAME_NX_L	Anh hùng chính
+JOYSTICK_HELP_INGAME_NX_MINUS	Hiện thẻ thông tin
+JOYSTICK_HELP_INGAME_NX_PLUS	Tạm dừng/Tiếp tục
+JOYSTICK_HELP_INGAME_NX_R	Anh hùng phụ
+JOYSTICK_HELP_INGAME_NX_X	Gọi đợt quân
+JOYSTICK_HELP_INGAME_NX_Y	Thông tin đợt
+JOYSTICK_HELP_INGAME_POWERS	Sức mạnh
+JOYSTICK_HELP_INGAME_RB	Anh hùng phụ
+JOYSTICK_HELP_INGAME_SPELLS	Phép thuật
+JOYSTICK_HELP_INGAME_START	Tạm dừng/Tiếp tục
+JOYSTICK_HELP_INGAME_X	Gọi đợt quân
+JOYSTICK_HELP_INGAME_Y	Thông tin đợt
+JOYSTICK_HELP_MAP_A	Chọn
+JOYSTICK_HELP_MAP_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_MAP_B	Hủy/Quay lại
+JOYSTICK_HELP_MAP_BACK	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_MAP_LB	Màn/trang trước

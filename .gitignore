@@ -1,0 +1,15 @@
+# Dữ liệu gốc của game (bản quyền Ironhide), tạo lại bằng tools\extract.ps1
+/extracted/
+/en.tsv
+/translate/en/
+
+# Sản phẩm build
+/installer/bin/
+/output/
+/dist/
+
+# Nháp, báo cáo
+/work/
+
+# Cấu hình riêng của từng máy
+/.claude/settings.local.json

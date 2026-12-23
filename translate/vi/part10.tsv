@@ -1,0 +1,264 @@
+TOWER_SNIPER_CHANGE_MODE_HP_DESCRIPTION	Chuyển mục tiêu sang kẻ địch có tổng máu cao nhất.
+TOWER_SNIPER_CHANGE_MODE_HP_NAME	Mục tiêu: Máu cao nhất
+TOWER_SNIPER_CHANGE_MODE_HP_NOTE	Định đi đâu đấy, anh to con?
+TOWER_SNIPER_DESC	Bất kể khoảng cách, những thiện xạ này loại bỏ mọi mối đe dọa từ vị trí trên cao bằng sự kiên nhẫn và vũ khí tối tân.
+TOWER_SNIPER_NAME	THÁP CANH GÁC
+TOWER_SORCERER_DESCRIPTION	Phù thủy điều khiển những sức mạnh gần với bóng tối, dệt phép tạm thời giảm giáp kẻ địch và gây sát thương.
+TOWER_SORCERER_ELEMENTAL_DESCRIPTION	Triệu hồi một nguyên tố đá, hiện thân vững chãi của sức mạnh đất đai. Nó sẽ chiến đấu với kẻ nào dám đến gần chủ nhân.
+TOWER_SORCERER_ELEMENTAL_DESCRIPTION_1	Triệu hồi một nguyên tố đất, hiện thân vững chãi của sức mạnh đất đai, để chặn và tấn công kẻ địch.
+TOWER_SORCERER_ELEMENTAL_DESCRIPTION_2	Nguyên tố được tăng máu, giáp và sát thương.
+TOWER_SORCERER_ELEMENTAL_DESCRIPTION_3	Nguyên tố được tăng thêm máu, giáp và sát thương.
+TOWER_SORCERER_ELEMENTAL_NAME	TRIỆU HỒI NGUYÊN TỐ
+TOWER_SORCERER_ELEMENTAL_NAME_1	TRIỆU HỒI NGUYÊN TỐ
+TOWER_SORCERER_ELEMENTAL_NAME_2	TRIỆU HỒI NGUYÊN TỐ II
+TOWER_SORCERER_ELEMENTAL_NAME_3	TRIỆU HỒI NGUYÊN TỐ III
+TOWER_SORCERER_ELEMENTAL_NOTE	Đá là vĩnh cửu.
+TOWER_SORCERER_NAME	PHÙ THỦY
+TOWER_SORCERER_POLIMORPH_DESCRIPTION	Biến kẻ địch thành cừu vô hại. Cừu không có giáp, không có kỹ năng và không thể bị chặn.
+TOWER_SORCERER_POLIMORPH_DESCRIPTION_1	Biến kẻ địch thành cừu vô hại. Cừu rất yếu nhưng không thể bị chặn.
+TOWER_SORCERER_POLIMORPH_DESCRIPTION_2	Giảm thời gian hồi phép từ {b.kr1_mode.towers.sorcerer.polymorph.cooldown_base} xuống {b.kr1_mode.towers.sorcerer.polymorph.s1_cooldown_base} giây.
+TOWER_SORCERER_POLIMORPH_DESCRIPTION_3	Giảm thời gian hồi phép từ {b.kr1_mode.towers.sorcerer.polymorph.s1_cooldown_base} xuống {b.kr1_mode.towers.sorcerer.polymorph.s2_cooldown_base} giây.
+TOWER_SORCERER_POLIMORPH_NAME	BIẾN HÌNH
+TOWER_SORCERER_POLIMORPH_NAME_1	BIẾN HÌNH
+TOWER_SORCERER_POLIMORPH_NAME_2	BIẾN HÌNH II
+TOWER_SORCERER_POLIMORPH_NAME_3	BIẾN HÌNH III
+TOWER_SORCERER_POLIMORPH_NOTE	Beeeeee!
+TOWER_STAGE_04_CRANE_BUY_DESC	Dùng cần cẩu để đánh lui kẻ địch.
+TOWER_STAGE_04_CRANE_BUY_NAME	THUÊ THỢ CẦN CẨU
+TOWER_STAGE_04_CRANE_NAME	CẦN CẨU NGƯỜI LÙN
+TOWER_STAGE_07_BARN_BUY_DESC	Thuê một bộ binh để chiến đấu với kẻ địch.
+TOWER_STAGE_07_BARN_BUY_NAME	THUÊ BỘ BINH
+TOWER_STAGE_07_BARN_DESCRIPTION	Lều lính tiêu chuẩn của Linirea.
+TOWER_STAGE_07_BARN_NAME	LỀU BỘ BINH
+TOWER_STAGE_08_CATAPULT_BUY_DESC	Dùng máy bắn đá để ném đá vào kẻ địch.
+TOWER_STAGE_08_CATAPULT_BUY_NAME	NÉM ĐÁ
+TOWER_STAGE_08_CATAPULT_NAME	MÁY BẮN ĐÁ ACAROTH
+TOWER_STAGE_11_2_DESCRIPTION	Dưới bóng tối, đây là tuyến phòng thủ duy nhất ta dựng được để chống lại kẻ địch. Ta sẽ làm được.
+TOWER_STAGE_11_3_DESCRIPTION	Dưới bóng tối, đây là tuyến phòng thủ duy nhất ta dựng được để chống lại kẻ địch. Ta sẽ làm được.
+TOWER_STAGE_11_CAMP_2_NAME	DOANH TRẠI LINIREA II
+TOWER_STAGE_11_CAMP_3_ATTACK_DESCRIPTION	Phá hủy ổ trứng.
+TOWER_STAGE_11_CAMP_3_ATTACK_NAME	Tấn công Ổ Trứng
+TOWER_STAGE_11_CAMP_3_NAME	DOANH TRẠI LINIREA III
+TOWER_STAGE_11_CAMP_LVL1_DESCRIPTION	Phòng thủ thô sơ và tầm nhìn hạn chế.
+TOWER_STAGE_11_CAMP_LVL1_NAME	DOANH TRẠI LINIREA I
+TOWER_STAGE_11_CAMP_LVL2_DESCRIPTION	Trang bị tốt hơn và tầm nhìn rộng hơn.
+TOWER_STAGE_11_CAMP_LVL2_NAME	DOANH TRẠI LINIREA II
+TOWER_STAGE_11_CAMP_LVL3_ATTACK_DESCRIPTION	Phá hủy trứng nhện bằng tên lửa.
+TOWER_STAGE_11_CAMP_LVL3_ATTACK_NAME	LOẠT TÊN LỬA
+TOWER_STAGE_11_CAMP_LVL3_DESCRIPTION	Vũ trang đầy đủ với tầm nhìn toàn chiến trường.
+TOWER_STAGE_11_CAMP_LVL3_NAME	DOANH TRẠI LINIREA III
+TOWER_STAGE_11_SPIDER_EGGS_NEST_DESCRIPTION	Sinh ra nhện.
+TOWER_STAGE_11_SPIDER_EGGS_NEST_NAME	Ổ Trứng Nhện
+TOWER_STAGE_13_BROKEN_SUNRAY_OBELISK_DESCRIPTION	Công trình nhỏ giúp chuyển hướng ánh mặt trời.
+TOWER_STAGE_13_BROKEN_SUNRAY_OBELISK_NAME	TRỤ ĐÁ NẮNG
+TOWER_STAGE_13_SUNRAY_OBELISK_DESCRIPTION	Công trình nhỏ giúp chuyển hướng ánh mặt trời.
+TOWER_STAGE_13_SUNRAY_OBELISK_NAME	TRỤ ĐÁ NẮNG
+TOWER_STAGE_13_SUNRAY_OBELISK_UPGRADE_DESCRIPTION	Xây trụ đá để chuyển hướng ánh mặt trời.
+TOWER_STAGE_13_SUNRAY_OBELISK_UPGRADE_NAME	XÂY TRỤ ĐÁ
+TOWER_STAGE_13_SUNRAY_TOWER_DESCRIPTION	Một ngọn tháp cao hội tụ năng lượng mặt trời.
+TOWER_STAGE_13_SUNRAY_TOWER_NAME	THÁP TIA NẮNG
+TOWER_STAGE_14_ARMORY_NAME	KHO VŨ KHÍ
+TOWER_STAGE_14_ARMORY_SKILL_A_DESCRIPTION	Thăng cấp các đơn vị của kho vũ khí, tăng máu lên {b.specials.towers.stage_14_armory.soldier.hp[2]} và sát thương lên {b.specials.towers.stage_14_armory.soldier.basic_attack.damage_min[2]}-{b.specials.towers.stage_14_armory.soldier.basic_attack.damage_max[2]}.
+TOWER_STAGE_14_ARMORY_SKILL_A_NAME	HUẤN LUYỆN NÂNG CAO
+TOWER_STAGE_14_ARMORY_SKILL_A_NOTE	Từ số không thành anh hùng.
+TOWER_STAGE_14_ARMORY_SKILL_B_1_DESCRIPTION	Giảm thời gian hồi sinh của đơn vị xuống {b.specials.towers.stage_14_armory.skill_b.respawn_times[1]} giây.
+TOWER_STAGE_14_ARMORY_SKILL_B_2_DESCRIPTION	Giảm thời gian hồi sinh của đơn vị xuống {b.specials.towers.stage_14_armory.skill_b.respawn_times[2]} giây.
+TOWER_STAGE_14_ARMORY_SKILL_B_3_DESCRIPTION	Giảm thời gian hồi sinh của đơn vị xuống {b.specials.towers.stage_14_armory.skill_b.respawn_times[3]} giây.
+TOWER_STAGE_14_ARMORY_SKILL_B_NAME	TÌNH NGUYỆN VIÊN DŨNG CẢM
+TOWER_STAGE_14_ARMORY_SKILL_B_NOTE	Băng bó xong, sẵn sàng xuất trận.
+TOWER_STAGE_14_BLACKSMITH_DESCRIPTION	Tăng sát thương và giáp của các đơn vị gần đó.
+TOWER_STAGE_14_BLACKSMITH_NAME	THỢ RÈN
+TOWER_STAGE_14_BLACKSMITH_SKILL_A_1_DESCRIPTION	Cho các đơn vị gần đó thêm {b.specials.towers.stage_14_blacksmith.skill_a.aura.armor_factor[1]}% giáp và {b.specials.towers.stage_14_blacksmith.skill_a.aura.s_dmg_factor[1]}% sát thương.
+TOWER_STAGE_14_BLACKSMITH_SKILL_A_2_DESCRIPTION	Cho các đơn vị gần đó thêm {b.specials.towers.stage_14_blacksmith.skill_a.aura.armor_factor[2]}% giáp và {b.specials.towers.stage_14_blacksmith.skill_a.aura.s_dmg_factor[2]}% sát thương.
+TOWER_STAGE_14_BLACKSMITH_SKILL_A_3_DESCRIPTION	Cho các đơn vị gần đó thêm {b.specials.towers.stage_14_blacksmith.skill_a.aura.armor_factor[3]}% giáp và {b.specials.towers.stage_14_blacksmith.skill_a.aura.s_dmg_factor[3]}% sát thương.
+TOWER_STAGE_14_BLACKSMITH_SKILL_A_NAME	TINH THÔNG RÈN ĐÚC
+TOWER_STAGE_14_BLACKSMITH_SKILL_A_NOTE	Khoác lên mình kim loại nặng.
+TOWER_STAGE_14_BROKEN_ARMORY_DESCRIPTION	Sinh ra dân quân của làng.
+TOWER_STAGE_14_BROKEN_ARMORY_NAME	KHO VŨ KHÍ ĐỔ NÁT
+TOWER_STAGE_14_BROKEN_ARMORY_UPGRADE_DESCRIPTION	Sửa kho vũ khí để sinh ra dân quân của làng.
+TOWER_STAGE_14_BROKEN_ARMORY_UPGRADE_NAME	SỬA KHO VŨ KHÍ
+TOWER_STAGE_14_TAVERN_DESCRIPTION	Hồi máu cho các đơn vị gần đó và giảm thời gian hồi sinh.
+TOWER_STAGE_14_TAVERN_NAME	QUÁN RƯỢU
+TOWER_STAGE_17_JOUST_BET_BLUE_DESC	Ngài Cobalton đang ở đỉnh cao phong độ!
+TOWER_STAGE_17_JOUST_BET_BLUE_NAME	CƯỢC XANH
+TOWER_STAGE_17_JOUST_BET_RED_DESC	Ngài Rubien trông khá mạnh đấy!
+TOWER_STAGE_17_JOUST_BET_RED_NAME	CƯỢC ĐỎ
+TOWER_STAGE_17_JOUST_DESCRIPTION	Đặt cược vào hiệp sĩ đỏ hoặc xanh.
+TOWER_STAGE_17_JOUST_NAME	KHÁN ĐÀI ĐẤU THƯƠNG
+TOWER_STAGE_23_DRUID_DESCRIPTION	Ném tảng đá vào kẻ địch và hồi máu cho đồng minh.
+TOWER_STAGE_23_DRUID_NAME	ĐẠI TU SĨ DRUID
+TOWER_STAGE_23_DRUID_SKILL_A_1_DESCRIPTION	Tảng đá gây {b.specials.stage_23.druid.skill_a.damage_min[1]}-{b.specials.stage_23.druid.skill_a.damage_max[1]} sát thương nổ và thời gian hồi chữa trị giảm xuống {b.specials.stage_23.druid.skill_a.s_heal_cooldown[1]} giây.
+TOWER_STAGE_23_DRUID_SKILL_A_2_DESCRIPTION	Tảng đá gây {b.specials.stage_23.druid.skill_a.damage_min[2]}-{b.specials.stage_23.druid.skill_a.damage_max[2]} sát thương nổ và thời gian hồi chữa trị giảm xuống {b.specials.stage_23.druid.skill_a.s_heal_cooldown[2]} giây.
+TOWER_STAGE_23_DRUID_SKILL_A_NAME	TINH THÔNG BÃI ĐÁ
+TOWER_STAGE_23_DRUID_SKILL_A_NOTE	Lăn, lăn, lăn mãi.
+TOWER_STAGE_23_DRUID_SKILL_B_1_DESCRIPTION	Triệu hồi một Gấu Khắc Ấn ra chiến trường. Gấu có {b.specials.stage_23.druid.bear.hp_max} máu và gây {b.specials.stage_23.druid.bear.melee_attack.s_damage_min}-{b.specials.stage_23.druid.bear.melee_attack.s_damage_max} sát thương vật lý mỗi đòn.
+TOWER_STAGE_23_DRUID_SKILL_B_2_DESCRIPTION	Triệu hồi một Gấu Khắc Ấn ra chiến trường. Gấu có {b.specials.stage_23.druid.bear_lvl2.hp_max} máu và gây {b.specials.stage_23.druid.bear_lvl2.melee_attack.s_damage_min}-{b.specials.stage_23.druid.bear_lvl2.melee_attack.s_damage_max} sát thương vật lý mỗi đòn.
+TOWER_STAGE_23_DRUID_SKILL_B_NAME	BẠN CỦA HOANG DÃ
+TOWER_STAGE_23_DRUID_SKILL_B_NOTE	Chuẩn bị ăn đòn đi!
+TOWER_SUNRAY_1_DESCRIPTION	Sức mạnh mặt trời đủ để tiêu diệt mọi kẻ địch. Nhất là quỷ troll.
+TOWER_SUNRAY_1_NAME	BẬC THẦY TIA NẮNG I
+TOWER_SUNRAY_2_DESCRIPTION	Sức mạnh mặt trời đủ để tiêu diệt mọi kẻ địch. Nhất là quỷ troll.
+TOWER_SUNRAY_2_NAME	BẬC THẦY TIA NẮNG II
+TOWER_SUNRAY_3_DESCRIPTION	Sức mạnh mặt trời đủ để tiêu diệt mọi kẻ địch. Nhất là quỷ troll.
+TOWER_SUNRAY_3_NAME	BẬC THẦY TIA NẮNG III
+TOWER_SUNRAY_4_DESCRIPTION	Sức mạnh mặt trời đủ để tiêu diệt mọi kẻ địch. Nhất là quỷ troll.
+TOWER_SUNRAY_4_NAME	BẬC THẦY TIA NẮNG IV
+TOWER_SUNRAY_4_SKILL_A_1_DESCRIPTION	Triệu hồi {b.towers.sunray_master.skill_a.max_soldiers[1]} Nguyên Tố Đất nhỏ để chiến đấu với kẻ địch. Nguyên tố có {b.towers.sunray_master.skill_a.soldier.hp[1]} máu và gây {b.towers.sunray_master.skill_a.soldier.basic_attack.damage_min[1]}-{b.towers.sunray_master.skill_a.soldier.basic_attack.damage_max[1]} sát thương vật lý.
+TOWER_SUNRAY_4_SKILL_A_2_DESCRIPTION	Triệu hồi {b.towers.sunray_master.skill_a.max_soldiers[2]} Nguyên Tố Đất nhỏ để chiến đấu với kẻ địch. Các nguyên tố có {b.towers.sunray_master.skill_a.soldier.hp[2]} máu và gây {b.towers.sunray_master.skill_a.soldier.basic_attack.damage_min[2]}-{b.towers.sunray_master.skill_a.soldier.basic_attack.damage_max[2]} sát thương vật lý.
+TOWER_SUNRAY_4_SKILL_A_3_DESCRIPTION	Triệu hồi {b.towers.sunray_master.skill_a.max_soldiers[3]} Nguyên Tố Đất nhỏ để chiến đấu với kẻ địch. Các nguyên tố có {b.towers.sunray_master.skill_a.soldier.hp[3]} máu và gây {b.towers.sunray_master.skill_a.soldier.basic_attack.damage_min[3]}-{b.towers.sunray_master.skill_a.soldier.basic_attack.damage_max[3]} sát thương vật lý.
+TOWER_SUNRAY_4_SKILL_A_NAME	NGUYÊN TỐ NHỎ
+TOWER_SUNRAY_4_SKILL_A_NOTE	Đây gọi là thuật điều khiển đất.
+TOWER_SUNRAY_4_SKILL_B_1_DESCRIPTION	Sau khi bắn tia, viên ngọc giải phóng một luồng năng lượng gây {b.towers.sunray_master.skill_b.damage_min[1]}-{b.towers.sunray_master.skill_b.damage_max[1]} sát thương phép và làm chậm kẻ địch gần đó {b.towers.sunray_master.skill_b.s_slow_factor[1]}% trong {b.towers.sunray_master.skill_b.slow_duration[1]} giây.
+TOWER_SUNRAY_4_SKILL_B_2_DESCRIPTION	Sau khi bắn tia, viên ngọc giải phóng một luồng năng lượng gây {b.towers.sunray_master.skill_b.damage_min[2]}-{b.towers.sunray_master.skill_b.damage_max[2]} sát thương phép và làm chậm kẻ địch gần đó {b.towers.sunray_master.skill_b.s_slow_factor[2]}% trong {b.towers.sunray_master.skill_b.slow_duration[2]} giây.
+TOWER_SUNRAY_4_SKILL_B_3_DESCRIPTION	Sau khi bắn tia, viên ngọc giải phóng một luồng năng lượng gây {b.towers.sunray_master.skill_b.damage_min[3]}-{b.towers.sunray_master.skill_b.damage_max[3]} sát thương phép và làm chậm kẻ địch gần đó {b.towers.sunray_master.skill_b.s_slow_factor[3]}% trong {b.towers.sunray_master.skill_b.slow_duration[3]} giây.
+TOWER_SUNRAY_4_SKILL_B_NAME	QUÁ TẢI
+TOWER_SUNRAY_4_SKILL_B_NOTE	Không kem dưỡng nào dập được vết bỏng này.
+TOWER_SUNRAY_4_SKILL_C_1_DESCRIPTION	Cứ mỗi đòn thứ 4 của loạt tia bắn nhanh gây thêm {b.towers.sunray_master.skill_c.s_dmg_factor[1]}% sát thương và phá hủy {b.towers.sunray_master.skill_c.armor_red[1]}% giáp của mục tiêu.
+TOWER_SUNRAY_4_SKILL_C_2_DESCRIPTION	Cứ mỗi đòn thứ 4 của loạt tia bắn nhanh gây thêm {b.towers.sunray_master.skill_c.s_dmg_factor[2]}% sát thương và phá hủy {b.towers.sunray_master.skill_c.armor_red[2]}% giáp của mục tiêu.
+TOWER_SUNRAY_4_SKILL_C_3_DESCRIPTION	Cứ mỗi đòn thứ 4 của loạt tia bắn nhanh gây thêm {b.towers.sunray_master.skill_c.s_dmg_factor[3]}% sát thương và phá hủy {b.towers.sunray_master.skill_c.armor_red[3]}% giáp của mục tiêu.
+TOWER_SUNRAY_4_SKILL_C_NAME	BÙNG NỔ NGOẠI LỰC
+TOWER_SUNRAY_4_SKILL_C_NOTE	Khiên và mũ giáp chẳng là gì trước phép thuật thuần túy.
+TOWER_SUNRAY_4_ULT_DESCRIPTION	Trút {b.towers.sunray_master.ultimate.number_of_beams} tia mặt trời xuống khu vực, mỗi tia gây {b.towers.sunray_master.ultimate.damage_min}-{b.towers.sunray_master.ultimate.damage_max} sát thương chuẩn và làm choáng kẻ địch trong {b.towers.sunray_master.ultimate.stun.duration} giây.
+TOWER_SUNRAY_4_ULT_NAME	THẦN QUANG GIÁNG THẾ
+TOWER_SUNRAY_CHANGE_MODE_RAPID_FIRE_DESCRIPTION	Bắn liên tiếp các tia vào một kẻ địch.
+TOWER_SUNRAY_CHANGE_MODE_RAPID_FIRE_NAME	Tấn công dồn dập
+TOWER_SUNRAY_CHANGE_MODE_RAPID_FIRE_NOTE	Phiên bản phép thuật của bắn bừa cầu may.
+TOWER_SUNRAY_CHANGE_MODE_RAY_DESCRIPTION	Bắn một tia gây sát thương diện rộng.
+TOWER_SUNRAY_CHANGE_MODE_RAY_NAME	Tấn công tia nắng
+TOWER_SUNRAY_CHANGE_MODE_RAY_NOTE	Thoa kem lô hội sau đó nhé.
+TOWER_SUNRAY_MASTER_DESC	Cầm những viên Ngọc Mặt Trời thấm đẫm ánh sáng, các Pháp Sư Mây Bão có thể bắn ra những luồng năng lượng ngắn hoặc liên tục vào kẻ thù không hay biết.
+TOWER_SUNRAY_MASTER_EARTH_ELEMENTAL_NAME	Nguyên Tố Đất
+TOWER_SUNRAY_MASTER_NAME	BẬC THẦY TIA NẮNG
+TOWER_TESLA_CHARGED_BOLT_DESCRIPTION	Tia Sét Siêu Nạp sẽ lan sang thêm các mục tiêu khác.
+TOWER_TESLA_CHARGED_BOLT_DESCRIPTION_1	Tia Sét Siêu Nạp sẽ lan sang tối đa {b.kr1_mode.towers.tesla.bolt.s0_jump_base} mục tiêu.
+TOWER_TESLA_CHARGED_BOLT_DESCRIPTION_2	Số mục tiêu tối đa tăng lên {b.kr1_mode.towers.tesla.bolt.s1_jump_base}.
+TOWER_TESLA_CHARGED_BOLT_NAME	TIA SÉT SIÊU NẠP
+TOWER_TESLA_CHARGED_BOLT_NAME_1	TIA SÉT SIÊU NẠP
+TOWER_TESLA_CHARGED_BOLT_NAME_2	TIA SÉT SIÊU NẠP II
+TOWER_TESLA_CHARGED_BOLT_NOTE	Ngươi vừa bị - sét đánh!
+TOWER_TESLA_DESCRIPTION	Đỉnh cao kỹ thuật người lùn, khai thác sức mạnh của ngàn cơn giông bão. Ta nhắm vào ai đây?
+TOWER_TESLA_NAME	TESLA X104
+TOWER_TESLA_OVERCHARGE_DESCRIPTION	Nạp quá tải cho tháp, tạo ra trường tĩnh điện gây sát thương lên mọi kẻ địch ở gần.
+TOWER_TESLA_OVERCHARGE_DESCRIPTION_1	Nạp quá tải cho tháp, tạo ra trường tĩnh điện gây {b.kr1_mode.towers.tesla.overcharge.aura.s0_damage_min} đến {b.kr1_mode.towers.tesla.overcharge.aura.s0_damage_max} sát thương lên mọi kẻ địch ở gần.
+TOWER_TESLA_OVERCHARGE_DESCRIPTION_2	Tăng sát thương trường tĩnh điện của Quá Tải lên {b.kr1_mode.towers.tesla.overcharge.aura.s1_damage_min}-{b.kr1_mode.towers.tesla.overcharge.aura.s1_damage_max}.
+TOWER_TESLA_OVERCHARGE_DESCRIPTION_3	Tăng sát thương trường tĩnh điện của Quá Tải lên {b.kr1_mode.towers.tesla.overcharge.aura.s2_damage_min}-{b.kr1_mode.towers.tesla.overcharge.aura.s2_damage_max}.
+TOWER_TESLA_OVERCHARGE_NAME	QUÁ TẢI
+TOWER_TESLA_OVERCHARGE_NAME_1	QUÁ TẢI
+TOWER_TESLA_OVERCHARGE_NAME_2	QUÁ TẢI II
+TOWER_TESLA_OVERCHARGE_NAME_3	QUÁ TẢI III
+TOWER_TESLA_OVERCHARGE_NOTE	Cưỡi lên tia chớp!
+TOWER_TREE_1_DESCRIPTION	Tộc người cây khó tính nhưng mạnh mẽ và dũng cảm khi phải trải qua vô số trận chiến.
+TOWER_TREE_1_NAME	NGƯỜI CÂY VỎ SẮT I
+TOWER_TREE_2_DESCRIPTION	Tộc người cây khó tính nhưng mạnh mẽ và dũng cảm khi phải trải qua vô số trận chiến.
+TOWER_TREE_2_NAME	NGƯỜI CÂY VỎ SẮT II
+TOWER_TREE_3_DESCRIPTION	Tộc người cây khó tính nhưng mạnh mẽ và dũng cảm khi phải trải qua vô số trận chiến.
+TOWER_TREE_3_NAME	NGƯỜI CÂY VỎ SẮT III
+TOWER_TREE_4_DESCRIPTION	Tộc người cây khó tính nhưng mạnh mẽ và dũng cảm khi phải trải qua vô số trận chiến.
+TOWER_TREE_4_NAME	NGƯỜI CÂY VỎ SẮT IV
+TOWER_TREE_4_SKILL_A_1_DESCRIPTION	Hắt hơi, gây {b.towers.tree.skill_a.blind.s_damage[1]} sát thương chuẩn lên kẻ địch gần đó trong một vùng trong suốt {b.towers.tree.skill_a.blind.duration[1]} giây, đồng thời giảm {b.towers.tree.skill_a.blind.s_damage_factor}% sát thương của chúng trong {b.towers.tree.skill_a.blind.duration[1]} giây.
+TOWER_TREE_4_SKILL_A_2_DESCRIPTION	Hắt hơi, gây {b.towers.tree.skill_a.blind.s_damage[2]} sát thương chuẩn lên kẻ địch gần đó trong một vùng trong suốt {b.towers.tree.skill_a.blind.duration[2]} giây, đồng thời giảm {b.towers.tree.skill_a.blind.s_damage_factor}% sát thương của chúng trong {b.towers.tree.skill_a.blind.duration[2]} giây.
+TOWER_TREE_4_SKILL_A_3_DESCRIPTION	Hắt hơi, gây {b.towers.tree.skill_a.blind.s_damage[3]} sát thương chuẩn lên kẻ địch gần đó trong một vùng trong suốt {b.towers.tree.skill_a.blind.duration[3]} giây, đồng thời giảm {b.towers.tree.skill_a.blind.s_damage_factor}% sát thương của chúng trong {b.towers.tree.skill_a.blind.duration[3]} giây.
+TOWER_TREE_4_SKILL_A_NAME	DỊ ỨNG PHẤN HOA
+TOWER_TREE_4_SKILL_A_NOTE	Những cái cây này dị ứng với cái ác.
+TOWER_TREE_4_SKILL_B_1_DESCRIPTION	Chôn vùi một kẻ địch có tối đa {b.towers.tree.skill_b.max_hp_max[1]} máu mỗi {b.towers.tree.skill_b.cooldown[1]} giây.
+TOWER_TREE_4_SKILL_B_2_DESCRIPTION	Chôn vùi một kẻ địch có tối đa {b.towers.tree.skill_b.max_hp_max[2]} máu mỗi {b.towers.tree.skill_b.cooldown[2]} giây.
+TOWER_TREE_4_SKILL_B_3_DESCRIPTION	Chôn vùi một kẻ địch có tối đa {b.towers.tree.skill_b.max_hp_max[3]} máu mỗi {b.towers.tree.skill_b.cooldown[3]} giây.
+TOWER_TREE_4_SKILL_B_NAME	BÀN TAY THIÊN NHIÊN
+TOWER_TREE_4_SKILL_B_NOTE	Đến lúc bón phân cho đất rồi.
+TOWER_TREE_4_SKILL_C_1_DESCRIPTION	Mọc rễ trên đường, giam giữ tối đa {b.towers.tree.skill_c.aura.max_targets[1]} kẻ địch trong {b.towers.tree.skill_c.root.duration[1]} giây.
+TOWER_TREE_4_SKILL_C_2_DESCRIPTION	Mọc rễ trên đường, giam giữ tối đa {b.towers.tree.skill_c.aura.max_targets[2]} kẻ địch trong {b.towers.tree.skill_c.root.duration[2]} giây.
+TOWER_TREE_4_SKILL_C_3_DESCRIPTION	Mọc rễ trên đường, giam giữ tối đa {b.towers.tree.skill_c.aura.max_targets[3]} kẻ địch trong {b.towers.tree.skill_c.root.duration[3]} giây.
+TOWER_TREE_4_SKILL_C_NAME	RỄ XOẮN
+TOWER_TREE_4_SKILL_C_NOTE	Kẹt giữa rễ cây và đường cùng.
+TOWER_TREE_4_ULT_DESCRIPTION	Ném một quả sồi gây {b.towers.tree.ultimate.damage_min}-{b.towers.tree.ultimate.damage_max} sát thương nổ lên kẻ địch và sinh ra {b.towers.tree.ultimate.seedling_spawn_count} người cây nhỏ chiến đấu với kẻ địch gần đó. Người cây nhỏ có {b.towers.tree.ultimate.seedling.hp} máu và gây {b.towers.tree.ultimate.seedling.basic_attack.damage_min}-{b.towers.tree.ultimate.seedling.basic_attack.damage_max} sát thương vật lý.
+TOWER_TREE_4_ULT_NAME	CÂY CON CÁU KỈNH
+TOWER_TREE_CHANGE_MODE_TOWER_DESCRIPTION	Người Cây Vỏ Sắt cắm rễ trở lại vị trí.
+TOWER_TREE_CHANGE_MODE_TOWER_NAME	CẮM RỄ
+TOWER_TREE_CHANGE_MODE_TOWER_NOTE	Cỏ bên kia đường luôn xanh hơn.
+TOWER_TREE_CHANGE_MODE_UNIT_DESCRIPTION	Người Cây Vỏ Sắt nhổ rễ và bước ra đường.
+TOWER_TREE_CHANGE_MODE_UNIT_NAME	NHỔ RỄ
+TOWER_TREE_CHANGE_MODE_UNIT_NOTE	Hay lắm, giờ thì nó nổi giận rồi.
+TOWER_TREE_DESC	Những cái cây có linh hồn sống ở Rừng Vàng, luôn háo hức đè bẹp và chôn vùi kẻ xâm nhập dưới lòng đất.
+TOWER_TREE_NAME	NGƯỜI CÂY VỎ SẮT
+TOWER_TREE_SOLDIER_1_NAME	Treebeard
+TOWER_TREE_SOLDIER_2_NAME	Quickbeam
+TOWER_TREE_SOLDIER_3_NAME	Leaflock
+TOWER_TREE_SOLDIER_4_NAME	Doran
+TOWER_TREE_SOLDIER_5_NAME	Ferrafor
+TOWER_TREE_SOLDIER_6_NAME	Colfenor
+TOWER_TYPE_ARTILLERY	Pháo binh
+TOWER_TYPE_BARRACK	Doanh trại
+TOWER_TYPE_MAGE	Pháp sư
+TOWER_TYPE_MARKSMAN	Xạ thủ
+TOWER_UPDATE1_HUNTER_OUTPOST_DESCRIPTION	Chiến binh thị tộc cùng những chú cú săn.
+TOWER_UPDATE1_HUNTER_OUTPOST_NAME	Chiến Binh Rìu Thị Tộc Hush
+TOWER_WILDCAT_1_DESCRIPTION	Kết hợp nhuần nhuyễn móng vuốt và mũi tên, những thợ săn này săn lùng kẻ xâm lược và kẻ ác.
+TOWER_WILDCAT_1_NAME	NỮ THỢ SĂN MÈO RỪNG I
+TOWER_WILDCAT_2_DESCRIPTION	Kết hợp nhuần nhuyễn móng vuốt và mũi tên, những thợ săn này săn lùng kẻ xâm lược và kẻ ác.
+TOWER_WILDCAT_2_NAME	NỮ THỢ SĂN MÈO RỪNG II
+TOWER_WILDCAT_3_DESCRIPTION	Kết hợp nhuần nhuyễn móng vuốt và mũi tên, những thợ săn này săn lùng kẻ xâm lược và kẻ ác.
+TOWER_WILDCAT_3_NAME	NỮ THỢ SĂN MÈO RỪNG III
+TOWER_WILDCAT_4_DESCRIPTION	Kết hợp nhuần nhuyễn móng vuốt và mũi tên, những thợ săn này săn lùng kẻ xâm lược và kẻ ác.
+TOWER_WILDCAT_4_NAME	NỮ THỢ SĂN MÈO RỪNG IV
+TOWER_WILDCAT_4_SKILL_A_1_DESCRIPTION	Ném một con dao gây {b.towers.wildcat.skill_a.damage_min[1]}-{b.towers.wildcat.skill_a.damage_max[1]} sát thương vật lý mỗi lần trúng và nảy {b.towers.wildcat.skill_a.max_bounces[1]} lần.
+TOWER_WILDCAT_4_SKILL_A_2_DESCRIPTION	Ném một con dao gây {b.towers.wildcat.skill_a.damage_min[2]}-{b.towers.wildcat.skill_a.damage_max[2]} sát thương vật lý mỗi lần trúng và nảy {b.towers.wildcat.skill_a.max_bounces[2]} lần.
+TOWER_WILDCAT_4_SKILL_A_3_DESCRIPTION	Ném một con dao gây {b.towers.wildcat.skill_a.damage_min[3]}-{b.towers.wildcat.skill_a.damage_max[3]} sát thương vật lý mỗi lần trúng và nảy {b.towers.wildcat.skill_a.max_bounces[3]} lần.
+TOWER_WILDCAT_4_SKILL_A_NAME	DAO BẠC
+TOWER_WILDCAT_4_SKILL_A_NOTE	Bạc dành cho quái vật.
+TOWER_WILDCAT_4_SKILL_B_1_DESCRIPTION	Báo đen cắn một kẻ địch, gây {b.towers.wildcat.skill_b.damage_min[1]}-{b.towers.wildcat.skill_b.damage_max[1]} sát thương vật lý khi trúng và {b.towers.wildcat.skill_b.bleed.s_damage[1]} sát thương chuẩn trong {b.towers.wildcat.skill_b.bleed.duration[1]} giây.
+TOWER_WILDCAT_4_SKILL_B_2_DESCRIPTION	Báo đen cắn một kẻ địch, gây {b.towers.wildcat.skill_b.damage_min[2]}-{b.towers.wildcat.skill_b.damage_max[2]} sát thương vật lý khi trúng và {b.towers.wildcat.skill_b.bleed.s_damage[2]} sát thương chuẩn trong {b.towers.wildcat.skill_b.bleed.duration[2]} giây.
+TOWER_WILDCAT_4_SKILL_B_3_DESCRIPTION	Báo đen cắn một kẻ địch, gây {b.towers.wildcat.skill_b.damage_min[3]}-{b.towers.wildcat.skill_b.damage_max[3]} sát thương vật lý khi trúng và {b.towers.wildcat.skill_b.bleed.s_damage[3]} sát thương chuẩn trong {b.towers.wildcat.skill_b.bleed.duration[3]} giây.
+TOWER_WILDCAT_4_SKILL_B_NAME	CÚ CẮN TÀN KHỐC
+TOWER_WILDCAT_4_SKILL_B_NOTE	Meo meo, lại đây nào.
+TOWER_WILDCAT_4_SKILL_C_1_DESCRIPTION	Bắn một mũi tên đặc biệt tách thành {b.towers.wildcat.skill_c.arrow_count[1]} mũi, mỗi mũi gây {b.towers.wildcat.skill_c.damage_min[1]}-{b.towers.wildcat.skill_c.damage_max[1]} sát thương vật lý lên kẻ địch trúng tên.
+TOWER_WILDCAT_4_SKILL_C_2_DESCRIPTION	Bắn một mũi tên đặc biệt tách thành {b.towers.wildcat.skill_c.arrow_count[2]} mũi, mỗi mũi gây {b.towers.wildcat.skill_c.damage_min[2]}-{b.towers.wildcat.skill_c.damage_max[2]} sát thương vật lý lên kẻ địch trúng tên.
+TOWER_WILDCAT_4_SKILL_C_3_DESCRIPTION	Bắn một mũi tên đặc biệt tách thành {b.towers.wildcat.skill_c.arrow_count[3]} mũi, mỗi mũi gây {b.towers.wildcat.skill_c.damage_min[3]}-{b.towers.wildcat.skill_c.damage_max[3]} sát thương vật lý lên kẻ địch trúng tên.
+TOWER_WILDCAT_4_SKILL_C_NAME	MƯA TÊN
+TOWER_WILDCAT_4_SKILL_C_NOTE	Chúng sẽ biến ngươi thành cái gối cắm kim.
+TOWER_WILDCAT_4_ULT_DESCRIPTION	Gọi ra {b.towers.wildcat.ultimate.number_of_attacks} con báo đen tấn công kẻ địch gần đó, mỗi con gây {b.towers.wildcat.ultimate.damage_min}-{b.towers.wildcat.ultimate.damage_max} sát thương vật lý mỗi đòn.
+TOWER_WILDCAT_4_ULT_NAME	VUỐT LÉN LÚT
+TOWER_WILDCAT_DESC	Rong ruổi khắp khu rừng, những chiến binh tin cậy nhất của Sồi Bạc đã thề bảo vệ vương quốc tiên tộc.
+TOWER_WILDCAT_NAME	NỮ THỢ SĂN MÈO RỪNG
+TOWER_WIZARD_1_DESCRIPTION	Kẻ địch nào dám làm gián đoạn việc học của họ sẽ phải chịu hậu quả thảm khốc.
+TOWER_WIZARD_1_NAME	PHÁP SƯ HỌC GIẢ I
+TOWER_WIZARD_2_DESCRIPTION	Kẻ địch nào dám làm gián đoạn việc học của họ sẽ phải chịu hậu quả thảm khốc.
+TOWER_WIZARD_2_NAME	PHÁP SƯ HỌC GIẢ II
+TOWER_WIZARD_3_DESCRIPTION	Kẻ địch nào dám làm gián đoạn việc học của họ sẽ phải chịu hậu quả thảm khốc.
+TOWER_WIZARD_3_NAME	PHÁP SƯ HỌC GIẢ III
+TOWER_WIZARD_4_DESCRIPTION	Kẻ địch nào dám làm gián đoạn việc học của họ sẽ phải chịu hậu quả thảm khốc.
+TOWER_WIZARD_4_NAME	PHÁP SƯ HỌC GIẢ IV
+TOWER_WIZARD_4_SKILL_A_1_DESCRIPTION	Ném một quả cầu lửa xuống đường, gây {b.towers.wizard.skill_a.s_damage[1]} sát thương phép và thiêu đốt kẻ địch, gây {b.towers.wizard.skill_a.burn.s_damage[1]} sát thương chuẩn trong {b.towers.wizard.skill_a.burn.duration} giây.
+TOWER_WIZARD_4_SKILL_A_2_DESCRIPTION	Ném một quả cầu lửa xuống đường, gây {b.towers.wizard.skill_a.s_damage[2]} sát thương phép và thiêu đốt kẻ địch, gây {b.towers.wizard.skill_a.burn.s_damage[2]} sát thương chuẩn trong {b.towers.wizard.skill_a.burn.duration} giây.
+TOWER_WIZARD_4_SKILL_A_3_DESCRIPTION	Ném một quả cầu lửa xuống đường, gây {b.towers.wizard.skill_a.s_damage[3]} sát thương phép và thiêu đốt kẻ địch, gây {b.towers.wizard.skill_a.burn.s_damage[3]} sát thương chuẩn trong {b.towers.wizard.skill_a.burn.duration} giây.
+TOWER_WIZARD_4_SKILL_A_NAME	SÁCH LỬA
+TOWER_WIZARD_4_SKILL_A_NOTE	Khát khao tri thức cháy bỏng.
+TOWER_WIZARD_4_SKILL_B_1_DESCRIPTION	Tăng {b.towers.wizard.skill_b.s_damage_factor[1]}% sát thương cho mọi tháp gần đó trong {b.towers.wizard.skill_b.duration[1]} giây.
+TOWER_WIZARD_4_SKILL_B_2_DESCRIPTION	Tăng {b.towers.wizard.skill_b.s_damage_factor[2]}% sát thương cho mọi tháp gần đó trong {b.towers.wizard.skill_b.duration[2]} giây.
+TOWER_WIZARD_4_SKILL_B_3_DESCRIPTION	Tăng {b.towers.wizard.skill_b.s_damage_factor[3]}% sát thương cho mọi tháp gần đó trong {b.towers.wizard.skill_b.duration[3]} giây.
+TOWER_WIZARD_4_SKILL_B_NAME	CUỘN GIẤY TRI THỨC
+TOWER_WIZARD_4_SKILL_B_NOTE	Nạp lại năng lượng!
+TOWER_WIZARD_4_SKILL_C_1_DESCRIPTION	Ném một cuốn sách phép xuống đường, phóng ra {b.towers.wizard.skill_c.book.bullet_count[1]} viên đạn tấn công kẻ địch, mỗi viên gây {b.towers.wizard.skill_c.book.min_damage[1]}-{b.towers.wizard.skill_c.book.max_damage[1]} sát thương phép.
+TOWER_WIZARD_4_SKILL_C_2_DESCRIPTION	Ném một cuốn sách phép xuống đường, phóng ra {b.towers.wizard.skill_c.book.bullet_count[2]} viên đạn tấn công kẻ địch, mỗi viên gây {b.towers.wizard.skill_c.book.min_damage[2]}-{b.towers.wizard.skill_c.book.max_damage[2]} sát thương phép.
+TOWER_WIZARD_4_SKILL_C_3_DESCRIPTION	Ném một cuốn sách phép xuống đường, phóng ra {b.towers.wizard.skill_c.book.bullet_count[3]} viên đạn tấn công kẻ địch, mỗi viên gây {b.towers.wizard.skill_c.book.min_damage[3]}-{b.towers.wizard.skill_c.book.max_damage[3]} sát thương phép.
+TOWER_WIZARD_4_SKILL_C_NAME	BẢN SAO DỰ PHÒNG
+TOWER_WIZARD_4_SKILL_C_NOTE	Xem thư mục tham khảo này.
+TOWER_WIZARD_4_ULT_DESCRIPTION	Triệu hồi một thiên thạch lớn gây {b.towers.wizard.ultimate.damage} sát thương phép lên một mục tiêu, làm choáng kẻ địch gần đó trong {b.towers.wizard.ultimate.stun_duration} giây.
+TOWER_WIZARD_4_ULT_NAME	THIÊN THẠCH BÍ THUẬT
+TOWER_WIZARD_DESC	Sau nhiều năm cống hiến cho việc nghiên cứu phép thuật, những pháp sư này đã học được cách dùng sách và giấy da làm nguồn sức mạnh.
+TOWER_WIZARD_NAME	PHÁP SƯ HỌC GIẢ
+UNLOCK_CHEST	ĐÃ NHẬN PHẦN THƯỞNG!
+UNLOCK_NEW_HERO	ĐÃ MỞ KHÓA ANH HÙNG MỚI
+UNLOCK_NEW_POWER	ĐÃ MỞ KHÓA PHÉP MỚI
+UNLOCK_NEW_TOWER	ĐÃ MỞ KHÓA THÁP MỚI
+UNLOCK_TAP_TO_CONTINUE	CHẠM ĐỂ TIẾP TỤC
+UPDATING_CLOUDSAVE_MESSAGE	Đang cập nhật bản lưu đám mây...
+UPGRADES	NÂNG CẤP
+VICTORY	CHIẾN THẮNG
+VICTORY_DEFEAT_DEFEAT_TITLE	THẤT BẠI
+VICTORY_DEFEAT_LEVEL_UP	LÊN CẤP
+VICTORY_DEFEAT_VICTORY_TITLE	CHIẾN THẮNG
+Voice Talent	Lồng tiếng
+WAVE_TOOLTIP_TAP_AGAIN	NHẤN ĐỂ GỌI SỚM
+WAVE_TOOLTIP_TITLE	ĐỢT QUÂN SẮP ĐẾN
+We would like to thank	Lời cảm ơn đặc biệt
+WISHLIST_NOW	THÊM VÀO DANH SÁCH ƯỚC!

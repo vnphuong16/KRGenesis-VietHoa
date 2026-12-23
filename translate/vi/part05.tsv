@@ -1,0 +1,300 @@
+JOYSTICK_HELP_MAP_NX_A	Chọn
+JOYSTICK_HELP_MAP_NX_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_MAP_NX_B	Hủy/Quay lại
+JOYSTICK_HELP_MAP_NX_L	Màn/trang trước
+JOYSTICK_HELP_MAP_NX_MINUS	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_MAP_NX_PLUS	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_MAP_NX_R	Màn/trang sau
+JOYSTICK_HELP_MAP_RB	Màn/trang sau
+JOYSTICK_HELP_MAP_START	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_SLOTS_A	Chọn
+JOYSTICK_HELP_SLOTS_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_SLOTS_B	Hủy/Quay lại
+JOYSTICK_HELP_SLOTS_BACK	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_SLOTS_NX_A	Chọn
+JOYSTICK_HELP_SLOTS_NX_AXIS_LEFT	Di chuyển
+JOYSTICK_HELP_SLOTS_NX_B	Hủy/Quay lại
+JOYSTICK_HELP_SLOTS_NX_MINUS	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_SLOTS_NX_PLUS	Hiện/Ẩn tùy chọn
+JOYSTICK_HELP_SLOTS_START	Hiện/Ẩn tùy chọn
+KEY_SHORTCUT_ACTION_KEY_DOWN	Di chuyển xuống
+KEY_SHORTCUT_ACTION_KEY_HERO_1	Anh hùng 1
+KEY_SHORTCUT_ACTION_KEY_HERO_2	Anh hùng 2
+KEY_SHORTCUT_ACTION_KEY_HERO_3	Anh hùng 3
+KEY_SHORTCUT_ACTION_KEY_HERO_4	Anh hùng 4
+KEY_SHORTCUT_ACTION_KEY_HERO_CUSTOM	Anh hùng tùy chọn
+KEY_SHORTCUT_ACTION_KEY_ITEM_1	Vật phẩm 1
+KEY_SHORTCUT_ACTION_KEY_ITEM_2	Vật phẩm 2
+KEY_SHORTCUT_ACTION_KEY_ITEM_3	Vật phẩm 3
+KEY_SHORTCUT_ACTION_KEY_LEFT	Di chuyển trái
+KEY_SHORTCUT_ACTION_KEY_NEXT_HERO	Anh hùng kế tiếp
+KEY_SHORTCUT_ACTION_KEY_NEXT_RE	Quân tiếp viện kế tiếp
+KEY_SHORTCUT_ACTION_KEY_POINTER	Bật/tắt con trỏ
+KEY_SHORTCUT_ACTION_KEY_POW_1	Phép 1
+KEY_SHORTCUT_ACTION_KEY_POW_2	Phép 2
+KEY_SHORTCUT_ACTION_KEY_POW_3	Phép 3
+KEY_SHORTCUT_ACTION_KEY_PREV_HERO	Anh hùng trước
+KEY_SHORTCUT_ACTION_KEY_PREV_RE	Quân tiếp viện trước
+KEY_SHORTCUT_ACTION_KEY_RIGHT	Di chuyển phải
+KEY_SHORTCUT_ACTION_KEY_SHOW_NOTI	Hiện thẻ thông tin
+KEY_SHORTCUT_ACTION_KEY_STAGE_HERO_1	Anh hùng của màn
+KEY_SHORTCUT_ACTION_KEY_TOWER_CHANGE	Chế độ tháp
+KEY_SHORTCUT_ACTION_KEY_TOWER_RALLY	Điểm tập hợp tháp
+KEY_SHORTCUT_ACTION_KEY_UP	Di chuyển lên
+KEY_SHORTCUT_ACTION_KEY_WAVE	Gọi đợt quân
+KEY_SHORTCUT_ACTION_KEY_WAVE_INFO	Thông tin đợt
+KEY_SHORTCUT_GROUP_CYCLE_HEROES	Chọn anh hùng (trước, sau)
+KEY_SHORTCUT_GROUP_CYCLE_REINFORCEMENTS	Chọn quân tiếp viện (trước, sau)
+KEY_SHORTCUT_GROUP_ENEMY_WAVES	Đợt địch (thông tin, gọi đợt sau)
+KEY_SHORTCUT_GROUP_HEROES	Chọn anh hùng
+KEY_SHORTCUT_GROUP_ITEMS	Chọn vật phẩm
+KEY_SHORTCUT_GROUP_MOVEMENT	Di chuyển (lên, xuống, trái, phải)
+KEY_SHORTCUT_GROUP_NOTIFICATION	Hiện thẻ thông tin
+KEY_SHORTCUT_GROUP_POINTER	Bật/tắt con trỏ
+KEY_SHORTCUT_GROUP_POWERS	Chọn sức mạnh
+KEY_SHORTCUT_GROUP_TOWER_CHANGE	Đổi tháp (điểm tập hợp/chế độ)
+KEY_SHORTCUT_KEY_ASSIGNED_TO	Gán phím này cho %s?
+KEY_SHORTCUT_PRESS_ESC_TO_CANCEL	Nhấn ESC để hủy.
+KEY_SHORTCUT_PRESS_KEY_TO_ASSIGN	Nhấn một phím để gán cho %s
+KEY_SHORTCUT_REPLACES_PREVIOUS	Thay thế phím đã gán trước đó cho %s
+KEYBOARD_HELP_CUSTOMIZABLE_KEYS	Phím tùy chỉnh được
+KEYBOARD_HELP_FIXED_KEYS	Phím cố định
+KEYBOARD_KEY_ESCAPE	ESCAPE
+KEYBOARD_KEY_PAGE_DOWN	PAGE DOWN
+KEYBOARD_KEY_PAGE_UP	PAGE UP
+KEYBOARD_KEY_RETURN	ENTER
+KEYBOARD_KEY_SPACE	SPACE
+LEVEL_1_HISTORY	Tướng quân, tôi được gửi ngược thời gian để cảnh báo Vua Linirea về số phận của thế giới dưới tay Vez'nan, Phù Thủy Hắc Ám.\n\nCó vẻ ngay cả thời này thành trì cũng đang bị bọn cướp vây hãm, vậy hãy dẹp mối họa này trước rồi hãy tiến quân!
+LEVEL_1_IRON_UNLOCK
+LEVEL_1_TITLE	1. LÂU ĐÀI LINIREA
+LEVEL_10_HISTORY	Bị lũ troll truy đuổi, chúng ta đến một hang động rộng lớn nơi ánh sáng từ bên ngoài lọt vào, chiếu xuống mặt hồ băng khổng lồ.\n\nDù đẹp đẽ, đống xương nằm rải rác cho thấy có lẽ chúng ta đã lạc vào hang ổ của một sinh vật nguy hiểm. Tốt nhất nên giữ im lặng.
+LEVEL_10_IRON_UNLOCK
+LEVEL_10_TITLE	10. HANG Ổ GHÊ TỞM
+LEVEL_11_HISTORY	Bên kia hồ, sâu trong lòng núi, có những hang động không khí đặc quánh và bóng tối gần như tuyệt đối.\n\nNhững tiếng sột soạt quen thuộc vọng qua đường hầm, bao vây quân lính. Tốt nhất nên dựng trại và xây phòng tuyến, kẻ thù ở gần đây!
+LEVEL_11_IRON_UNLOCK
+LEVEL_11_TITLE	11. TỔ BĂNG GIÁ
+LEVEL_12_HISTORY	Con đường đến Đền Mây Bão, vốn đầy dốc đứng và vực thẳm hiểm trở, giờ dẫn thẳng vào ngôi làng của lũ Troll.\n\nVì chúng có lợi thế sân nhà, ta nên cảnh giác với mọi bất ngờ chúng dành cho ta. Tỉnh táo lên, Tướng quân!
+LEVEL_12_IRON_UNLOCK
+LEVEL_12_TITLE	12. LÀNG HA'KRAJ
+LEVEL_13_HISTORY	A, cuối cùng cũng được hít thở không khí trong lành! Các Pháp Sư Mây Bão nồng nhiệt chào đón chúng ta đến đền và cho xem Tháp Tia Nắng mới xây.\n\nNhưng chúng ta chưa an toàn, lũ troll đang kéo đến cùng vị vua rực lửa để phá hủy tháp của các pháp sư. Ta phải ngăn chúng lại.
+LEVEL_13_IRON_UNLOCK
+LEVEL_13_TITLE	13. SẢNH MÂY BÃO
+LEVEL_14_HISTORY	Chúng ta đến Valardul, vùng đất dưới sự bảo hộ của Lãnh chúa Blackburn, nơi đang phải đối mặt với lời nguyền cổ xưa khiến người chết không thể yên nghỉ.\n\nNhưng thị trấn Brightwick cũng đang bị quân Vez'nan vây hãm, chắc chắn là nhằm làm suy yếu những đồng minh tiềm năng của ta.
+LEVEL_14_IRON_UNLOCK
+LEVEL_14_TITLE	14. THỊ TRẤN BRIGHTWICK
+LEVEL_15_HISTORY	Đạo Quân Hắc Ám của Vez'nan ngày càng mạnh, dồn binh lính của Blackburn vào lâu đài của Lãnh chúa, tuyến phòng thủ cuối cùng.\n\nBlackburn kể rằng một phù thủy đồng minh đã chế ra loại thuốc giúp ông chuyển lời nguyền trên vùng đất và thần dân thành sức mạnh thuần túy. Tôi có linh cảm chẳng lành, Tướng quân.
+LEVEL_15_IRON_UNLOCK
+LEVEL_15_TITLE	15. LÂU ĐÀI BLACKBURN
+LEVEL_16_HISTORY	Khu Rừng tươi đẹp dường như đang chống chọi lại sự tha hóa của vùng đất, thứ bị bè lũ của Vez'nan làm cho tồi tệ hơn, nhưng còn nhiều kẻ nữa đang đến để kết liễu nó.\n\nChúng ta phải chiến đấu để bảo vệ khu rừng khỏi ảnh hưởng hắc ám đang đe dọa làm vấy bẩn nó cùng những Thần Cây cao quý đến mức không thể cứu vãn.
+LEVEL_16_IRON_UNLOCK
+LEVEL_16_TITLE	16. RỪNG VÀNG
+LEVEL_17_HISTORY	Chúng ta mong được nghỉ ngơi và có thêm đồng minh ở tổng hành dinh của Thánh Đoàn, nhưng lại thấy họ đang giữa cuộc nổi loạn do những hiệp sĩ sa ngã liên minh với quân Vez'nan gây ra.\n\nKhông thể để thêm ai rơi vào bóng tối - ta phải giúp các Hiệp Sĩ Thánh phòng thủ!
+LEVEL_17_IRON_UNLOCK
+LEVEL_17_TITLE	17. THÁNH ĐỊA HIỆP SĨ
+LEVEL_18_HISTORY	Thật nhẹ nhõm khi đến được Arcania trước khi Vez'nan kịp thực hiện kế hoạch mở rộng Khe Nứt Tro Tàn, nhưng thành phố có vẻ yên tĩnh - quá yên tĩnh.\n\nDù vậy, chúng ta phải đánh bại quân đội của Vez'nan, phá hủy Giọt Lệ Elynie và chấn chỉnh mọi thứ một lần cho mãi mãi!
+LEVEL_18_IRON_UNLOCK
+LEVEL_18_TITLE	18. THÁP CỦA VEZ'NAN
+LEVEL_19_HISTORY	Các công chúa của vương quốc Niroma đang trên đường đến dự tiệc sinh nhật của Lão Vương. Cỗ xe của họ, được hộ tống bởi Ngài Noyt lừng danh, đã đi đến đây mà không gặp trở ngại gì.\n\nHãy lên đường và đảm bảo họ đến nơi an toàn.
+LEVEL_19_TITLE	19. NGOẠI Ô LÂU ĐÀI
+LEVEL_2_HISTORY	Quân ta không đủ sức vượt qua Hang Ổ Cướp ở phía đông lâu đài, ta nên đi về phía tây để chiêu mộ đồng minh ở Học Viện Bí Thuật.\n\nCó vẻ họ cũng đang đối mặt với mối đe dọa từ bọn cướp! Sau khi giúp họ phòng thủ, chắc chắn họ sẽ lắng nghe đề nghị của ta.
+LEVEL_2_IRON_UNLOCK
+LEVEL_2_TITLE	2. HỌC VIỆN BÍ THUẬT
+LEVEL_20_HISTORY	Quân Linirea tiến sâu vào rừng, và bọn cướp đã chờ sẵn. Ẩn mình giữa những cây cổ thụ, tên đã lên dây và kiếm đã tuốt vỏ, chúng tấn công từ mọi hướng cùng lúc.\n\nQuân ta bị bao vây. Chúng ta phải mở đường máu qua từng khoảng rừng trống.
+LEVEL_20_TITLE	20. PHỤC KÍCH TRONG RỪNG
+LEVEL_21_HISTORY	Trại cướp nằm ngay phía trước, nơi thủ lĩnh mới của chúng, một tên tội phạm trẻ tuổi đã giao kèo với Vez'nan, đang chờ sau những bức tường.\n\nCác chiến binh của Tộc Hush sẽ giúp ta tấn công trại, dẹp yên mối họa cướp bóc và đưa các công chúa về nhà.
+LEVEL_21_TITLE	21. TRẠI CƯỚP
+LEVEL_22_HISTORY	Tiên Rừng vẫn còn đau đớn vì Cây Sồi Bạc bị phá hủy sau cuộc tấn công của lũ orc.\n\nTuy nhiên, nỗi tang thương của họ bị gián đoạn bởi những báo cáo về các hiện tượng lạ ở nhiều nơi trong rừng. Chúng ta được nhờ giúp canh gác và phòng thủ trong trường hợp bị tấn công.
+LEVEL_22_TITLE	22. TÒA THỊ CHÍNH TIÊN TỘC
+LEVEL_23_HISTORY	Trận chiến đã được kéo vào sâu trong rừng để làm kẻ xâm lược mất phương hướng và giành thế thượng phong.\n\nChúng ta phải dụ kẻ địch đến những vòng đá cổ, nơi một Đại Tu Sĩ Druid đang chờ để chôn vùi chúng dưới những tảng đá vì tội xâm phạm.
+LEVEL_23_TITLE	23. VÒNG ĐÁ RỪNG SÂU
+LEVEL_24_HISTORY	Tiên Hoàng Hôn đã bị đẩy lùi về bến cảng. Không còn đường nào ngoài biển cả, chúng sẽ dựa vào tàu chiến để tử thủ.\n\nNếu có thể dụ chỉ huy của chúng, Nerezza, ra và đánh bại ả, ta có thể chấm dứt kế hoạch của chúng.
+LEVEL_24_TITLE	24. BỜ BIỂN CẢNG NAM
+LEVEL_3_HISTORY	Nông dân địa phương kể rằng họ bị thứ mà họ gọi là "Hội Bóng Tối" tấn công suốt nhiều tháng, ngay cả những người đưa tin cũng biến mất trong các cuộc phục kích.\n\nTướng quân, chúng ta phải dừng lại giúp họ dù có làm chậm nhiệm vụ. Đó là điều đúng đắn.
+LEVEL_3_IRON_UNLOCK
+LEVEL_3_TITLE	3. NÔNG TRẠI BỊ CƯỚP PHÁ
+LEVEL_4_HISTORY	Theo lệnh của Nhà Vua, người Lùn (những chiến binh và kỹ sư lừng danh) đã xây một bức tường chặn lối đi trước những mối đe dọa hoang dã rình rập phía tây Linirea.\n\nHọ sắp hoàn thành công việc, hãy giúp họ giữ vững khu vực và biết đâu thuyết phục được họ tham gia cuộc viễn chinh của ta.
+LEVEL_4_IRON_UNLOCK
+LEVEL_4_TITLE	4. TƯỜNG THÀNH PHÍA TÂY
+LEVEL_5_HISTORY	Cây Sồi Bạc hùng vĩ được người Tiên tôn kính như biểu tượng của sự gắn kết với thiên nhiên. Chắc chắn họ sẽ theo ta để ngăn chặn kế hoạch của Vez'nan.\n\nNhưng có vẻ lũ Orc cũng đã gia nhập quân đội của hắn và sắp gây náo loạn trong làng. Ta không thể để điều đó xảy ra!
+LEVEL_5_IRON_UNLOCK
+LEVEL_5_TITLE	5. LÀNG SỒI BẠC
+LEVEL_6_HISTORY	Trước khi phát triển thành một thành phố nhộn nhịp, Lozagon là nơi đại pháp sư Nivus cùng các học trò sinh sống.\n\nÔng kể cho chúng ta về một lối đi bị lãng quên để vượt dãy núi Mây Bão mà Vez'nan không phát hiện, nhưng cuộc trò chuyện bị cắt ngang bởi một cuộc tấn công bất ngờ của Hội Bóng Tối.
+LEVEL_6_IRON_UNLOCK
+LEVEL_6_TITLE	6. THÁP LOZAGON
+LEVEL_7_HISTORY	Báo động và sẵn sàng chiến đấu! Chúng ta đang bị tấn công từ mọi phía của con đường.\n\nTướng quân, tập hợp quân lính và đẩy lùi lũ orc và bọn cướp, câu giờ cho những người còn lại tổ chức. Chúng ta sẽ hội quân ở cổng Acaroth. Chúc may mắn!
+LEVEL_7_IRON_UNLOCK
+LEVEL_7_TITLE	7. PHỤC KÍCH BA MẶT
+LEVEL_8_HISTORY	Lối vào duy nhất dẫn đến đường hầm xuyên núi nằm bên trong Pháo Đài Acaroth hùng mạnh, nơi các đồng minh Hiệp Sĩ Đền Thánh không ngần ngại giúp đỡ chúng ta.\n\nTuy nhiên, không có thời gian để chần chừ, kẻo sự hiện diện của ta thu hút sự chú ý của quân Vez'nan và gây nguy hiểm cho thành phố.
+LEVEL_8_IRON_UNLOCK
+LEVEL_8_TITLE	8. PHÁO ĐÀI ACAROTH
+LEVEL_9_HISTORY	Con đường hiểm trở xuyên núi sẽ dẫn chúng ta vào Đền Mây Bão từ bên trong, nhưng ta sẽ hoàn toàn bị cô lập cho đến lúc đó.\n\nÀ, trừ lũ Troll hiếu chiến sống ở đây, chúng sẽ không dung thứ cho sự hiện diện của ta. Phải chuẩn bị cho điều tồi tệ nhất.
+LEVEL_9_IRON_UNLOCK
+LEVEL_9_TITLE	9. LỐI ĐI HIỂM NGUY
+LEVEL_DEFEAT_TITLE	THẤT BẠI!
+LEVEL_MODE_CAMPAIGN	Chiến dịch
+LEVEL_SELECT_AVAILABLE_SPELLS	PHÉP KHẢ DỤNG
+LEVEL_SELECT_AVAILABLE_TOWERS	THÁP KHẢ DỤNG
+LEVEL_SELECT_CLICK_TO_SWAP	NHẤP ĐỂ ĐỔI
+LEVEL_SELECT_DIFFICULTY	ĐỘ KHÓ
+LEVEL_SELECT_DIFFICULTY_CASUAL	Dễ
+LEVEL_SELECT_DIFFICULTY_IMPOSSIBLE	Bất Khả
+LEVEL_SELECT_DIFFICULTY_LOCKED	Hoàn thành màn %i để mở khóa.
+LEVEL_SELECT_DIFFICULTY_NORMAL	Thường
+LEVEL_SELECT_DIFFICULTY_VETERAN	Kỳ Cựu
+LEVEL_SELECT_EQUIPPED_HEROES	ANH HÙNG ĐÃ TRANG BỊ
+LEVEL_SELECT_EQUIPPED_SPELLS	PHÉP ĐÃ TRANG BỊ
+LEVEL_SELECT_FASTER_SPELLS	PHÉP NHANH HƠN
+LEVEL_SELECT_KR1_CLASSIC_SPELLS	PHÉP CỔ ĐIỂN
+LEVEL_SELECT_KR1_CLASSIC_TOWERS	THÁP CỔ ĐIỂN
+LEVEL_SELECT_KR1_ONE_HERO	MỘT ANH HÙNG
+LEVEL_SELECT_MODE_DIFFICULTY_1	KHÓ
+LEVEL_SELECT_MODE_DIFFICULTY_2	TÀN BẠO
+LEVEL_SELECT_MODE_DIFFICULTY_3	CỰC HẠN
+LEVEL_SELECT_MODE_HEROES_RULES_EXTRA_HEROES	4 ANH HÙNG
+LEVEL_SELECT_MODE_HEROES_RULES_KR1	CHỈ 1 ANH HÙNG
+LEVEL_SELECT_MODE_HEROES_RULES_TOWER_RUSH	KHÔNG ANH HÙNG
+LEVEL_SELECT_MODE_LIFE_RULES	TỔNG CỘNG %i MẠNG
+LEVEL_SELECT_MODE_LOCKED2	Hoàn thành màn này để mở khóa chế độ.
+LEVEL_SELECT_MODE_REWARDS_BLITZ	Phép +Kinh nghiệm
+LEVEL_SELECT_MODE_REWARDS_EXTRA_HEROES	Anh hùng +Kinh nghiệm
+LEVEL_SELECT_MODE_REWARDS_IRON	Tháp +Kinh nghiệm
+LEVEL_SELECT_MODE_REWARDS_KR1	Anh hùng +Kinh nghiệm
+LEVEL_SELECT_MODE_REWARDS_TOWER_RUSH	Tháp +Kinh nghiệm
+LEVEL_SELECT_MODE_SPELLS_RULES_BLITZ	PHÉP NHANH HƠN
+LEVEL_SELECT_MODE_SPELLS_RULES_EXTRA_HEROES	KHÔNG PHÉP
+LEVEL_SELECT_MODE_SPELLS_RULES_TOWER_RUSH	PHÉP NHANH HƠN
+LEVEL_SELECT_MODE_TITLE_BLITZ	THỬ THÁCH CHỚP NHOÁNG
+LEVEL_SELECT_MODE_TITLE_CAMPAIGN	CHIẾN DỊCH
+LEVEL_SELECT_MODE_TITLE_EXTRA_HEROES	TIỆC ANH HÙNG
+LEVEL_SELECT_MODE_TITLE_IRON	THỬ THÁCH SẮT
+LEVEL_SELECT_MODE_TITLE_KR1	CLASSIC RUSH
+LEVEL_SELECT_MODE_TITLE_TOWER_RUSH	SPELL RUSH
+LEVEL_SELECT_MODE_TOWERS_RULES_KR1	8 THÁP CỔ ĐIỂN
+LEVEL_SELECT_MODE_WAVES_RULES_BLITZ	3 ĐỢT
+LEVEL_SELECT_MODE_WAVES_RULES_IRON	1 ĐỢT TINH NHUỆ
+LEVEL_SELECT_MODE_WAVES_RULES_TOWER_RUSH	15 ĐỢT
+LEVEL_SELECT_NO_HEROES	KHÔNG ANH HÙNG
+LEVEL_SELECT_NO_SPELLS	KHÔNG PHÉP
+LEVEL_SELECT_REWARDS	PHẦN THƯỞNG
+LEVEL_SELECT_ROSTER_BUTTON_EQUIP	TRANG BỊ
+LEVEL_SELECT_ROSTER_EQUIP_HERO	CHỌN ANH HÙNG ĐỂ TRANG BỊ
+LEVEL_SELECT_ROSTER_EQUIP_SPELL	CHỌN PHÉP ĐỂ TRANG BỊ
+LEVEL_SELECT_RULES	LUẬT CHƠI
+LIST	DOANH TRẠI LINIREA III
+LOADING	ĐANG TẢI...
+MAIN_MENU_DEMO_SIGN	DEMO
+MAIN_MENU_SELECT_SLOT	CHỌN Ô LƯU
+MAP_BALLOON_COMING_SOON	SẮP\nRA MẮT
+MAP_BALLOON_KEEP_CALM	BÌNH\nTĨNH
+MAP_BUTTON_ACHIEVEMENTS	THÀNH TÍCH
+MAP_BUTTON_ENCYCLOPEDIA	BÁCH KHOA
+MAP_BUTTON_HERO_ROOM	ANH HÙNG
+MAP_BUTTON_ITEMS	VẬT PHẨM
+MAP_BUTTON_POWERS	PHÉP
+MAP_BUTTON_REWARDS	PHẦN THƯỞNG
+MAP_BUTTON_SHOP	CỬA HÀNG
+MAP_BUTTON_TOWER_ROOM	THÁP
+MAP_BUTTON_UPGRADES	NÂNG CẤP
+MAP_HERO_ROOM_SELECT	TRANG BỊ
+MAP_HERO_ROOM_SELECTED	ĐÃ TRANG BỊ
+MAP_HERO_ROOM_UNLOCK_AFTER_CAMPAIGN	Mở khóa sau khi phá đảo
+MAP_INAPP_GEM_PACK_1	NẮM ĐÁ QUÝ
+MAP_INAPP_GEM_PACK_2	TÚI ĐÁ QUÝ
+MAP_INAPP_GEM_PACK_3	THÙNG ĐÁ QUÝ
+MAP_INAPP_GEM_PACK_4	RƯƠNG ĐÁ QUÝ
+MAP_INAPP_GEM_PACK_5	XE ĐÁ QUÝ
+MAP_INAPP_GEM_PACK_6	NÚI ĐÁ QUÝ
+MAP_NEW_ACHIEVEMENT	THÀNH TÍCH MỚI!
+MAP_NEW_HERO_ALERT	ANH HÙNG\nMỚI!
+MAP_NEW_HERO_ALERT_SINGLELINE	ANH HÙNG MỚI!
+MAP_NEW_OFFER	ƯU ĐÃI MỚI!
+MAP_NEW_REWARD	PHẦN THƯỞNG MỚI!
+MAP_NEW_SPELL_ALERT_SINGLELINE	PHÉP MỚI!
+MAP_NEW_TOWER_ALERT	THÁP\nMỚI!
+MAP_NEW_TOWER_ALERT_SINGLELINE	THÁP MỚI!
+MAP_ROOMS_AVAILABLE_IN_FULL_GAME	CÓ TRONG BẢN ĐẦY ĐỦ
+MAP_TOWER_ROOM_LOCKED	ĐÃ KHÓA
+MAP_TOWER_ROOM_SELECT	TRANG BỊ
+MAP_TOWER_ROOM_SELECTED	ĐÃ TRANG BỊ
+MAP_TOWER_ROOM_UPGRADE	NÂNG CẤP
+MENU_HUD_WAVES	%i/%i
+MINUTES_ABBREVIATION	ph
+MODE_DEFEAT_BADGE	THẤT BẠI!
+MODE_SELECTION_LOCKED_CAMPAIGN_VICTORY	THẮNG CHẾ ĐỘ CHIẾN DỊCH ĐỂ MỞ KHÓA
+MODE_VICTORY_BADGE	HOÀN THÀNH!
+MORE_GAMES	Thêm trò chơi
+NEWS	TIN TỨC
+None	Không
+NOTIFICATION_armored_enemies_desc_body_1	Một số kẻ địch có lớp bảo vệ chống lại đòn tấn công phi phép thuật.
+NOTIFICATION_armored_enemies_desc_body_2	Kháng sát thương từ
+NOTIFICATION_armored_enemies_desc_body_3	Kẻ địch có giáp nhận ít sát thương hơn từ tháp Xạ Thủ, Doanh Trại và Pháo.
+NOTIFICATION_armored_enemies_desc_title	Kẻ địch có giáp!
+NOTIFICATION_armored_enemies_enemy_name	Hắc Vệ
+NOTIFICATION_button_ok	OK
+NOTIFICATION_desktop_rain_of_fire_desc_body	Trút mưa lửa và đau đớn lên kẻ địch bằng cách nhấp vào đường đi.
+NOTIFICATION_hero_desc	Hiển thị cấp độ, máu và kinh nghiệm.
+NOTIFICATION_hero_desc_1	Anh hùng là đơn vị tinh nhuệ có thể đối đầu kẻ địch mạnh và hỗ trợ quân ta.
+NOTIFICATION_hero_desc_2	Chạm hoặc kéo trên đường đi để di chuyển anh hùng
+NOTIFICATION_hero_desc_3	Chọn anh hùng bằng cách chạm vào anh hùng hoặc chân dung
+NOTIFICATION_hero_desc_body_1	Anh hùng là đơn vị tinh nhuệ có thể đối đầu kẻ địch mạnh và hỗ trợ quân ta.
+NOTIFICATION_hero_desc_body_2	Anh hùng nhận kinh nghiệm mỗi khi tấn công kẻ địch hoặc dùng kỹ năng.
+NOTIFICATION_hero_desc_title	Anh hùng dưới quyền chỉ huy!
+NOTIFICATION_hero_title	ĐÃ MỞ KHÓA ANH HÙNG!
+NOTIFICATION_magic_resistant_enemies_desc_body_1	Ngoài ra, một số kẻ địch có khả năng kháng sát thương phép.
+NOTIFICATION_magic_resistant_enemies_desc_body_2	Kháng sát thương từ
+NOTIFICATION_magic_resistant_enemies_desc_body_3	Kẻ địch kháng phép nhận ít sát thương hơn từ tháp Pháp Sư.
+NOTIFICATION_magic_resistant_enemies_desc_title	Kẻ địch kháng phép!
+NOTIFICATION_magic_resistant_enemies_enemy_name	Cung Thủ Bóng Tối
+NOTIFICATION_rain_of_fire_desc_body	Trút mưa lửa và đau đớn lên kẻ địch bằng cách chạm vào đường đi.
+NOTIFICATION_rain_of_fire_desc_bullets	Mưa Lửa hữu ích để tiêu diệt kẻ địch tập trung thành nhóm.
+NOTIFICATION_rain_of_fire_desc_title	Triệu hồi thiên thạch rực lửa!
+NOTIFICATION_rally_point_desc_body_1	Bạn có thể điều chỉnh điểm tập hợp của doanh trại để lính phòng thủ khu vực khác.
+NOTIFICATION_rally_point_desc_body_2	Chọn nút điều khiển điểm tập hợp...
+NOTIFICATION_rally_point_desc_body_3	...rồi nhấp hoặc kéo đến vị trí mong muốn.
+NOTIFICATION_rally_point_desc_subtitle	Phạm vi tập hợp
+NOTIFICATION_rally_point_desc_title	Chỉ huy quân lính!
+NOTIFICATION_reinforcements_desc_body	Bạn có thể triệu hồi thêm quân để hỗ trợ trên chiến trường.
+NOTIFICATION_reinforcements_desc_bullets	Quân tiếp viện rất hữu ích để cầm chân kẻ địch.
+NOTIFICATION_reinforcements_desc_title	Gọi Quân Tiếp Viện!
+NOTIFICATION_special_desc_body	Bạn có thể triệu hồi thêm quân để hỗ trợ trên chiến trường.
+NOTIFICATION_special_desc_bullets	Quân tiếp viện rất hữu ích để cầm chân kẻ địch.
+NOTIFICATION_special_desc_title	Gọi Quân Tiếp Viện
+NOTIFICATION_title_armored_enemies	KẺ ĐỊCH CÓ GIÁP!
+NOTIFICATION_title_enemy	THÔNG TIN KẺ ĐỊCH
+NOTIFICATION_title_hint	ĐÃ MỞ KHÓA ANH HÙNG
+NOTIFICATION_title_magic_resistance	KHÁNG PHÉP!
+NOTIFICATION_title_new_power	PHÉP MỚI!
+NOTIFICATION_title_new_tip	MẸO MỚI
+NOTIFICATION_title_special	ĐÃ MỞ KHÓA ĐẶC BIỆT
+NOTIFICATION_towerLevelUp_desc_1	Tháp nhận Điểm Kinh Nghiệm (XP) sau mỗi đợt
+NOTIFICATION_towerLevelUp_desc_2	Xây và nâng cấp tháp giúp tăng lượng XP tháp đó nhận được
+NOTIFICATION_towerLevelUp_title	LÊN CẤP THÁP
+OPTIONS	TÙY CHỌN
+OPTIONS_PAGE_CONTROLS	ĐIỀU KHIỂN
+OPTIONS_PAGE_HELP	TRỢ GIÚP
+OPTIONS_PAGE_SHORTCUTS	PHÍM TẮT
+OPTIONS_PAGE_VIDEO	HÌNH ẢNH
+PLAYER_PROGRESSION_UNLOCK_STAR_NUMBER	ĐẠT %d SAO ĐỂ MỞ KHÓA
+POPUP_DEMO_DISCLAIMER	Cảm ơn bạn đã chơi bản DEMO của Kingdom Rush 6: Genesis!\n\nXin lưu ý rằng một số tính năng, hình ảnh và lối chơi có thể chưa phải bản cuối và có thể thay đổi khi chúng tôi tiếp tục phát triển game.\n\nChúng tôi trân trọng sự ủng hộ và góp ý của bạn. Hãy đón chờ những bản cập nhật tiếp theo!
+POPUP_label_error_msg	Ối! Đã xảy ra lỗi.
+POPUP_label_error_msg2	Ối! Đã xảy ra lỗi.
+POPUP_label_purchasing	ĐANG XỬ LÝ YÊU CẦU
+POPUP_label_title_options	TÙY CHỌN
+POPUP_SETTINGS_MUSIC	NHẠC
+POPUP_SETTINGS_SFX	ÂM THANH
+POPUP_WISHLIST_DESC	CẢM ƠN BẠN ĐÃ CHƠI BẢN DEMO CỦA KINGDOM RUSH 6: GENESIS!
+POWER_ASPECT_OF_SOL_DESC	Hiệp sĩ thánh đầu tiên được Đấng Mang Ánh Sáng ban phước có thể được triệu hồi ra chiến trường khi tình thế nguy cấp để trao chiếc búa cho những ai xứng đáng.
+POWER_ASPECT_OF_SOL_L1_DESC	Triệu hồi Hóa Thân của Sol để chiến đấu với kẻ địch được chọn. Mỗi đòn gây {b.powers.aspect_of_sol.soldier.melee_attack.damage_min}-{b.powers.aspect_of_sol.soldier.melee_attack.damage_max} sát thương chuẩn.
+POWER_ASPECT_OF_SOL_L2A_DESC	Tăng thời gian tồn tại của Hóa Thân của Sol lên {b.upgrades.power_aspect_of_sol.l2a.s_duration_factor} giây.
+POWER_ASPECT_OF_SOL_L2A_NAME	BỀN BỈ TỔ TIÊN
+POWER_ASPECT_OF_SOL_L2B_DESC	Tăng sát thương của Hóa Thân của Sol thêm {b.upgrades.power_aspect_of_sol.l2b.s_damage_inc}%.
+POWER_ASPECT_OF_SOL_L2B_NAME	SỨC MẠNH TỔ TIÊN
+POWER_ASPECT_OF_SOL_L3_DESC	Hóa Thân của Sol tập hợp đồng minh gần đó, tăng {b.powers.aspect_of_sol.warcry.s_dmg_factor_inc}% sát thương và {b.powers.aspect_of_sol.warcry.armor_inc}% giáp cho họ trong {b.powers.aspect_of_sol.warcry.duration} giây.
+POWER_ASPECT_OF_SOL_L3_NAME	NGHI LỄ CHIẾN TRẬN
+POWER_ASPECT_OF_SOL_L4A_DESC	Tăng thời gian hiệu ứng tập hợp thêm {b.upgrades.power_aspect_of_sol.l4a.s_duration_factor}%.
+POWER_ASPECT_OF_SOL_L4A_NAME	LỜI VANG DỘI
+POWER_ASPECT_OF_SOL_L4B_DESC	Khi được triệu hồi, Hóa Thân của Sol làm choáng kẻ địch gần đó trong {b.powers.aspect_of_sol.on_summon.stun_duration} giây.
+POWER_ASPECT_OF_SOL_L4B_NAME	UY NGHI KINH SỢ
+POWER_ASPECT_OF_SOL_L5A_DESC	Cứ mỗi đòn thứ ba của Hóa Thân của Sol gây {b.powers.aspect_of_sol.soldier.special_attack.damage_min}-{b.powers.aspect_of_sol.soldier.special_attack.damage_max} sát thương chuẩn.
+POWER_ASPECT_OF_SOL_L5A_NAME	ĐÒN PHÁN QUYẾT
+POWER_ASPECT_OF_SOL_L5B_DESC	Khi chiến đấu, Hóa Thân của Sol thét lên tiếng hô xung trận làm chậm kẻ địch gần đó trong {b.powers.aspect_of_sol.warcry.slow_duration} giây.
